@@ -12,7 +12,8 @@
 * Teams may consist of students from any degree program in any combination (there is no minimum number of MBAs or MEngs that must be on a given team)
  * "Balanced teams with one technical founder and one business founder raise 30% more money, have 2.9x more user growth and are 19% less likely to scale prematurely than technical or business-heavy founding teams." (Startup Genome Report)
 * HOWEVER, team members themselves must be capable of accomplishing all required [[deliverables]], which include both substantial technical deliverables and substantial business deliverables
-* Teams can engage outside help (students in other programs, external practitioners, etc.), however that help cannot substitute for the team members themselves accomplishing all required [[deliverables]]—that would be cheating!
+* Teams can engage outside help (students in other programs, external practitioners, graphic designers, etc.), however that help cannot substitute for the team members themselves accomplishing all required [[deliverables]]—that would be cheating!
+* For students interested in continuing to develop their startup idea as a startup company after graduation, and are considering teaming with international students, note that international students can extend their F1 VISAs to continue working in the USA for 12 months after graduation—and STEM (MEng) students can extend their F1 VISAs an additional 17 months on top of the 12 months—during which period students can apply for a work VISA (e.g., an H1B) to remain in the USA for longer periods. For more information, refer to the [[ISSO|http://www.isso.cornell.edu/immigration/f1/opta.php]] and talk to student services at Cornell Tech 
 
 ### Startup Idea
 
@@ -21,8 +22,8 @@
  * The team must be able to accomplish all required [[deliverables]] in a semester timeframe (among other deliverables, the team must build an alpha product)
 * Faculty will not kill any idea
  * However, faculty will tell students what they honestly think of ideas and why
-* Teams can pivot their idea in the course of the semester, however they must still accomplish all required [[deliverables]].
-* Teams can pursue startup ideas that students have brought with them to Cornell Tech, however those ideas cannot be operating companies or business—the purpose of Startup Studio is for all students on the team to have an end-to-end founding experience.
+* Teams can pivot their idea in the course of the semester, however they must still accomplish all required [[deliverables]]
+* Teams can pursue startup ideas that students have brought with them to Cornell Tech, or ideas based on pre-existing technology, however those ideas cannot be operating companies or businesses—the purpose of Startup Studio is for all students on the team to have an end-to-end founding experience
 
 ### Teaming Up
 
