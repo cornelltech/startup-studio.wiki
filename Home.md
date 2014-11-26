@@ -3,6 +3,7 @@
 This is the Startup Studio wiki for Spring 2015.
 
 * [[Team formation and startup idea rules]]
-* [[Deliverables]]
+* Deliverables
 * Grading
+* Equity and intellectual property
 * Schedule (of events, scrums, studios, etc.)
