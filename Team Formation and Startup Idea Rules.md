@@ -27,6 +27,7 @@
 * Faculty will not kill any idea
  * However, faculty will tell students what they honestly think of the idea and why
 * Teams can pivot their idea in the course of the semester, however they must still accomplish all required [[deliverables]].
+* Teams can pursue startup ideas that students have brought with them to Cornell Tech, however those ideas cannot be operating companies or business—the purpose of Startup Studio is for all students on the team to have an end-to-end founding experience.
 
 ### Teaming Up
 
