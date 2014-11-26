@@ -17,3 +17,5 @@
  * Developing a detailed financial analysis
  * Developing KPIs and growth strategies
 * Teams can engage outside help (students in other programs, external practitioners, etc.), however that help cannot substitute for the team members themselves accomplishing all required deliverables (that would be cheating!)
+
+### Startup Idea
