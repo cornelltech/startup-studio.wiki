@@ -10,7 +10,6 @@
 
 * Students must self-organize into teams (there is no matching process as with Company Projects)
 * Teams may consist of students from any degree program in any combination (there is no minimum number of MBAs or MEngs that must be on a given team)
- * "Balanced teams with one technical founder and one business founder raise 30% more money, have 2.9x more user growth and are 19% less likely to scale prematurely than technical or business-heavy founding teams." (Startup Genome Report)
 * HOWEVER, team members themselves must be capable of accomplishing all required [[deliverables]], which include both substantial technical deliverables and substantial business deliverables
 * Teams can engage outside help (students in other programs, external practitioners, graphic designers, etc.), however that help cannot substitute for the team members themselves accomplishing all required [[deliverables]]—that would be cheating!
 * For students interested in continuing to develop their startup idea as a startup company after graduation, and are considering teaming with international students, note that international students can extend their F1 VISAs to continue working in the USA for 12 months after graduation—and STEM (MEng) students can extend their F1 VISAs an additional 17 months on top of the 12 months—during which period students can apply for a work VISA (e.g., an H1B) to remain in the USA for longer periods. For more information, refer to the [[ISSO|http://www.isso.cornell.edu/immigration/f1/opta.php]] and talk to student services at Cornell Tech 
@@ -28,5 +27,6 @@
 ### Teaming Up
 
 * Forming a team around a startup idea is hard, both intellectually and socially
+* "Balanced teams with one technical founder and one business founder raise 30% more money, have 2.9x more user growth and are 19% less likely to scale prematurely than technical or business-heavy founding teams." (Startup Genome Report)
 * There will be some people that have a hard time forming or joining a team
 * Everyone should have enough emotional intelligence to help everyone in the class team up—no founder left behind!
