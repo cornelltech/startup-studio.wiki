@@ -2,8 +2,7 @@
 
 This is the Startup Studio wiki for Spring 2015.
 
-* [[Team formation rules|Team-Formation-Rules]]
-* [[Startup idea rules|Startup-Idea-Rules]]
+* [[Team formation and startup idea rules|Team-Formation-Rules]]
 * [[Deliverables]]
 * Grading
 * Schedule (of events, scrums, studios, etc.)
