@@ -1,6 +1,6 @@
 This is the Startup Studio wiki for Spring 2015.
 
-This wiki is under construction.
+_This wiki is under construction._
 
 * [[Team formation rules|Team-Formation-Rules]]
 * Deliverables
