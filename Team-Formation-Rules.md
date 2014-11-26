@@ -1,5 +1,3 @@
-## Team Formation Rules
-
 ### Team Size
 
 * Teams of one are not permitted
