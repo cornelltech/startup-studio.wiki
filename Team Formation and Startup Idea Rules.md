@@ -28,4 +28,4 @@
 
 * Forming a team around a startup idea is hard, both intellectually and socially
 * There will be some people that have a hard time forming or joining a team
-* Everyone should have enough emotional intelligence to help everyone in the class team up—no person left behind!
+* Everyone should have enough emotional intelligence to help everyone in the class team up—no founder left behind!
