@@ -31,5 +31,6 @@
 
 * Forming a team around a startup idea is hard, both intellectually and socially
 * "Balanced teams with one technical founder and one business founder raise 30% more money, have 2.9x more user growth and are 19% less likely to scale prematurely than technical or business-heavy founding teams." (Startup Genome Report)
+* Keep in mind that Startup Studio is first and foremost for educational purposes, not commercialization purposes. For those of you seriously considering leveraging your project as a startup venture after graduation, be open to teaming with students with no intention of entrepreneurship. Your "school teams" will not adversely affect your commercial venture, and you will learn much more and often be surprised how things work out.
 * There will be some people that have a hard time forming or joining a team
 * Everyone should have enough emotional intelligence to help everyone in the class team up—no founder left behind!
