@@ -26,26 +26,27 @@
 * 12:00pm-11:00am  
 * 11:00am-12:00pm: Sprint Demos  
 
-March 3 - (GSF)
-45 mins - Group 
-45 mins - Scrum
-90 mins - Free
+**March 3: Startup Studio**  
+* 3:00pm-3:45pm: Group  
+* 3:45pm-4:30pm: Scrum  
+* 4:30pm-6:00pm: Free team time  
 
-6. March 10 –  (GSF)
-45 mins - Group 
-45 mins - Scrum
-90 mins - Free
+**March 10: Startup Studio**  
+* 3:00pm-3:45pm: Group  
+* 3:45pm-4:30pm: Scrum  
+* 4:30pm-6:00pm: Free team time  
 
-7. March 17 -  (GSF)
-45 mins - Group 
-45 mins - Scrum
-90 mins - Free
+**March 17: Startup Studio**  
+* 3:00pm-3:45pm: Group  
+* 3:45pm-4:30pm: Scrum  
+* 4:30pm-6:00pm: Free team time  
 
-8. March 24 – Business WORKSHOP (SGF)
-45 mins - Scrum 
-45 mins - Group
-90 mins - Free
-Deliverables - Product, Pitch, Deck (Version 2 of each) - and Customer Feedback, External Validation (Version 1)
+**March 24: Startup Studio**  
+**_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation (V.1)_**
+* 3:00pm-3:45pm: Scrum
+* 3:45pm-4:30pm: Group: Business Workshop
+* 4:30pm-6:00pm: Free team time 
+
 
 * Mar 26-27 – Sprint DAY 
 24 hours of company project - crunch time to move the needle
