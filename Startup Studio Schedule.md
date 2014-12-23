@@ -68,7 +68,7 @@ _24-hours to make accelerated progress on startup and demo product_
 **April 28: Startup Studio**
 * 3:00pm-6:00pm: Group: Demo Workshop 
 
-**April 30-May 1: Startup Studio Demo Day**  
+**April 30-May 1: Startup Studio Sprint & Demo Day**  
 _24-hours to demo product and iterate_
 * 12:00pm-12:00pm  
 
