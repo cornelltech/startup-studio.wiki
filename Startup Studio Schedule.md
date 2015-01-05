@@ -23,7 +23,7 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 
 **February 26-27: Startup Studio Sprint**  
 _24-hours to make accelerated progress on startup and demo product_
-* 12:00pm-12:00pm  
+* 1:00pm-1:00pm  
 
 **March 3: Startup Studio**  
 * 3:00pm-3:45pm: Group  
@@ -48,7 +48,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 
 **Mar 26-27: Startup Studio Sprint**  
 _24-hours to make accelerated progress on startup and demo product_
-* 12:00pm-12:00pm  
+* 1:00pm-1:00pm  
 
 **April 7: Startup Studio Sprint**  
 * 3:00pm-3:45pm: Group  
@@ -70,7 +70,7 @@ _24-hours to make accelerated progress on startup and demo product_
 
 **April 30-May 1: Startup Studio Sprint & Demo Day**  
 _24-hours to demo product and iterate_
-* 12:00pm-12:00pm  
+* 1:00pm-1:00pm  
 
 **May 5: Startup Studio**  
 * 3:00pm 4:30pm: Group  
