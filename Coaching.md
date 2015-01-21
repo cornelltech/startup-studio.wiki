@@ -1,1 +1,1 @@
-Coaching
+Updates on coaching resources coming soon!
