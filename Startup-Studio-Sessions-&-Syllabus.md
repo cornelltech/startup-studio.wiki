@@ -33,8 +33,8 @@ _Teams Finalized_
 
 **Required Pre-reading & Examples**  
 [Guy Kawasaki](http://blog.guykawasaki.com/2005/12/the_102030_rule.html)  
-[Airbnb deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)  
-[LinkedIn deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)  
+[Airbnb Deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)  
+[LinkedIn Deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)  
 [Best Pitch Decks](http://bestpitchdecks.com/)  
 _Team Contract to coaches due Feb. 13_
 
