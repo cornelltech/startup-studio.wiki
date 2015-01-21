@@ -1,7 +1,7 @@
 ### January
 **January 27: Startup Studio**
 * 3:00pm-4:30pm: Group: Introduction/Welcome/Materials
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **Required Prereading**  
 Paul Graham – [Do Things That Don't Scale](http://paulgraham.com/ds.html)  
@@ -19,7 +19,7 @@ _Venture Hacks_, Feld and Mendelson
 _Teams Finalized_
 * 3:00pm-3:45pm: Group   
 * 3:45pm-4:30pm: Scrum 
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **Required Prereading **  
 Roy Bahat – Introductions and the “[Forward Intro Email](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)”  
@@ -29,13 +29,13 @@ David Lee – [Business Development Introductions](http://daslee.me/business-dev
 **February 10: Startup Studio**
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **February 24: Startup Studio**  
 _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-4:30pm: Group: Customer workshop
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **February 26-27: Startup Studio Sprint**  
 _24-hours to make accelerated progress on startup and demo product_
@@ -44,23 +44,23 @@ _24-hours to make accelerated progress on startup and demo product_
 **March 3: Startup Studio**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **March 10: Startup Studio**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **March 17: Startup Studio**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **March 24: Startup Studio**  
 _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation (V.1)_
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-4:30pm: Group: Business Workshop
-* 4:30pm-6:00pm: Free team time 
+* 4:30pm-6:00pm: Studio time 
 
 **Mar 26-27: Startup Studio Sprint**  
 _24-hours to make accelerated progress on startup and demo product_
@@ -69,17 +69,17 @@ _24-hours to make accelerated progress on startup and demo product_
 **April 7: Startup Studio Sprint**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **April 14: Startup Studio Sprint**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **April 21: Startup Studio Sprint**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Free team time  
+* 4:30pm-6:00pm: Studio time  
 
 **April 28: Startup Studio**
 * 3:00pm-6:00pm: Group: Demo Workshop 
