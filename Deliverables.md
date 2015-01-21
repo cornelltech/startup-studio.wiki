@@ -1,8 +1,12 @@
-The final set of deliverables will be determined before Startup Studio kicks off in Spring 2015. Below are example deliverables that are representative of what the deliverables will be—in particular, there are both substantial technical deliverables and substantial business deliverables:
+* Weekly status reports to that studio status listserv that summarizes the week's progress, forecasts the next week's progress, and raises any blockers or risks. This should be a high level report, keeping your Startup Studio Instructor and Studio Lead in the loop of progress and challenges. _(J will provide you with this email on the first day of Startup Studio. Email her if you forgot/lost it!)_
+* V1 - Product, Deck, Pitch, Contract (Feb 24)
+* V2 - Product, Deck, Pitch; V1 - Customer Feedback, Company Values (March 17)
+* Final Demo, Product, Deck, Pitch, Customer Feedback, Company Values (May 5)
 
-* Building a usable alpha product or service that can be user-tested and demonstrated
-* Developing a high-fidelity story, presentation, and demo
-* Performing usability studies and analyses
-* Developing a market thesis and competitive analysis
-* Developing a detailed financial model and analysis
-* Developing KPIs and growth strategies
+Example Deliverables for Final Deck and Demo:
+* Usable alpha product or service that can be user-tested and demonstrated
+* High-fidelity story, presentation, and demo
+* Usability studies and analyses
+* Market thesis and competitive analysis
+* Detailed financial model and analysis
+* KPIs and growth strategies
