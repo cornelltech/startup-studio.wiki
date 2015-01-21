@@ -10,7 +10,7 @@
 
 **Bloomberg Terminal:** Contact J if interested in accessing.
 
-**Conference Lines:** [**uberconference.com**](uberconference.com), [**freeconferencecall.com**](freeconferencecall.com)
+**Conference Lines:** [**uberconference.com**](https://uberconference.com), [**freeconferencecall.com**](https://freeconferencecall.com)
 
 **Budget:** Teams that have small expenses (under a few hundred dollars) while developing their Startup Studio projects, should cover those expenses as the equivalent of lab/textbook fees. 
 
