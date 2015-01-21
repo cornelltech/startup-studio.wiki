@@ -156,7 +156,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 [Envolve at YC Demo Day](https://www.youtube.com/watch?v=ccv5G8yC2Y0) 
 
 
-### **April 30-May 1: Startup Studio Sprint & Internal Demo Day**  
+### **April 30-May 1: Startup Studio Sprint & Demo Day**  
 * 1:00pm-1:00pm  
 Final product demonstrations, selections for Open Studio made, and teams are graded.
 
