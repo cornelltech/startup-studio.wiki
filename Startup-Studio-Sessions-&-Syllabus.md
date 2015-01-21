@@ -94,6 +94,18 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
+**Required Pre-reading**  
+[Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)  
+[How to Hire](http://blog.samaltman.com/how-to-hire)  
+[The Happiness Culture](http://www.fastcompany.com/1657030/happiness-culture-zappos-isnt-company-its-mission) 
+
+**Optional Reading**  
+[What It's Like to Work for Stripe](http://blog.alexmaccaw.com/stripes-culture)  
+[The Alliance](http://reidhoffman.org/alliance-visual-summary/)  
+[Nework Literate](http://reidhoffman.org/information-age-networked-age-network-literate/)  
+[A Good Place to Work](http://www.bhorowitz.com/a_good_place_to_work)  
+[How to Work With Lawyers](http://www.bothsidesofthetable.com/2010/01/21/how-to-work-with-lawyers-at-a-startup)
+
 ### **March 24: Practitioner Office Hours**  
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-6:00pm: Scheduled Outside Practitioner Office Hours
@@ -121,15 +133,27 @@ _24-hours to make accelerated progress, move the business needle forward_
 ### **April 14: Raising Money Part 2**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time  
+* 4:30pm-6:00pm: Studio time
+
+**Required Pre-reading**  
+[Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html) 
 
 ### **April 21: Putting It All Together**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time  
+* 4:30pm-6:00pm: Studio time
 
+**Required Pre-Reading**  
+[Mark Suster - What is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)  
+[Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/ ) 
+  
 ### **April 28: Demo Day Practice**
 * 3:00pm-6:00pm: Group: Demo Workshop 
+
+**Required Previewing**  
+[Prime at Tech Stars Demo Day](https://www.youtube.com/watch?v=G5OOPb71-b0)  
+[Envolve at YC Demo Day](https://www.youtube.com/watch?v=ccv5G8yC2Y0) 
+
 
 ### **April 30-May 1: Startup Studio Sprint & Internal Demo Day**  
 * 1:00pm-1:00pm  
