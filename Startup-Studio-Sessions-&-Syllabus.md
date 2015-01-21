@@ -31,7 +31,7 @@ _Teams Finalized_
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-**Required pre-reading & examples**  
+**Required Pre-reading & Examples**  
 [Guy Kawasaki](http://blog.guykawasaki.com/2005/12/the_102030_rule.html)  
 [Airbnb deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)  
 [LinkedIn deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)  
@@ -43,7 +43,7 @@ _Team Contract to coaches due Feb. 13_
 * 3:45pm-4:30pm: Group: Customer workshop
 * 4:30pm-6:00pm: Studio time  
 
-**Required Pre-reading, video and deliverables**  
+**Required Pre-reading, Videos, and Deliverables**  
 [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)  
 [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)  
 [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)  
@@ -61,7 +61,7 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 
 ### **February 26-27: Startup Studio Sprint**  
 * 1:00pm-1:00pm  
-Practice for Demo Day: Two rounds of pitching and feedback round. Graded exercise.
+Practice for Demo Day: Two rounds of pitching and feedback; final round is graded.
 
 ## March
 ### **March 3: Growth**  
@@ -69,7 +69,7 @@ Practice for Demo Day: Two rounds of pitching and feedback round. Graded exercis
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-**Required Reading & Videos**  
+**Required Pre-reading & Videos**  
 [Jeff Jordan – Recipe for Growth](http://jeff.a16z.com/2012/01/18/a-recipe-for-growth-adding-layers-to-the-cake/)  
 [Paul Graham – Startup = Growth](http://www.paulgraham.com/growth.html)  
 [The Secret Behind Pinterests Growth](http://allthingsd.com/20121020/the-secret-behind-pinterests-growth-was-marketing-not-engineering-says-ceo-ben-silbermann/)  
@@ -81,6 +81,12 @@ Practice for Demo Day: Two rounds of pitching and feedback round. Graded exercis
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
+
+**Required Pre-reading**  
+[The Press is a Tool](https://docs.google.com/document/d/1LQxnHxQ6xO54BHcoOmgEeuhdHwWwujKuSpzQbQnlThk )
+
+**Optional Reading**  
+Jason Kincaid, _The Burned-Out Blogger's Guide to PR_
 
 ### **March 17: Culture and Hiring**  
 _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_  
@@ -98,10 +104,19 @@ _24-hours to make accelerated progress, move the business needle forward_
 * 1:00pm-1:00pm (presentations on 3/27 from 12pm-1pm)  
 
 ## April
-### **April 7: Raising Money Part 1*  
+### **April 7: Raising Money Part 1**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time  
+* 4:30pm-6:00pm: Studio time
+
+**Required Pre-reading**  
+[Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)  
+[Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
+
+**Optional Reading**  
+[Nail Your Seed Round](http://schlaf.me/post/75496048662)  
+[5 Ways to Build a 100m Business](https://medium.com/@chrija/five-ways-to-build-a-100-million-business-82ac6ea8ffd9)
+  
 
 ### **April 14: Raising Money Part 2**  
 * 3:00pm-3:45pm: Group  
