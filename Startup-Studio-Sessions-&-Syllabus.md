@@ -1,5 +1,5 @@
 ## January
-### **January 27: Startup Studio, Introduction**
+### **January 27: Introduction**
 * 3:00pm-4:30pm: Group: 
 * 4:30pm-6:00pm: Studio time  
 
@@ -15,7 +15,7 @@ Feld and Mendelson, _Venture Hacks_
 
 
 ## February
-### **February 3: Startup Studio, Be Great At Everything You Do**  
+### **February 3: Be Great At Everything You Do**  
 * 3:00pm-3:45pm: Group   
 * 3:45pm-4:30pm: Scrum 
 * 4:30pm-6:00pm: Studio time  
@@ -26,7 +26,7 @@ David Lee – [Business Development Introductions](http://daslee.me/business-dev
 _Teams Finalized_
  
 
-### **February 10: Startup Studio, How To's**
+### **February 10: How To's**
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
@@ -38,7 +38,7 @@ _Teams Finalized_
 [Best Pitch Decks](http://bestpitchdecks.com/)  
 _Team Contract to coaches due Feb. 13_
 
-### **February 24: Startup Studio, Talking to Users**  
+### **February 24: Talking to Users**  
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-4:30pm: Group: Customer workshop
 * 4:30pm-6:00pm: Studio time  
@@ -54,23 +54,23 @@ _24-hours to make accelerated progress on startup and demo product_
 * 1:00pm-1:00pm  
 
 ## March
-### **March 3: Startup Studio, Growth**  
+### **March 3: Growth**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-### **March 10: Startup Studio, Communications**  
+### **March 10: Communications**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-### **March 17: Startup Studio, Culture and Hiring**  
+### **March 17: Culture and Hiring**  
 _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation (V.1)_  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-### **March 24: Startup Studio, Practitioner Office Hours**  
+### **March 24: Practitioner Office Hours**  
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-6:00pm: Scheduled Outside Practitioner Office Hours
 
@@ -80,22 +80,22 @@ _24-hours to make accelerated progress on startup and demo product_
 * 1:00pm-1:00pm  
 
 ## April
-### **April 7: Startup Studio Sprint**  
+### **April 7: Raising Money Part 1*  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-### **April 14: Startup Studio Sprint**  
+### **April 14: Raising Money Part 2**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-### **April 21: Startup Studio Sprint**  
+### **April 21: Putting It All Together**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-### **April 28: Startup Studio**
+### **April 28: Demo Day Practice**
 * 3:00pm-6:00pm: Group: Demo Workshop 
 
 ### **April 30-May 1: Startup Studio Sprint & Demo Day**  
@@ -103,6 +103,6 @@ _24-hours to demo product and iterate_
 * 1:00pm-1:00pm  
 
 ## May
-### **May 5: Startup Studio**  
+### **May 5: Review and Wrap Up**  
 * 3:00pm 4:30pm: Group  
 * 4:30pm-6:00pm: Scrum
