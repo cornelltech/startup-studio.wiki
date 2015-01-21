@@ -60,7 +60,7 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 [30 Quotes From Adora Cheung](https://medium.com/how-to-start-a-startup/30-quotes-from-adora-cheung-on-building-product-talking-to-users-and-growing-99be820b6ad7)  
 [How to Run a User Interview](http://startupclass.samaltman.com/courses/lec16/) 
 
-### **February 26-27: Startup Studio Sprint**  
+### **February 26-27: Startup Studio Sprint** 
 * 1:00pm-1:00pm  
 Practice for Demo Day: Two rounds of pitching and feedback; final round is graded.
 
