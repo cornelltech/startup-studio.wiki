@@ -112,7 +112,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 * 3:45pm-6:00pm: Scheduled Outside Practitioner Office Hours
 
 
-### **Mar 26-27: Startup Studio Sprint**  
+### **March 26-27: Startup Studio Sprint**  
 _24-hours to make accelerated progress, move the business needle forward_
 * 1:00pm-1:00pm (presentations on 3/27 from 12pm-1pm)  
 
