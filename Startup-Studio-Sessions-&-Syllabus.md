@@ -50,7 +50,7 @@ _Team Contract to coaches due Feb. 13_
 [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)  
 _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 
-**Optional Reading**  
+**Optional Reading & Videos**  
 [Customer Intimacy](https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines/ar/1)  
 [What Makes a Marriage Work](http://www.psychologytoday.com/articles/200910/what-makes-marriage-work)  
 [BJ Foggs Behavior Model](http://www.behaviormodel.org/)  
