@@ -1,1 +1,1 @@
-Grading
+Students are graded based on both their team's execution of Startup Studio project and on their individual performance.
