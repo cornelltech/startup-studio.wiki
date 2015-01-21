@@ -90,7 +90,6 @@ Practice for Demo Day: Two rounds of pitching and feedback; final round is grade
 Jason Kincaid, _The Burned-Out Blogger's Guide to PR_
 
 ### **March 17: Culture and Hiring**  
-_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
@@ -98,7 +97,8 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 **Required Pre-reading**  
 [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)  
 [How to Hire](http://blog.samaltman.com/how-to-hire)  
-[The Happiness Culture](http://www.fastcompany.com/1657030/happiness-culture-zappos-isnt-company-its-mission) 
+[The Happiness Culture](http://www.fastcompany.com/1657030/happiness-culture-zappos-isnt-company-its-mission)  
+_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_   
 
 **Optional Reading**  
 [What It's Like to Work for Stripe](http://blog.alexmaccaw.com/stripes-culture)  
