@@ -1,13 +1,14 @@
 ***This page is under construction and updates are being made!
 
-**[proto.io:](proto.io)** All masters students have free account access for academic year.  
-
 **AWS:** coming soon!  
 
-**[Astra:](https://astra.io/partner/cornell.)**Cornell student developers get up to 1TB storage and 2TB bandwidth monthly for 6 months, a $1,140 value plus unlimited uploads, transforms and API calls.  
-[Cornell/Cornell Tech in-houre resources](http://guides.library.cornell.edu/CornellTechEntre)  
+**[Astra:](https://astra.io/partner/cornell.)** Cornell student developers get up to 1TB storage and 2TB bandwidth monthly for 6 months, a $1,140 value plus unlimited uploads, transforms and API calls.  
 
-**Library Resources:** If your project has research that needs to be done, you have access to the Cornell library resources. Here is the [link](https://confluence.cornell.edu/login.action?os_destination=%2Fpages%2Fviewpage.action%3FspaceKey%3DCTSR%26title%3DCornell%2BTech%2BLibrary%2BResources)to the library resources page under the student resources wiki. Here is the [http://guides.library.cornell.edu/CornellTechEntre](link to the online guide)the library put together for entrepreneurship research.  
+**[proto.io:](proto.io)** All masters students have free account access for academic year. 
+
+[**Cornell/Cornell Tech in-house resources**](http://guides.library.cornell.edu/CornellTechEntre)  
+
+**Library Resources:** If your project has research that needs to be done, you have access to the Cornell library resources. Here is the [**link**](https://confluence.cornell.edu/login.action?os_destination=%2Fpages%2Fviewpage.action%3FspaceKey%3DCTSR%26title%3DCornell%2BTech%2BLibrary%2BResources) to the library resources page under the student resources wiki. Here is the [**link to the online guide**](http://guides.library.cornell.edu/CornellTechEntre) the library put together for entrepreneurship research.  
 
 **Conference Lines:** [uberconference.com](uberconference.com), [freeconferencecall.com](freeconferencecall.com)
 
