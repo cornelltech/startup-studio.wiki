@@ -5,6 +5,6 @@ This is the Startup Studio wiki for Spring 2015.
 * [[Deliverables]]
 * [Resources](https://github.com/cornelltech/startup-studio/wiki/Resources)
 * Equity and intellectual property
-* Coaching
+* [Coaching](https://github.com/cornelltech/startup-studio/wiki/Coaching)
 * Grading
 
