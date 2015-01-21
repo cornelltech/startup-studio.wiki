@@ -1,6 +1,6 @@
 ## January
 ### **January 27: Introduction**
-* 3:00pm-4:30pm: Group: 
+* 3:00pm-4:30pm: Group
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
