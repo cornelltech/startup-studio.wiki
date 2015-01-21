@@ -1,6 +1,6 @@
 ### January
-**January 27: Startup Studio**
-* 3:00pm-4:30pm: Group: Introduction/Welcome/Materials
+**January 27: Startup Studio, Introduction**
+* 3:00pm-4:30pm: Group: 
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
@@ -9,13 +9,13 @@ Paul Graham – [Startup Ideas](http://www.paulgraham.com/startupideas.html)
 
 **Optional Reading**  
 Dustin Moskowitz – [Good and Bad Reasons to Become an Entrepreneur](https://medium.com/i-m-h-o/good-and-bad-reasons-to-become-an-entrepreneur-decf0766de8d)  
-_Zero to One_, Peter Thiel  
-_The Hard Thing About Hard Things_, Ben Horowitz  
-_Venture Hacks_, Feld and Mendelson
+Peter Thiel, _Zero to One_ 
+Ben Horowitz, _The Hard Thing About Hard Things_ 
+Feld and Mendelson, _Venture Hacks_
 
 
 ### February
-**February 3: Startup Studio**  
+**February 3: Startup Studio, Be Great At Everything You Do**  
 _Teams Finalized_
 * 3:00pm-3:45pm: Group   
 * 3:45pm-4:30pm: Scrum 
@@ -26,12 +26,12 @@ Roy Bahat – [Introductions and the “Forward Intro Email"](http://also.roybah
 David Lee – [Business Development Introductions](http://daslee.me/business-development-introductions)
  
 
-**February 10: Startup Studio**
+**February 10: Startup Studio, How To's**
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-**February 24: Startup Studio**  
+**February 24: Startup Studio, Talking to Users**  
 _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-4:30pm: Group: Customer workshop
@@ -41,26 +41,27 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 _24-hours to make accelerated progress on startup and demo product_
 * 1:00pm-1:00pm  
 
-**March 3: Startup Studio**  
+### March
+**March 3: Startup Studio, Growth**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-**March 10: Startup Studio**  
+**March 10: Startup Studio, Communications**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-**March 17: Startup Studio**  
+**March 17: Startup Studio, Culture and Hiring**  
+_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation (V.1)_  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
-**March 24: Startup Studio**  
-_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation (V.1)_
+**March 24: Startup Studio, Practitioner Office Hours**  
 * 3:00pm-3:45pm: Scrum
-* 3:45pm-4:30pm: Group: Business Workshop
-* 4:30pm-6:00pm: Studio time 
+* 3:45pm-6:00pm: Scheduled Outside Practitioner Office Hours
+
 
 **Mar 26-27: Startup Studio Sprint**  
 _24-hours to make accelerated progress on startup and demo product_
