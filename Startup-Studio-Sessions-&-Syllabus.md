@@ -44,11 +44,21 @@ _Team Contract to coaches due Feb. 13_
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading, video and deliverables**  
-[Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)Your App Makes Me Fat  
+[Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)  
 [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)  
 [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)  
 [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)  
 _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
+
+**Optional Reading**  
+[Customer Intimacy](https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines/ar/1)  
+[What Makes a Marriage Work](http://www.psychologytoday.com/articles/200910/what-makes-marriage-work BJ Foggs Behavior Model - http://www.behaviormodel.org/)  
+[Creating Passionate Users](http://headrush.typepad.com/)  
+[Have You Tried Talking To Your Customers](http://blog.intercom.io/have-you-tried-talking-to-your-customers/)  
+[Talking With Your Users Is a Bad Idea](http://blog.twoodo.com/972/talking-with-your-users-and-customers-is-a-bad-idea/)  
+[30 Quotes From Adora Cheung](https://medium.com/how-to-start-a-startup/30-quotes-from-adora-cheung-on-building-product-talking-to-users-and-growing-99be820b6ad7)  
+[How to Run a User Interview](http://startupclass.samaltman.com/courses/lec16/) 
+
 
 ### **February 26-27: Startup Studio Sprint**  
 * 1:00pm-1:00pm  
