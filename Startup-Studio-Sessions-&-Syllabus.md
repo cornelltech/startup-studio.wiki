@@ -113,8 +113,8 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 
 
 ### **March 26-27: Startup Studio Sprint**  
-_24-hours to make accelerated progress, move the business needle forward_
 * 1:00pm-1:00pm (presentations on 3/27 from 12pm-1pm)  
+24-hours to make accelerated progress, and move the business needle forward.
 
 ## April
 ### **April 7: Raising Money Part 1**  
@@ -158,7 +158,7 @@ _24-hours to make accelerated progress, move the business needle forward_
 
 ### **April 30-May 1: Startup Studio Sprint & Internal Demo Day**  
 * 1:00pm-1:00pm  
-Final produce demonstrations, selections for Open Studio made, and teams are graded.
+Final product demonstrations, selections for Open Studio made, and teams are graded.
 
 ## May
 ### **May 5: Review and Wrap Up**  
