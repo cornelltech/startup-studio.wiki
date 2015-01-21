@@ -3,7 +3,7 @@
 * 3:00pm-4:30pm: Group: Introduction/Welcome/Materials
 * 4:30pm-6:00pm: Studio time  
 
-**Required Prereading**  
+**Required Pre-reading**  
 Paul Graham – [Do Things That Don't Scale](http://paulgraham.com/ds.html)  
 Paul Graham – [Startup Ideas](http://www.paulgraham.com/startupideas.html)  
 
@@ -21,8 +21,8 @@ _Teams Finalized_
 * 3:45pm-4:30pm: Scrum 
 * 4:30pm-6:00pm: Studio time  
 
-**Required Prereading **  
-Roy Bahat – Introductions and the “[Forward Intro Email](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)”  
+**Required Pre-reading**  
+Roy Bahat – [Introductions and the “Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
 David Lee – [Business Development Introductions](http://daslee.me/business-development-introductions)
  
 
