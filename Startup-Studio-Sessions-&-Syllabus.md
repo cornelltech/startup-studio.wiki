@@ -157,6 +157,7 @@ _24-hours to make accelerated progress, move the business needle forward_
 
 ### **April 30-May 1: Startup Studio Sprint & Internal Demo Day**  
 * 1:00pm-1:00pm  
+Final produce demonstrations, selections for Open Studio made, and teams are graded.
 
 ## May
 ### **May 5: Review and Wrap Up**  
