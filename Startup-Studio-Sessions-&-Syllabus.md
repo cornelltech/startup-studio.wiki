@@ -52,7 +52,8 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 
 **Optional Reading**  
 [Customer Intimacy](https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines/ar/1)  
-[What Makes a Marriage Work](http://www.psychologytoday.com/articles/200910/what-makes-marriage-work BJ Foggs Behavior Model - http://www.behaviormodel.org/)  
+[What Makes a Marriage Work](http://www.psychologytoday.com/articles/200910/what-makes-marriage-work)  
+[BJ Foggs Behavior Model](http://www.behaviormodel.org/)  
 [Creating Passionate Users](http://headrush.typepad.com/)  
 [Have You Tried Talking To Your Customers](http://blog.intercom.io/have-you-tried-talking-to-your-customers/)  
 [Talking With Your Users Is a Bad Idea](http://blog.twoodo.com/972/talking-with-your-users-and-customers-is-a-bad-idea/)  
