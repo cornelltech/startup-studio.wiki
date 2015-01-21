@@ -43,7 +43,7 @@ _Team Contract to coaches due Feb. 13_
 * 3:45pm-4:30pm: Group: Customer workshop
 * 4:30pm-6:00pm: Studio time  
 
-**Required Pre-reading, Videos, and Deliverables**  
+**Required Pre-reading, Videos, & Deliverables**  
 [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)  
 [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)  
 [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)  
