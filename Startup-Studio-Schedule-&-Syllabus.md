@@ -21,6 +21,11 @@ _Teams Finalized_
 * 3:45pm-4:30pm: Scrum 
 * 4:30pm-6:00pm: Free team time  
 
+**Required Prereading **  
+Roy Bahat – Introductions and the “[Forward Intro Email](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)”  
+David Lee – [Business Development Introductions](http://daslee.me/business-development-introductions)
+ 
+
 **February 10: Startup Studio**
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
