@@ -4,11 +4,11 @@
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
-Paul Graham – [Do Things That Don't Scale](http://paulgraham.com/ds.html)  
-Paul Graham – [Startup Ideas](http://www.paulgraham.com/startupideas.html)  
+[Paul Graham – Do Things That Don't Scale](http://paulgraham.com/ds.html)  
+[Paul Graham – Startup Ideas](http://www.paulgraham.com/startupideas.html)  
 
 **Optional Reading**  
-Dustin Moskowitz – [Good and Bad Reasons to Become an Entrepreneur](https://medium.com/i-m-h-o/good-and-bad-reasons-to-become-an-entrepreneur-decf0766de8d)  
+[Dustin Moskowitz – Good and Bad Reasons to Become an Entrepreneur](https://medium.com/i-m-h-o/good-and-bad-reasons-to-become-an-entrepreneur-decf0766de8d)  
 Peter Thiel, _Zero to One_  
 Ben Horowitz, _The Hard Thing About Hard Things_  
 Feld and Mendelson, _Venture Hacks_
@@ -21,8 +21,8 @@ Feld and Mendelson, _Venture Hacks_
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
-Roy Bahat – [Introductions and the “Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)  
-David Lee – [Business Development Introductions](http://daslee.me/business-development-introductions)  
+[Roy Bahat – Introductions and the “Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)  
+[David Lee – Business Development Introductions](http://daslee.me/business-development-introductions)  
 _Teams Finalized_
  
 
@@ -59,9 +59,9 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 [30 Quotes From Adora Cheung](https://medium.com/how-to-start-a-startup/30-quotes-from-adora-cheung-on-building-product-talking-to-users-and-growing-99be820b6ad7)  
 [How to Run a User Interview](http://startupclass.samaltman.com/courses/lec16/) 
 
-
 ### **February 26-27: Startup Studio Sprint**  
 * 1:00pm-1:00pm  
+Practice for Demo Day: Two rounds of pitching and feedback round. Graded exercise.
 
 ## March
 ### **March 3: Growth**  
@@ -69,13 +69,21 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
+**Required Reading & Videos**  
+[Jeff Jordan – Recipe for Growth](http://jeff.a16z.com/2012/01/18/a-recipe-for-growth-adding-layers-to-the-cake/)  
+[Paul Graham – Startup = Growth](http://www.paulgraham.com/growth.html)  
+[The Secret Behind Pinterests Growth](http://allthingsd.com/20121020/the-secret-behind-pinterests-growth-was-marketing-not-engineering-says-ceo-ben-silbermann/)  
+[Chamath](https://www.youtube.com/watch?v=raIUQP71SBU&feature=youtu.be&t=29s)  
+[Growth Accounting at Facebook](https://www.facebook.com/photo.php?v=3707283286197) 
+  
+
 ### **March 10: Communications**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
 ### **March 17: Culture and Hiring**  
-_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation (V.1)_  
+_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
@@ -86,8 +94,8 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 
 
 ### **Mar 26-27: Startup Studio Sprint**  
-_24-hours to make accelerated progress on startup and demo product_
-* 1:00pm-1:00pm  
+_24-hours to make accelerated progress, move the business needle forward_
+* 1:00pm-1:00pm (presentations on 3/27 from 12pm-1pm)  
 
 ## April
 ### **April 7: Raising Money Part 1*  
@@ -108,8 +116,7 @@ _24-hours to make accelerated progress on startup and demo product_
 ### **April 28: Demo Day Practice**
 * 3:00pm-6:00pm: Group: Demo Workshop 
 
-### **April 30-May 1: Startup Studio Sprint & Demo Day**  
-_24-hours to demo product and iterate_
+### **April 30-May 1: Startup Studio Sprint & Internal Demo Day**  
 * 1:00pm-1:00pm  
 
 ## May
