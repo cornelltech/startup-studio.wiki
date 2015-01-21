@@ -55,7 +55,7 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 [What Makes a Marriage Work](http://www.psychologytoday.com/articles/200910/what-makes-marriage-work)  
 [BJ Foggs Behavior Model](http://www.behaviormodel.org/)  
 [Creating Passionate Users](http://headrush.typepad.com/)  
-[Have You Tried Talking To Your Customers](http://blog.intercom.io/have-you-tried-talking-to-your-customers/)  
+[Have You Tried Talking to Your Customers](http://blog.intercom.io/have-you-tried-talking-to-your-customers/)  
 [Talking With Your Users Is a Bad Idea](http://blog.twoodo.com/972/talking-with-your-users-and-customers-is-a-bad-idea/)  
 [30 Quotes From Adora Cheung](https://medium.com/how-to-start-a-startup/30-quotes-from-adora-cheung-on-building-product-talking-to-users-and-growing-99be820b6ad7)  
 [How to Run a User Interview](http://startupclass.samaltman.com/courses/lec16/) 
