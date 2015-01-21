@@ -56,8 +56,8 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 [BJ Foggs Behavior Model](http://www.behaviormodel.org/)  
 [Creating Passionate Users](http://headrush.typepad.com/)  
 [Have You Tried Talking to Your Customers](http://blog.intercom.io/have-you-tried-talking-to-your-customers/)  
-[Talking With Your Users Is a Bad Idea](http://blog.twoodo.com/972/talking-with-your-users-and-customers-is-a-bad-idea/)  
-[30 Quotes From Adora Cheung](https://medium.com/how-to-start-a-startup/30-quotes-from-adora-cheung-on-building-product-talking-to-users-and-growing-99be820b6ad7)  
+[Talking with Your Users Is a Bad Idea](http://blog.twoodo.com/972/talking-with-your-users-and-customers-is-a-bad-idea/)  
+[30 Quotes from Adora Cheung](https://medium.com/how-to-start-a-startup/30-quotes-from-adora-cheung-on-building-product-talking-to-users-and-growing-99be820b6ad7)  
 [How to Run a User Interview](http://startupclass.samaltman.com/courses/lec16/) 
 
 ### **February 26-27: Startup Studio Sprint** 
@@ -84,7 +84,7 @@ Practice for Demo Day: Two rounds of pitching and feedback; final round is grade
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
-[The Press is a Tool](https://docs.google.com/document/d/1LQxnHxQ6xO54BHcoOmgEeuhdHwWwujKuSpzQbQnlThk )
+[The Press Is a Tool](https://docs.google.com/document/d/1LQxnHxQ6xO54BHcoOmgEeuhdHwWwujKuSpzQbQnlThk )
 
 **Optional Reading**  
 Jason Kincaid, _The Burned-Out Blogger's Guide to PR_
@@ -105,7 +105,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 [The Alliance](http://reidhoffman.org/alliance-visual-summary/)  
 [Nework Literate](http://reidhoffman.org/information-age-networked-age-network-literate/)  
 [A Good Place to Work](http://www.bhorowitz.com/a_good_place_to_work)  
-[How to Work With Lawyers](http://www.bothsidesofthetable.com/2010/01/21/how-to-work-with-lawyers-at-a-startup)
+[How to Work with Lawyers](http://www.bothsidesofthetable.com/2010/01/21/how-to-work-with-lawyers-at-a-startup)
 
 ### **March 24: Practitioner Office Hours**  
 * 3:00pm-3:45pm: Scrum
@@ -145,7 +145,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 * 4:30pm-6:00pm: Studio time
 
 **Required Pre-Reading**  
-[Mark Suster - What is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)  
+[Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)  
 [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/ ) 
   
 ### **April 28: Demo Day Practice**
