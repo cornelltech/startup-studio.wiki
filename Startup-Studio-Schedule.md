@@ -3,6 +3,17 @@
 * 3:00pm-4:30pm: Group: Introduction/Welcome/Materials
 * 4:30pm-6:00pm: Free team time  
 
+**Required Prereading**  
+Paul Graham – [Do Things That Don't Scale](http://paulgraham.com/ds.html)  
+Paul Graham – [Startup Ideas](http://www.paulgraham.com/startupideas.html)  
+
+**Optional Reading**  
+Dustin Moskowitz – [Good and Bad Reasons to Become an Entrepreneur](https://medium.com/i-m-h-o/good-and-bad-reasons-to-become-an-entrepreneur-decf0766de8d)  
+_Zero to One_, Peter Thiel  
+_The Hard Thing About Hard Things_, Ben Horowitz  
+_Venture Hacks_, Feld and Mendelson
+
+
 ### February
 **February 3: Startup Studio**  
 _Teams Finalized_
