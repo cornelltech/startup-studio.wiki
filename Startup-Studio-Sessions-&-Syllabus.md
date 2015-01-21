@@ -16,14 +16,14 @@ Feld and Mendelson, _Venture Hacks_
 
 ### February
 **February 3: Startup Studio, Be Great At Everything You Do**  
-_Teams Finalized_
 * 3:00pm-3:45pm: Group   
 * 3:45pm-4:30pm: Scrum 
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
 Roy Bahat – [Introductions and the “Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)  
-David Lee – [Business Development Introductions](http://daslee.me/business-development-introductions)
+David Lee – [Business Development Introductions](http://daslee.me/business-development-introductions)  
+_Teams Finalized_
  
 
 **February 10: Startup Studio, How To's**
@@ -35,13 +35,21 @@ David Lee – [Business Development Introductions](http://daslee.me/business-dev
 [Guy Kawasaki](http://blog.guykawasaki.com/2005/12/the_102030_rule.html)  
 [Airbnb deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)  
 [LinkedIn deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)  
-[Best Pitch Decks](http://bestpitchdecks.com/) 
+[Best Pitch Decks](http://bestpitchdecks.com/)  
+_Team Contract to coaches due Feb. 13_
 
 **February 24: Startup Studio, Talking to Users**  
-_Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-4:30pm: Group: Customer workshop
 * 4:30pm-6:00pm: Studio time  
+
+Required Pre-reading, videp and deliverables  
+Your App Makes Me Fat - http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat
+[What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/) - 
+[10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
+[Creative Mornings with Ben Chesnut](http://vimeo.com/34081566) 
+  
+_Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 
 **February 26-27: Startup Studio Sprint**  
 _24-hours to make accelerated progress on startup and demo product_
