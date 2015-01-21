@@ -40,7 +40,7 @@ _Team Contract to coaches due Feb. 13_
 
 ### **February 24: Talking to Users**  
 * 3:00pm-3:45pm: Scrum
-* 3:45pm-4:30pm: Group: Customer workshop
+* 3:45pm-4:30pm: Group: Customer Workshop
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading, Videos, & Deliverables**  
