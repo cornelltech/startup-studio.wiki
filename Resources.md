@@ -6,7 +6,7 @@
 
 **Astra:** [**Cornell Student developers get up to 1TB storage and 2TB bandwidth monthy for 6 months**](https://astra.io/partner/cornell) for 6 months, a $1,140 value plus unlimited uploads, transforms and API calls.  
 
-**proto.io:** All masters students have [**free account access**](proto.io) for academic year. 
+**proto.io:** All masters students have [**free account access**](https://proto.io/) for academic year. 
 
 **Bloomberg Terminal:** Contact J if interested in accessing.
 
