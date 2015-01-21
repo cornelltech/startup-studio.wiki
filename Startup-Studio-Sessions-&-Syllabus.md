@@ -118,7 +118,7 @@ _24-hours to make accelerated progress, move the business needle forward_
 
 ## April
 ### **April 7: Raising Money Part 1**  
-* 3:00pm-3:45pm: Group  
+* 3:00pm-3:45pm: Group: VC Panel  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time
 
@@ -132,7 +132,7 @@ _24-hours to make accelerated progress, move the business needle forward_
   
 
 ### **April 14: Raising Money Part 2**  
-* 3:00pm-3:45pm: Group  
+* 3:00pm-3:45pm: Group: VC Panel  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time
 
