@@ -78,7 +78,7 @@ Practice for Demo Day: Two rounds of pitching and feedback; final round is grade
 [Growth Accounting at Facebook](https://www.facebook.com/photo.php?v=3707283286197) 
   
 
-### **March 10: Communications**  
+### **March 10: Build a Brand**  
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
