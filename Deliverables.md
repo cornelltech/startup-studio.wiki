@@ -2,6 +2,7 @@
 * V.1 - Product, Deck, Pitch, Contract (Feb 24)
 * V.2 - Deliverables: Product, Pitch, Deck; V.1 - Customer Feedback, External Validation, Company Values (March 17)
 * Final Demo, Product, Deck, Pitch, Customer Feedback, Company Values (May 5)
+* Presentation and demo of product at external NYC Tech event.
 
 Example Deliverables for Final Deck and Demo:
 * Usable alpha product or service that can be user-tested and demonstrated
