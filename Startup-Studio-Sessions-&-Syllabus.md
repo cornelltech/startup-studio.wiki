@@ -103,7 +103,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 **Optional Reading**  
 [What It's Like to Work for Stripe](http://blog.alexmaccaw.com/stripes-culture)  
 [The Alliance](http://reidhoffman.org/alliance-visual-summary/)  
-[Nework Literate](http://reidhoffman.org/information-age-networked-age-network-literate/)  
+[Network Literate](http://reidhoffman.org/information-age-networked-age-network-literate/)  
 [A Good Place to Work](http://www.bhorowitz.com/a_good_place_to_work)  
 [How to Work with Lawyers](http://www.bothsidesofthetable.com/2010/01/21/how-to-work-with-lawyers-at-a-startup)
 
