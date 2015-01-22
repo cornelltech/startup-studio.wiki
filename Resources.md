@@ -8,6 +8,8 @@
 
 **proto.io:** All masters students have [**free account access**](https://proto.io/) for academic year. 
 
+**Digital Portfolio:** [**Portfolium**](https://portfolium.com/) accounts are free to create.
+
 **Bloomberg Terminal:** Contact J if interested in accessing.
 
 **Conference Lines:** [**uberconference.com**](https://www.uberconference.com/), [**freeconferencecall.com**](https://www.freeconferencecall.com)
