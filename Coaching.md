@@ -1,4 +1,4 @@
-### **Team Coaching – Startup Studio Teams**  
+### **Team Coaching**  
 
 As you head into the final term for this program, we want to ensure you continue to receive the benefit of coaching support as you form a new team structure. As a result, we will have 2 formal team coaching activities in the coming months for you to participate in.
 
