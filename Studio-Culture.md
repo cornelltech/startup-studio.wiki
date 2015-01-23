@@ -1,4 +1,4 @@
-The Studio is a pivotal part of Cornell Tech and its culture. Below are some guidelines to make sure we preserve the integrity and culture of the Studio.
+The Studio is a pivotal part of Cornell Tech and its culture. Below are some guidelines to make sure we maintain the Studio culture.
 
 * No laptops while external guests are speaking. We want to ensure the sessions are interactive, and guests receive everyone's full attention.  
 
