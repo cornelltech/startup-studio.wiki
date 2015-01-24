@@ -1,4 +1,4 @@
-The Studio is a pivotal part of Cornell Tech and its culture. Below are some guidelines to make sure we maintain the Studio culture.
+The Studio is a pivotal part of Cornell Tech and its culture. Below are some guidelines to support a healthy Studio culture:
 
 * No laptops while external guests are speaking. We want to ensure the sessions are interactive, and guests receive everyone's full attention.  
 
@@ -6,7 +6,7 @@ The Studio is a pivotal part of Cornell Tech and its culture. Below are some gui
 
 * Pick up after yourself in the Studio (and classrooms).  
 
-* After scrum  or other small meetings, please arrange the classroom back to the traditional classroom seating. 
+* If you meet in a classroom to scrum or work, please arrange the classroom back to the traditional classroom seating before you leave.
 
 * Conversations and other practicums may require a prescribed set-up. Please be aware that you may be asked to move if you are working in the Studio.
 
