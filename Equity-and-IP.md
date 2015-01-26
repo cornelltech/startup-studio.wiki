@@ -2,7 +2,7 @@
 
 Some Startup Studio teams may choose to leverage their Startup Studio projects and co-found real startup companies after graduation. At that time, the co-founders will capitalize the company, which includes establishing relative equity positions of the co-founders, initial employees, advisors, and other participants of the company.
 
-For the purposes of Startup Studio, teams should not be concerned with their equity positions (other than to understand the concept intellectually). Startup Studio is for academic purposes, and the level of effort of students should be not confused with "sweat equity" in a real startup company: all students on the team are full-time students and have demanding academic loads, of which Startup Studio is a small part.
+For the purposes of Startup Studio, teams should not be concerned with their equity positions (other than to understand the concept intellectually). Startup Studio is for academic purposes, and the level of effort of students should not be confused with "sweat equity" in a real startup company: all students on the team are full-time students and have demanding academic loads, of which Startup Studio is a small part.
 
 However, teams who intend to found real companies after graduation based on their Startup Studio projects are recommended to attend the extracurricular Spinout Clinic near the end of the semester. At the Clinic, students will learn about typical equity structures for startups and be connected to startup lawyers that can advise and facilitate the legal process of capitalization. At this time, nearing graduation, teams will be in a position to assess the forward-looking commitments of their teammates and capitalize the new venture appropriately.
 
