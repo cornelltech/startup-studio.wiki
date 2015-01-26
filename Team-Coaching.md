@@ -15,3 +15,4 @@ You will be asked to complete and submit a brief reflection journal of your over
 
 Meeting: end April/early May 2015
  
+[Coach Profiles](https://github.com/cornelltech/startup-studio/blob/master/Coach%20Profiles.pdf)
