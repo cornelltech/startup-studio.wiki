@@ -1,5 +1,5 @@
-## January
-### **January 27: Introduction**
+## February
+### **Feb 3: Introduction**
 * 3:00pm-4:30pm: Group
 * 4:30pm-6:00pm: Studio time  
 
@@ -13,9 +13,7 @@ Peter Thiel, _Zero to One_
 Ben Horowitz, _The Hard Thing About Hard Things_  
 Feld and Mendelson, _Venture Hacks_
 
-
-## February
-### **February 3: Be Great At Everything You Do**  
+### **February 10: Be Great At Everything You Do**  
 * 3:00pm-3:45pm: Group   
 * 3:45pm-4:30pm: Scrum 
 * 4:30pm-6:00pm: Studio time  
@@ -23,10 +21,11 @@ Feld and Mendelson, _Venture Hacks_
 **Required Pre-reading**  
 [Roy Bahat – Introductions and the “Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)  
 [David Lee – Business Development Introductions](http://daslee.me/business-development-introductions)  
-_Teams Finalized_
+_Teams Finalized_  
+_Team Contract to coaches due Feb. 13_
  
 
-### **February 10: How To's**
+### **February 24: How To's**
 * 3:00pm-3:45pm: Group  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
@@ -36,9 +35,16 @@ _Teams Finalized_
 [Airbnb Deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)  
 [LinkedIn Deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)  
 [Best Pitch Decks](http://bestpitchdecks.com/)  
-_Team Contract to coaches due Feb. 13_
 
-### **February 24: Talking to Users**  
+
+
+### **February 26-27: Startup Studio Sprint** 
+* 1:00pm-1:00pm  
+Practice for Demo Day: Two rounds of pitching and feedback; final round is graded.
+
+
+## March
+### **March 3: Talking to Users**  
 * 3:00pm-3:45pm: Scrum
 * 3:45pm-4:30pm: Group: Customer Workshop
 * 4:30pm-6:00pm: Studio time  
@@ -58,19 +64,7 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
 [Have You Tried Talking to Your Customers](http://blog.intercom.io/have-you-tried-talking-to-your-customers/)  
 [Talking with Your Users Is a Bad Idea](http://blog.twoodo.com/972/talking-with-your-users-and-customers-is-a-bad-idea/)  
 [30 Quotes from Adora Cheung](https://medium.com/how-to-start-a-startup/30-quotes-from-adora-cheung-on-building-product-talking-to-users-and-growing-99be820b6ad7)  
-[How to Run a User Interview](http://startupclass.samaltman.com/courses/lec16/) 
-
-### **February 26-27: Startup Studio Sprint** 
-* 1:00pm-1:00pm  
-Practice for Demo Day: Two rounds of pitching and feedback; final round is graded.
-
-## March
-### **March 3: Growth**  
-* 3:00pm-3:45pm: Group  
-* 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time  
-
-**Required Pre-reading & Videos**  
+[How to Run a User Interview](http://startupclass.samaltman.com/courses/lec16/)  
 [Jeff Jordan – Recipe for Growth](http://jeff.a16z.com/2012/01/18/a-recipe-for-growth-adding-layers-to-the-cake/)  
 [Paul Graham – Startup = Growth](http://www.paulgraham.com/growth.html)  
 [The Secret Behind Pinterests Growth](http://allthingsd.com/20121020/the-secret-behind-pinterests-growth-was-marketing-not-engineering-says-ceo-ben-silbermann/)  
