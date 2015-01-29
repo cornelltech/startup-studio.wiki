@@ -3,7 +3,7 @@ As you head into the final term for this program, we want to ensure you continue
 **1. Team Alignment Session:**  
 This will be a virtual meeting (teleconference) with your team coach to review and discuss your team agreement in order to get you set up strongly as you begin to work in more detail on your project. In a facilitated conversation, the team coach will focus the call to ensure there is alignment of expectations around working together; roles, commitments, quality expectations, etc. This will be a great opportunity to share with each other the experience you had on your previous team, and what feedback you received from your colleagues prior to the winter break.  
 
-_In preparation for this meeting, your team will be required to submit via email their team contract to their team coach by end of day Friday, February 13th, 2015._
+_In preparation for this meeting, your team will be required to submit via email their team contract to their team coach by end of day Friday, February 20th, 2015._
 
 Meeting: mid-­‐end February 2015
 
