@@ -101,9 +101,9 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 [A Good Place to Work](http://www.bhorowitz.com/a_good_place_to_work)  
 [How to Work with Lawyers](http://www.bothsidesofthetable.com/2010/01/21/how-to-work-with-lawyers-at-a-startup)
 
-### **March 24: Practitioner Office Hours**  
+### **March 24: Studio Time**  
 * 3:00pm-3:45pm: Scrum
-* 3:45pm-6:00pm: Scheduled Outside Practitioner Office Hours
+* 3:45pm-6:00pm: Studio time
 
 
 ### **March 26-27: Startup Studio Sprint**  
