@@ -112,9 +112,11 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 
 ## April
 ### **April 7: Raising Money Part 1**  
-* 3:00pm-3:45pm: Group: VC Panel  
-* 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time
+* 3:00pm-4:00pm: Group: VC Panel  
+* 4:00pm-4:30pm: Scrum  
+* 4:30pm-6:00pm: Presentation Skills  
+* 6:30pm-8:00pm: Presentation Skills Clinic (Optional)
+
 
 **Required Pre-reading**  
 [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)  
