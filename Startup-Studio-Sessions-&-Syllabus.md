@@ -35,6 +35,7 @@ _Team Contract to coaches due Feb. 20_
 [Airbnb Deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)  
 [LinkedIn Deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)  
 [Best Pitch Decks](http://bestpitchdecks.com/)  
+[NextView Ventures](http://nextviewventures.com/blog/free-startup-pitch-decks-template/)  
 
 
 
