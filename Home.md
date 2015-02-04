@@ -7,5 +7,6 @@ This is the Startup Studio wiki for Spring 2015.
 * [[Equity and IP]]
 * [Coaching](https://github.com/cornelltech/startup-studio/wiki/Coaching)
 * [Grading](https://github.com/cornelltech/startup-studio/wiki/Grading)
+* [Studio Culture](https://github.com/cornelltech/startup-studio/wiki/Studio-Culture)
 * [External Pitching Circuit](https://github.com/cornelltech/startup-studio/wiki/External-Pitching-Circuit)
 
