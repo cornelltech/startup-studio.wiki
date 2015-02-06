@@ -41,7 +41,7 @@ _Team Contract to coaches due Feb. 20_
 
 ### **February 26-27: Startup Studio Sprint** 
 * 1:00pm-1:00pm  
-Practice for Demo Day: Two rounds of pitching and feedback; final round is graded.
+Practice for Demo Day: Two rounds of pitching and feedback.
 
 
 ## March
@@ -155,7 +155,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 
 ### **April 30-May 1: Startup Studio Sprint & Demo Day**  
 * 1:00pm-1:00pm  
-Final product demonstrations, selections for Open Studio made, and teams are graded.
+Final product demonstrations and selections for Open Studio are made.
 
 ## May
 ### **May 5: Review and Wrap Up**  
