@@ -11,7 +11,7 @@ _example: [Name] is the best way to throw a party, we provide all the supplies a
 
 * V.1 - Product, Deck, Pitch, Contract (March 3)
 * V.2 - Deliverables: Product, Pitch, Deck; V.1 - Customer Feedback, External Validation, Company Values (March 17)
-* Final Demo, Product, Deck, Pitch, Customer Feedback, Company Values (May 5)
+* Final Demo, Product, Deck, Pitch, Customer Feedback, Company Values (May 1)
 
 
 Example Deliverables for Final Deck and Demo:
