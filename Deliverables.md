@@ -1,4 +1,14 @@
-* Weekly status reports to the Startup Studio Instructor and Studio Leads that summarizes the week's progress, forecasts the next week's progress, and raises any blockers or risks. _(J will provide you with this email on the first day of Startup Studio. Email her if you forgot/lost it!)_
+* Weekly status reports to the Startup Studio Instructor and Studio Leads that summarizes the week's progress, forecasts the next week's progress, and raises any blockers or risks. _(J will provide you with this email on the first day of Startup Studio. Email her if you forgot/lost it!)_  
+
+1. Include your company name in the subject at the end in brackets.  
+_example: Weekly Update (Date/version) [Team Name]_
+
+1. At the top of each week, please include your one line narrative - change this as you refine it.  
+_example: [Name] is the best way to throw a party, we provide all the supplies and stuff._ 
+
+1. Past Week/Next Week. That's the ideal format for these. Bullet points or lists.  
+1. Mention any challenges you are facing.  
+
 * V.1 - Product, Deck, Pitch, Contract (Feb 24)
 * V.2 - Deliverables: Product, Pitch, Deck; V.1 - Customer Feedback, External Validation, Company Values (March 17)
 * Final Demo, Product, Deck, Pitch, Customer Feedback, Company Values (May 5)
