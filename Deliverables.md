@@ -9,7 +9,7 @@ _example: [Name] is the best way to throw a party, we provide all the supplies a
 1. Past Week/Next Week. That's the ideal format for these. Bullet points or lists.  
 1. Mention any challenges you are facing.  
 
-* V.1 - Product, Deck, Pitch, Contract (Feb 24)
+* V.1 - Product, Deck, Pitch, Contract (March 3)
 * V.2 - Deliverables: Product, Pitch, Deck; V.1 - Customer Feedback, External Validation, Company Values (March 17)
 * Final Demo, Product, Deck, Pitch, Customer Feedback, Company Values (May 5)
 
