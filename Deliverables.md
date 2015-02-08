@@ -7,7 +7,7 @@ _example: Weekly Update (Date/version) [Team Name]_
 _example: [Name] is the best way to throw a party, we provide all the supplies and stuff._ 
 
 1. Past Week/Next Week. That's the ideal format for these. Bullet points or lists.  
-1. Mention any challenges you are facing.  
+1. Blockers/Risks. Call out any blockers or risks that you need urgent help with and that could delay your project if not addressed soon.  
 
 * V.1 - Product, Deck, Pitch, Contract (March 3)
 * V.2 - Deliverables: Product, Pitch, Deck; V.1 - Customer Feedback, External Validation, Company Values (March 17)
