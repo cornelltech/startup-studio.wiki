@@ -21,7 +21,7 @@ Feld and Mendelson, _Venture Hacks_
 **Required Pre-reading**  
 [Roy Bahat – Introductions and the “Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)  
 [David Lee – Business Development Introductions](http://daslee.me/business-development-introductions)  
-[Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/) 
+[Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)  
 _Teams Finalized_  
 _Team Contract to coaches due Feb. 20_
  
