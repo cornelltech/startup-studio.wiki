@@ -1,4 +1,4 @@
-* To receive full consideration an entry must follow all the rules described below, be submitted before the deadline, and fully complete the official submission form.
+To receive full consideration an entry must follow all the rules described below, be submitted before the deadline, and fully complete the official submission form.
 * An entering team must be composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or graduates in the previous academic year.
 * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
 * Cornell University faculty and staff may be members of entrant teams.
