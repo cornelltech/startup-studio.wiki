@@ -3,6 +3,6 @@ The Cornell Tech Startup Awards are invested in gap-stage startups founded by on
 Teams are awarded capital plus one year of free co-working space. Startup Awards are intended for post-graduate startup opportunities that are too early for seed funding and unable to be self-funded.
 
 * [Specific award details](https://github.com/cornelltech/startup-studio/wiki/Startup-Awards-Details)
-* Rules and eligibility
+* [Rules and eligibility](https://github.com/cornelltech/startup-studio/wiki/Rules-and-Eligibility)
 * Important dates
 * Application
