@@ -1,6 +1,6 @@
 To receive full consideration for a Seed Award, teams must follow all the rules described below, fully complete the official application, submit the application before the deadline, and qualify by demo'ing during the final Startup Studio Sprint.
 * **Team makeup** 
-     * An entering team must be composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or graduates in the previous academic year.
+     * An entering team must be composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or graduated in the previous academic year.
      * Cornell University faculty and staff may be members of entrant teams.
 
 * **Awards per team** 
