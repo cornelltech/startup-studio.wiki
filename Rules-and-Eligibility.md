@@ -13,7 +13,7 @@ To receive full consideration for a Seed Award, teams must follow all the rules 
 * **Legal entity formation, ownership, and IP** 
      * Entrants must provide a full cap table disclosing all equity holders, their role such as team member, IP rights holder, advisor, etc., and their equity share.
      * The team member(s) who are or were enrolled in Startup Studio must have comparable equity interest to those not enrolled in Startup Studio.
-     * Entrants are urged to consult with appropriate advisors or legal counsel regarding any intellectual property protections related to their submission; i.e., by appropriate intellectual property filings, notices, (patent, copyright, etc).
+     * Entrants are urged to consult with appropriate advisors or legal counsel regarding any intellectual property protections related to their submission (intellectual property filings, notices, patents, copyrights, etc).
 
 * **Other Investments** 
      * Entrants must not have accepted equity investment of more than $50,000, including any funding in exchange for future promise of equity (such as convertible securities, promissory notes, etc.). 
