@@ -6,7 +6,7 @@
  
 * Each team gives their latest quick pitch, a brief status update, raises any blockers or risks they are facing, and shares any learnings that would be valuable to the group. Scrum is not just a status update.  
 
-* Keep the everyone in the room engaged. When a team is presenting, ask other students for their opinions, feedback, advice, help, etc.  
+* Keep everyone in the room engaged. When a team is presenting, ask other students for their opinions, feedback, advice, help, etc.  
 
 * Scrum is primarily an opportunity for students to learn from each other's experiences. Find teaching moments within a given team’s update that are valuable lessons for everyone in the room. 
  
