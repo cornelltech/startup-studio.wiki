@@ -1,6 +1,6 @@
-The Cornell Tech Startup Awards are invested in gap-stage startups founded by one or more Cornell Tech alums leveraging their academic experience. “Gap-stage” is the post-academic and pre-seed-investment period, and startup awards support the full-time effort of propelling a team’s transition from academia into the commercial world.
+The Cornell Tech Startup Awards are invested in gap-stage startups founded by one or more Cornell Tech alums leveraging their academic experience. “Gap-stage” is the post-academic and pre-seed-investment period, and startup awards support the full-time effort of propelling a team’s transition from academia to the commercial world.
 
-Teams are awarded capital plus one year of free co-working space. Startup Awards are intended for post-graduate startup opportunities that are too early for seed funding and unable to be self-funded.
+Teams are awarded investment capital plus one year of free co-working space. Startup Awards are intended for post-graduate startup opportunities that are too early for seed funding and unable to be self-funded.
 
 * [Specific award details](https://github.com/cornelltech/startup-studio/wiki/Startup-Awards-Details)
 * [Rules and eligibility](https://github.com/cornelltech/startup-studio/wiki/Rules-and-Eligibility)
