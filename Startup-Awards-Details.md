@@ -1,4 +1,4 @@
-**Co-working space:** 12 months of co-working space in a community of Cornell Tech founders
+**Co-working space:** 12 months of co-working space in a Cornell Tech branded community
 
 **Investment Size:** $40,000 / team
 
