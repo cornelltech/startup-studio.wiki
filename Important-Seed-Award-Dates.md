@@ -1,6 +1,6 @@
 **Feb. 24th, 2015** - Seed Award announcement by Dan Huttenlocher
 
-**April 14th, 2015 by 12am** - Seed Award application submission deadline
+**April 14th, 2015 by 11:59pm** - Seed Award application submission deadline
 
 **May 1st, 2015** - Qualification demo during Startup Studio Sprint
 
