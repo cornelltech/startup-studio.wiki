@@ -1,9 +1,10 @@
 To receive full consideration for a Seed Award, teams must follow all the rules described below, fully complete the official application, submit the application before the deadline, and qualify by demo'ing during the final Startup Studio Sprint.
-* **Team makeup:** 
+* **Team makeup** 
      * An entering team must be composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or graduates in the previous academic year.
      * Cornell University faculty and staff may be members of entrant teams.
 
-* **Awards per team -** Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
+* **Awards per team** 
+     * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
 
 * **Product and IP**
      * Entries must be the original work of entrants, and entrants must have rights to use the corresponding IP.
@@ -19,11 +20,13 @@ To receive full consideration for a Seed Award, teams must follow all the rules 
      * Entrants must disclose any funding, prizes, grants, etc. they have received. Total such funding must be less than $100,000 including the maximum permitted $50,000 equity investment.
      * There are forms of funding that may constitute a grey area and the judgement of the judging panel as to eligibility will be final.
 
-* **Immigration** All team members must have a right to work in the United States for at least one year from the award date. Cornell Tech students on a student visa must apply for OPT immediately upon being notified of their selection for a Pre-Seed Award, and follow the guidelines of the ISSO at Cornell.
+* **Immigration** 
+     * All team members must have a right to work in the United States for at least one year from the award date. Cornell Tech students on a student visa must apply for OPT immediately upon being notified of their selection for a Pre-Seed Award, and follow the guidelines of the ISSO at Cornell.
 
 * **Confidential information**
      * If entrants mark information in their submission as confidential, Cornell and the judging panel will make reasonable commercial efforts to ensure confidentiality of material that is clearly so marked. However there will be no confidentiality obligation by any recipient of information which: (a) is publicly available prior to the time of its disclosure in the entry or which becomes publicly available thereafter through no wrongful act of the recipient, or (b) was known to the recipient prior to the date of disclosure or becomes known to the recipient thereafter from a third party having an apparent bona fide right to disclose the information, or (c) is disclosed by recipient in accordance with approval of the entrants, or (d) is disclosed by the entrants or any member of their team without restriction on further disclosure, or (e) is independently developed by a recipient; or (f) the recipient is obligated to disclose to comply with applicable laws or regulations, or with a court or administrative order.
      * A summary of the company’s proposed business and initial product must be included in the entry and cannot be marked as confidential information.
+
 * **Receiving an award**
      * The judging panel reserves the right to disqualify any entry.
      * In order to receive an Award the company specified in a winning entry must be registered as a business and have a Federal Tax ID Number (also known as an Employer Identification Number or EIN) by June 15, 2015. All members of the team must certify in writing that this company is the intended recipient of the Award.
