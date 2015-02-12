@@ -10,4 +10,4 @@ The awards are selected by a small committee that includes startup industry expe
 
 **Expected use of funds:** post-graduate operating expenses
 
-Transitional operating costs Startup awards, in addition to other pre-seed funding secured by the startup, will support modest stipends and general operating costs of the company. This attribute of Cornell Tech unlocks a new set of post-academic options, which includes transitioning teams into accelerators, co-working spaces, raising seed capital, or continued startup experimentation.
+Startup awards are intended to subsidize transitional operating costs, in addition to other pre-seed funding secured by the startup, and support modest stipends. This attribute of Cornell Tech unlocks a new set of post-academic options, which includes transitioning teams into accelerators, co-working spaces, raising seed capital, or continued startup experimentation.
