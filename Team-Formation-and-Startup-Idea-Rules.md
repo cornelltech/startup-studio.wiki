@@ -34,3 +34,13 @@
 * Keep in mind that Startup Studio is first and foremost for educational purposes, not commercialization purposes. For those of you seriously considering leveraging your project as a startup venture after graduation, be open to teaming with students with no intention of entrepreneurship. Your "school teams" will not adversely affect your commercial venture, and you will learn much more and often be surprised how things work out.
 * There will be some people that have a hard time forming or joining a team
 * Everyone should have enough emotional intelligence to help everyone in the class team up—no founder left behind!
+
+### Reteaming  
+
+You can change teams, only if:  
+* You receive approval from the Head of Startup Studio.  
+* You provide a reason for the change and a solution (what new team you will be joining and in what capacity).
+
+Additionally:  
+* Teams may extend to 5 people maximum.  
+* Free Agency is not permitted. 
