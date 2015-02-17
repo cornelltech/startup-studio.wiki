@@ -40,7 +40,7 @@ _Team Contract to coaches due Feb. 20_
 
 
 
-### **February 26-27: Startup Studio Sprint** 
+### **February 26-27: Studio Sprint** 
 * 1:00pm-1:00pm  
 Practice for Demo Day: Two rounds of pitching and feedback.
 
@@ -108,7 +108,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 * 3:45pm-6:00pm: Studio time
 
 
-### **March 26-27: Startup Studio Sprint**  
+### **March 26-27: Studio Sprint**  
 * 1:00pm-1:00pm (presentations on 3/27 from 12pm-1pm)  
 24-hours to make accelerated progress, and move the business needle forward.
 
@@ -154,7 +154,7 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 [Envolve at YC Demo Day](https://www.youtube.com/watch?v=ccv5G8yC2Y0) 
 
 
-### **April 30-May 1: Startup Studio Sprint & Demo Day**  
+### **April 30-May 1: Studio Sprint & Demo Day**  
 * 1:00pm-1:00pm  
 Final product demonstrations and selections for Open Studio are made.
 
