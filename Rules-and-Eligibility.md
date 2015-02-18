@@ -1,12 +1,12 @@
 To receive full consideration for a Startup Award, teams must follow all the rules described below.
 
 * **Application process**
-     * Fully complete the official application and submit the application before the deadline
+     * Fully complete the official application and submit the application before the deadline.
      * Pitch/demo during the final Startup Studio Sprint.
 
 * **Team makeup** 
-     * An entering team must be composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or graduated from Cornell Tech in the previous academic year.
-     * Cornell University faculty and staff may be members of entrant teams.
+     * An entering team must be composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 or 2014.
+     * Cornell University faculty and staff may not be members of any team, and their participation in any company must be limited to an advisor role which does not involve any Cornell IP.
 
 * **Awards per team** 
      * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
@@ -21,7 +21,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Entrants are urged to consult with appropriate advisors or legal counsel regarding any intellectual property protections related to their submission (intellectual property filings, notices, patents, copyrights, etc).
 
 * **Other Investments** 
-     * Entrants must not have accepted equity investment of more than $50,000, including any funding in exchange for future promise of equity (such as convertible securities, promissory notes, etc.). 
+     * Entrants must not have accepted equity investment of more than $50,000, including any funding in exchange for future promise of equity (such as convertible securities, promissory notes, etc.).
      * Entrants must disclose any funding, prizes, grants, etc. they have received. Total such funding must be less than $100,000 including the maximum permitted $50,000 equity investment.
      * There are forms of funding that may constitute a grey area and the judgement of the judging panel as to eligibility will be final.
 
@@ -35,7 +35,8 @@ To receive full consideration for a Startup Award, teams must follow all the rul
 * **Receiving an award**
      * The judging panel reserves the right to disqualify any entry.
      * In order to receive an Award the company specified in a winning entry must be registered as a business and have a Federal Tax ID Number (also known as an Employer Identification Number or EIN) by June 15, 2015. All members of the team must certify in writing that this company is the intended recipient of the Award.
-     * In order to receive an Award the specified company must must issue a SAFE (Simple Agreement for Future Equity) in the amount of $60,000 with a cap of $3,000,000 to Cornell University in consideration of the investment (corresponding to a 2% stake in a company that is valued at $3 million or more in the first funding round that sets a valuation). 
+     * In order to receive an Award the specified company must must issue a SAFE (Simple Agreement for Future Equity) in the amount of $60,000 with a cap of $3,000,000 to Cornell University in consideration of the investment (corresponding to a 2% stake in a company that is valued at $3 million or more in the first funding round that sets a valuation).
+     * In order to receive access to the coworking space the specified company must execute a space agreement with Cornell. Prior to the formation of the company access to the coworking space will require execution of individual agreements with Cornell.
      * The judging panel may elect to award only space in exchange for a $20,000 SAFE, or to make a taxable award divided equally among the individuals on a team rather than making an investment in a company. Such decisions will be at the sole discretion of the judging committee, within the available resources.
      * Winning entrants and recipient companies will be responsible for any tax consequences of the award. An estimate of US taxes will be withheld from any payments to individuals rather than investments in a company.
      * No members of the judging panel or members of their family or household may be members of any entering team, nor related to members of any entering team, nor have any financial interest, equity, or promises of future equity, from any entrant.
