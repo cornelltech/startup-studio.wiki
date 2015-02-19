@@ -42,8 +42,8 @@ _Team Contract to coaches due Feb. 20_
 
 ### **February 26-27: Studio Sprint** 
 * 1:00pm-1:00pm  
-Practice for Demo Day: Two rounds of pitching and feedback.
-
+Practice for Demo Day: One round of pitching and feedback.  
+Team Presentations will be held on February 27th, 10:30am-11:30am.
 
 ## March
 ### **March 3: Talking to Users**  
