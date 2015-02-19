@@ -38,9 +38,10 @@
 ### Reteaming  
 
 You can change teams, only if:  
-* You receive approval from the Head of Startup Studio.  
-* You provide a reason for the change and a solution (what new team you will be joining and in what capacity).
+* You receive approval from the Head of Startup Studio
+* You provide a reason for the change and a solution (what new team you will be joining and in what capacity)
+* You still commit to complete all deliverables
 
 Additionally:  
-* Teams may extend to 5 people maximum.  
-* Free Agency is not permitted. 
+* Teams may extend to five people maximum
+* Free agency is not permitted
