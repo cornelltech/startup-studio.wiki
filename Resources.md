@@ -18,6 +18,6 @@
 
 Teams that have large expenses (more than a few hundred dollars), should ask the instructor for advice. In some cases, the program can arrange free or discounted access to or procurement of the resource. In all cases, the program will consider if the expenses are reasonable for a Startup Studio project and how best to accommodate them (or not).
 
-**AWS:** coming soon!
+**AWS:** Email j.mclo@cornell.edu for AWS credits.
 
 **Device Library:** coming soon!  
