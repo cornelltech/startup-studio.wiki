@@ -33,7 +33,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * A summary of the company’s proposed business and initial product must be included in the entry and cannot be marked as confidential information.
 
 * **Receiving an award**
-     * The judging panel reserves the right to disqualify any entry.
+     * The judging panel reserves the right to disqualify any entry. Preference will be given to companies that are headquartered in New York City.
      * In order to receive an Award the company specified in a winning entry must be registered as a business and have a Federal Tax ID Number (also known as an Employer Identification Number or EIN) by June 15, 2015. All members of the team must certify in writing that this company is the intended recipient of the Award.
      * In order to receive an Award the specified company must must issue a SAFE (Simple Agreement for Future Equity) in the amount of $60,000 with a cap of $3,000,000 to Cornell University in consideration of the investment (corresponding to a 2% stake in a company that is valued at $3 million or more in the first funding round that sets a valuation).
      * In order to receive access to the coworking space the specified company must execute a space agreement with Cornell. Prior to the formation of the company access to the coworking space will require execution of individual agreements with Cornell.
