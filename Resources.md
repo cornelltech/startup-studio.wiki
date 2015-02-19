@@ -10,7 +10,7 @@
 
 **Digital Portfolio:** [**Portfolium**](https://portfolium.com/) accounts are free to create.
 
-**Bloomberg Terminal:** Contact J [j.mclo@cornell.edu] if interested in accessing.
+**Bloomberg Terminal:** Contact [J] (j.mclo@cornell.edu) if interested in accessing.
 
 **Conference Lines:** [**uberconference.com**](https://www.uberconference.com/), [**freeconferencecall.com**](https://www.freeconferencecall.com)
 
@@ -18,6 +18,6 @@
 
 Teams that have large expenses (more than a few hundred dollars), should ask the instructor for advice. In some cases, the program can arrange free or discounted access to or procurement of the resource. In all cases, the program will consider if the expenses are reasonable for a Startup Studio project and how best to accommodate them (or not).
 
-**AWS:** Email J [j.mclo@cornell.edu] for AWS credits.
+**AWS:** Email [J] (j.mclo@cornell.edu) for AWS credits.
 
 **Device Library:** coming soon!  
