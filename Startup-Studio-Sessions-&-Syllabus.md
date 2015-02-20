@@ -91,9 +91,12 @@ _Rob Fishman (Founder, Niche)_
 Jason Kincaid, _The Burned-Out Blogger's Guide to PR_
 
 ### **March 17: Culture and Hiring**  
-* 3:00pm-3:45pm: Group  
-* 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time  
+* 3:00pm-4:00pm: Guest Panel  
+_Wiley Cerelli (Founder/VC, Single Platform/First Round)_  
+_Payal Kadakia (Founder, ClassPass)_  
+_Moisey Uretsky (Founder, Digital Ocean)_  
+* 4:00pm-4:45pm: Scrum  
+* 4:45pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
 [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)  
