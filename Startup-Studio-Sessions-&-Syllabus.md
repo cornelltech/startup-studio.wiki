@@ -32,7 +32,7 @@ _Team Contract to coaches due Feb. 20_
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading & Examples**  
-[Guy Kawasaki](http://blog.guykawasaki.com/2005/12/the_102030_rule.html)  
+[Guy Kawasaki](http://www.slideshare.net/QuintinAdamis/pitch-deck-template-by-guy-kawasaki)  
 [Airbnb Deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)  
 [LinkedIn Deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)  
 [Best Pitch Decks](http://bestpitchdecks.com/)  
