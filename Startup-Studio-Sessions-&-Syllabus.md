@@ -38,8 +38,6 @@ _Team Contract to coaches due Feb. 20_
 [Best Pitch Decks](http://bestpitchdecks.com/)  
 [NextView Ventures](http://nextviewventures.com/blog/free-startup-pitch-decks-template/)  
 
-
-
 ### **February 26-27: Studio Sprint** 
 * 1:00pm-1:00pm  
 Practice for Demo Day: One round of pitching and feedback.  
@@ -123,10 +121,13 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 ## April
 ### **April 7: Raising Money Part 1**  
 * 3:00pm-4:00pm: Group: VC Panel  
+_Steve Schlafman (Principal, RRE)_  
+_Matt Witheiler (Partner, FlyBridge)_  
+_Talia Goldberg (Associate, Bessemer)_  
+_Henrik Werdelin (Founder, BarkBox)_  
 * 4:00pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Presentation Skills  
 * 6:30pm-8:00pm: Presentation Skills Clinic (Optional)
-
 
 **Required Pre-reading**  
 [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)  
@@ -139,6 +140,9 @@ _Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validatio
 
 ### **April 14: Raising Money Part 2**  
 * 3:00pm-3:45pm: Group: VC Panel  
+_Aaron Harris (Partner, YC)_  
+_Karen Klein (Partner, Bloomberg Beta)_  
+_Amish Jani (Partner, FirstMark)_  
 * 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time
 
