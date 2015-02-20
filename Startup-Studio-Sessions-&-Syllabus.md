@@ -75,9 +75,14 @@ _Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
   
 
 ### **March 10: Building a Brand**  
-* 3:00pm-3:45pm: Group  
-* 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time  
+* 3:00pm-4:00pm: Guest Panel  
+_Lisa Frank (PR, Derris and Co)_  
+_Katherine Barna (Communications, Tumblr)_  
+_Philip Krim (Founder, Casper)_  
+_JB Osborn (Agency, Red Antler)_  
+_Rob Fishman (Founder, Niche)_  
+* 4:00pm-4:45pm: Scrum  
+* 4:45pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
 [The Press Is a Tool](https://docs.google.com/document/d/1LQxnHxQ6xO54BHcoOmgEeuhdHwWwujKuSpzQbQnlThk )
