@@ -2,7 +2,7 @@
 
 **Investment Size:** $40,000
 
-**Stage:** gap-stage (post-academic and pre-seed)
+**Stage:** Post-academic and pre-seed
 
 **Award Decisions:** committee-based
 
