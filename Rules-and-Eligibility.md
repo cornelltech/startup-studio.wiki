@@ -20,6 +20,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Entrants must provide a full cap table disclosing all equity holders, their role such as team member, IP rights holder, advisor, etc., and their equity share.
      * The team member(s) who are or were enrolled in Startup Studio must have comparable equity interest to those not enrolled in Startup Studio.
      * Entrants are urged to consult with appropriate advisors or legal counsel regarding any intellectual property protections related to their submission (intellectual property filings, notices, patents, copyrights, etc).
+     * If a team using IP developed in Cornell Tech's Startup Studio, then all students (or alum) who developed the IP must sign the CSP-SC.
 
 * **Other Investments** 
      * Entrants must not have accepted equity investment of more than $25,000, including any funding in exchange for future promise of equity (such as convertible securities, promissory notes, etc.).
