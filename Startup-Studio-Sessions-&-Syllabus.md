@@ -54,7 +54,7 @@ Team Presentations will be held on February 27th, 10:30am-11:30am.
 [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)  
 [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)  
 [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)  
-_Deliverables: Product, Pitch, Deck (V.1); Team Contract (final)_
+_[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product, Pitch, Deck (V.1); Team Contract (final)_
 
 **Optional Reading & Videos**  
 [Customer Intimacy](https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines/ar/1)  
@@ -100,7 +100,7 @@ _Moisey Uretsky (Founder, Digital Ocean)_
 [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)  
 [How to Hire](http://blog.samaltman.com/how-to-hire)  
 [The Happiness Culture](http://www.fastcompany.com/1657030/happiness-culture-zappos-isnt-company-its-mission)  
-_Deliverables: Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_   
+_[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_   
 
 **Optional Reading**  
 [What It's Like to Work for Stripe](http://blog.alexmaccaw.com/stripes-culture)  
