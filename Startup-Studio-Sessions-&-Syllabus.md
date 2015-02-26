@@ -139,12 +139,12 @@ _Henrik Werdelin (Founder, BarkBox)_
   
 
 ### **April 14: Raising Money Part 2**  
-* 3:00pm-3:45pm: Group: VC Panel  
+* 3:00pm-4:0pm: Group: VC Panel  
 _Aaron Harris (Partner, YC)_  
 _Karen Klein (Partner, Bloomberg Beta)_  
 _Amish Jani (Partner, FirstMark)_  
-* 3:45pm-4:30pm: Scrum  
-* 4:30pm-6:00pm: Studio time
+* 4:00pm-4:45pm: Scrum  
+* 4:45pm-6:00pm: Studio time
 
 **Required Pre-reading**  
 [Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html) 
