@@ -12,8 +12,8 @@ _example: [Name] is the best way to throw a party, we provide all the supplies a
 1. Help. What do you need help with, max 2 items.
   
 
-* V.1 - Product, Deck, Pitch, Contract **(April 7)**
-* V.2 - Deliverables: Product, Pitch, Deck; V.1 - Customer Feedback, External Validation, Company Values **(March 17)**
+* V.1 - Product, Deck (presentation), Pitch, Contract **(March 3)**
+* V.2 - Deliverables: Product, Pitch, Deck (leave behind); V.1 - Customer Feedback, External Validation, Company Values **(April 7)**
 * Final Demo, Product, Deck, Pitch, Customer Feedback, Company Values **(May 1)**
 
 
