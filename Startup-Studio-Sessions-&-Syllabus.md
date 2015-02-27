@@ -100,7 +100,6 @@ _Moisey Uretsky (Founder, Digital Ocean)_
 [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)  
 [How to Hire](http://blog.samaltman.com/how-to-hire)  
 [The Happiness Culture](http://www.fastcompany.com/1657030/happiness-culture-zappos-isnt-company-its-mission)  
-_[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_   
 
 **Optional Reading**  
 [What It's Like to Work for Stripe](http://blog.alexmaccaw.com/stripes-culture)  
@@ -127,11 +126,12 @@ _Talia Goldberg (Associate, Bessemer)_
 _Henrik Werdelin (Founder, BarkBox)_  
 * 4:00pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Presentation Skills  
-* 6:30pm-8:00pm: Presentation Skills Clinic (Optional)
+* 6:30pm-8:00pm: Presentation Skills Clinic (Optional) 
 
 **Required Pre-reading**  
 [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)  
-[Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
+[Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)  
+_[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_ 
 
 **Optional Reading**  
 [Nail Your Seed Round](http://schlaf.me/post/75496048662)  
