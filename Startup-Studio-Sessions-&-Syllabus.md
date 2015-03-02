@@ -54,7 +54,7 @@ Team Presentations will be held on February 27th, 10:30am-11:30am.
 [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)  
 [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)  
 [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)  
-_[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product, Pitch, Deck (V.1); Team Contract (final)_
+[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product v1, Company Pitch v1, Pitch Deck v1, Contract
 
 **Optional Reading & Videos**  
 [Customer Intimacy](https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines/ar/1)  
@@ -132,7 +132,7 @@ _Henrik Werdelin (Founder, BarkBox)_
 **Required Pre-reading**  
 [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)  
 [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)  
-_[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product, Pitch, Deck (V.2); Customer Feedback, External Validation, Company Values (V.1)_ 
+[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product v2, Company Pitch v2, Pitch Deck v2, Investor Deck v1
 
 **Optional Reading**  
 [Nail Your Seed Round](http://schlaf.me/post/75496048662)  
@@ -170,7 +170,8 @@ _Amish Jani (Partner, FirstMark)_
 ### **April 30-May 1: Studio Sprint & Demo Day**  
 * 1:00pm-1:00pm  
 Final product demonstrations and selections for Open Studio are made.  
-_**Presentations: 9:30am-1:00pm**_
+_**Presentations: 9:30am-1:00pm**_  
+[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product vF, Company Pitch vF, Pitch Deck vF, Investor Deck vF 
 
 ## May
 ### **May 5: Review and Wrap Up**  
