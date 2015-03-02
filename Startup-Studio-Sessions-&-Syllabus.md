@@ -169,7 +169,8 @@ _Amish Jani (Partner, FirstMark)_
 
 ### **April 30-May 1: Studio Sprint & Demo Day**  
 * 1:00pm-1:00pm  
-Final product demonstrations and selections for Open Studio are made.
+Final product demonstrations and selections for Open Studio are made.  
+_**Presentations: 9:30am-1:00pm**_
 
 ## May
 ### **May 5: Review and Wrap Up**  
