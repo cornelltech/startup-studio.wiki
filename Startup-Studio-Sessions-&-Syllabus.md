@@ -45,8 +45,8 @@ Team Presentations will be held on February 27th, 10:30am-11:30am.
 
 ## March
 ### **March 3: Talking to Users**  
-* 3:00pm-3:45pm: Scrum
-* 3:45pm-4:30pm: Group: Customer Workshop
+* 3:00pm-3:45pm: Group  
+* 3:45pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Studio time  
 
 **Required Pre-reading, Videos, & Deliverables**  
