@@ -16,6 +16,6 @@
 
 Teams that have large expenses (more than a few hundred dollars), should ask the instructor for advice. In some cases, the program can arrange free or discounted access to or procurement of the resource. In all cases, the program will consider if the expenses are reasonable for a Startup Studio project and how best to accommodate them (or not).
 
-**AWS:** Email [J] (j.mclo@cornell.edu) for AWS credits.
+**AWS:** Email [J] (j.mclo@cornell.edu) your Cornell Tech Startup Studio account (not personal) for AWS credits.
 
 **Device Library:** coming soon!  
