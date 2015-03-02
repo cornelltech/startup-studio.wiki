@@ -14,7 +14,7 @@ _example: [Name] is the best way to throw a party, we provide all the supplies a
 
 * Elevator Pitch, Pitch Deck, Contract **(March 3)**
 * Elevator Pitch, Pitch Deck, Investor Deck **(April 7)**
-* Final Demo, Pitch Deck, Investor Deck **(May 1)**
+* Final Demo/Company Pitch, Pitch Deck, Investor Deck **(May 1)**
 
 
 Example Deliverables for Final Deck and Demo:
