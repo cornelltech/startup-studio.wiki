@@ -109,8 +109,8 @@ _Moisey Uretsky (Founder, Digital Ocean)_
 [How to Work with Lawyers](http://www.bothsidesofthetable.com/2010/01/21/how-to-work-with-lawyers-at-a-startup)
 
 ### **March 24: Studio Time**  
-* 3:00pm-3:45pm: Scrum
-* 3:45pm-6:00pm: Studio time
+* 3:00pm-4:00pm: Scrum
+* 4:00pm-6:00pm: Studio time
 
 
 ### **March 26-27: Studio Sprint**  
