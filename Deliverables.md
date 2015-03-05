@@ -20,7 +20,7 @@ Terms Defined:
 **Elevator Pitch:** One sentence description of company  
 **Company Pitch: **4 minute presentation  
 **Pitch Deck:** The deck that supports the Company Pitch  
-**Company Deck: **Standalone deck that you can email out about your Company 
+**Company Deck:** Standalone deck that you can email out about your Company 
 
 
 Example Deliverables for Final Deck and Demo:
