@@ -115,7 +115,7 @@ _Moisey Uretsky (Founder, Digital Ocean)_
 
 ### **March 26-27: Studio Sprint**  
 * 1:00pm-1:00pm
-24-hours to make accelerated progress, and move the business needle forward.  
+24-hours to make accelerated progress.  
 Team Presentations will be held on March 27 from 10:30am-12:00pm.
 
 ## April
