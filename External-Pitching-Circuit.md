@@ -1,6 +1,6 @@
 Cornell Tech founders have a unique opportunity to present their startups on the External Pitching Circuit in the New York City tech community. The external pitching circuit is an extension of the Cornell Tech Studio: select students – those who have commercial intent or have built impactful technology – get a chance to present at prominent tech venues: 
 * **Grand Central Tech Accelerator** - April 15th, 2015 (qualify during Studio Sprint on April 27th)
-* **Tribeca Film  Festival Anti-Summit** - April 23rd, 2015 (qualify during Studio Sprint on April 27th)
+* **Tribeca Film  Festival Anti-Summit** - April TBD, 2015 (qualify during Studio Sprint on April 27th)
 * **New York Tech Meetup** - May 5th, 2015 (qualify during Studio Sprint on May 1st) 
 * **Second Growth** - May 7th, 2015 (qualify during Studio Sprint on May 1st) 
 
