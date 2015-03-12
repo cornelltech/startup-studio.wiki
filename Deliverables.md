@@ -20,7 +20,7 @@ _example: [Name] is the best way to throw a party, we provide all the supplies a
 **Elevator Pitch:** One sentence description of company  
 **Company Pitch:** 4-minute presentation  
 **Pitch Deck:** The deck that supports the Company Pitch  
-**Company Deck:** Standalone deck that you can email out about your Company 
+**Investor Deck:** Standalone deck that you can email out about your Company 
 
 
 Example Deliverables for Final Deck and Demo:
