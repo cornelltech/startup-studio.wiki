@@ -93,7 +93,7 @@ Jason Kincaid, _The Burned-Out Blogger's Guide to PR_
 _Wiley Cerelli (Founder/VC, Single Platform/First Round)_  
 _Payal Kadakia (Founder, ClassPass)_  
 _Moisey Uretsky (Founder, Digital Ocean)_  
-* 3:45-4:15pm: Conversation with Joel Spolsky (Founder, Stack Exchange)  
+* 3:45-4:15pm: Conversation with Joel Spolsky _(Founder, Stack Exchange)_ 
 * 4:15pm-5:00pm: Scrum  
 * 5:00pm-6:00pm: Studio time  
 
