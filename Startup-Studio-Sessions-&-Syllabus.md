@@ -94,8 +94,8 @@ _Wiley Cerelli (Founder/VC, Single Platform/First Round)_
 _Payal Kadakia (Founder, ClassPass)_  
 _Moisey Uretsky (Founder, Digital Ocean)_  
 * 3:45-4:15pm: Conversation with Joel Spolsky _(Founder, Stack Exchange)_ 
-* 4:15pm-5:00pm: Scrum  
-* 5:00pm-6:00pm: Studio time  
+* 4:15pm-4:45pm: Scrum  
+* 4:45pm-6:00pm: Studio time  
 
 **Required Pre-reading**  
 [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)  
