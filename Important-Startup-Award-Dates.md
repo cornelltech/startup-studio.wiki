@@ -1,6 +1,6 @@
 **Feb. 24th, 2015** - Startup Award announcement by Dan Huttenlocher
 
-**March 23st, 2015** - Startup Award application goes live
+**March 26th, 2015** - Startup Award application goes live
 
 **April 14th, 2015 by 11:59pm** - Startup Award application submission deadline
 
