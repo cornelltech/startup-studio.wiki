@@ -2,6 +2,6 @@ This session trains teams to perform competitively and spin out gracefully. Foll
 
 **Discussion:** accelerators, Startup Awards demo, media, metrics, and hiring.
 
-**Resources:** Accelerator deadlines and crowdsourced interview questions accelerators.
+**Resources:** Accelerator deadlines and crowdsourced accelerator interview questions.
 
 **Expectations:** informal interviews with founders who went through accelerators.
