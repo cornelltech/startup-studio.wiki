@@ -4,5 +4,5 @@
 * Operating agreement 
 * Capitalization table 
 * Team bios 
-* Headline story 
+* Headline story draft
 * 3 public profiles
