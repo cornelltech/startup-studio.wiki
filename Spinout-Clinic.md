@@ -4,7 +4,7 @@ Throughout the year at Cornell Tech, startups are founded by students, faculty, 
 
 Each session includes a round table discussion that dives deep into founders’ real-time concerns and decisions. The round table discussion is followed by forward progress sessions, where practitioners who have very specific experience are invited to work with students on executing next steps (i.e. legal entity formation, Startup Award application, fundraising, etc.). See sessions below.
 
-Session #1: Leap – Friday, April 10th from 4pm – 7:30pm
+[Session #1: Leap – Friday, April 10th from 4pm – 7:30pm](https://github.com/cornelltech/startup-studio/wiki/Leap-%E2%80%93-Friday,-April-10th-from-4pm-%E2%80%93-7:30pm)
 
 Session #2: Viability – April 23rd from 4:30pm – 8:00pm
 
