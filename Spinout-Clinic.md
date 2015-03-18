@@ -4,7 +4,7 @@ Throughout the year at Cornell Tech, startups are founded by students, faculty, 
 
 During the clinic, founders gain access to ready-to-use resources—partly crowd-sourced by Cornell Tech’s community of successful founders—that help founders navigate current decisions. Each session consists of a round table discussion that dives deep into founders’ real-time concerns and decisions. The discussion is led by a Cornell Tech facilitator and industry practitioners. The round table discussion is followed by forward progress sessions, where practitioners who have very specific experience are invited to work with students one-on-one to execute next steps (i.e. legal entity formation, Startup Award application prep, fundraising, etc.). 
 
-**See detailed sessions descriptions by clicking the links below.**
+**See detailed session descriptions by clicking the links below.**
 
 [Session #1: Leap – Friday, April 10th from 4pm – 7:30pm](https://github.com/cornelltech/startup-studio/wiki/Leap-%E2%80%93-Friday,-April-10th-from-4pm-%E2%80%93-7:30pm)
 
