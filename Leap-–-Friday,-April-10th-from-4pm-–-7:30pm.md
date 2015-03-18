@@ -4,4 +4,4 @@ This session prepares founders for the expectations and dedication required of f
 
 **Resources:** media guidelines , founders list , pitching circuit, and co-working space landscape, standard incorporation, IP, equity, options, and other legal/operating agreements, and accounting resources.
 
-**Expectations:** [all required materials](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Required-Materials), three public profiles should be live, evidence that legal entity formation is underway, and first 90 days plan.
+**Expectations:** [all required materials](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Required-Materials), [three public profiles](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Public-Profiles) should be live, evidence that legal entity formation is underway, and first 90 days plan.
