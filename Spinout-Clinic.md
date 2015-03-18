@@ -8,4 +8,4 @@ Each session includes a round table discussion that dives deep into founders’ 
 
 [Session #2: Viability – April 23rd from 4:30pm – 8:00pm](https://github.com/cornelltech/startup-studio/wiki/Viability-%E2%80%93-April-23rd-from-4:30pm-%E2%80%93-8:00pm)
 
-Session #3: Investment – May 6th from 3pm – 6:30pm
+[Session #3: Investment – May 6th from 3pm – 6:30pm](https://github.com/cornelltech/startup-studio/wiki/Investment-%E2%80%93-May-6th-from-3pm-%E2%80%93-6:30pm)
