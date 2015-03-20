@@ -23,8 +23,8 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * If a team using IP developed in Cornell Tech's Startup Studio, then all students (or alum) who developed the IP must sign the CSP-SC.
 
 * **Other Investments** 
-     * Entrants must not have accepted equity investment of more than $250,000, including any funding in exchange for future promise of equity (such as convertible securities, promissory notes, etc.).
-     * Entrants must disclose any gifts, prizes, grants, etc. they have received. Total such funding must be less than $100,000 including the maximum permitted $250,000 equity investment.
+     * Entrants must not have accepted equity investment of more than $25,000, including any funding in exchange for future promise of equity (such as convertible securities, promissory notes, etc.).
+     * Entrants must disclose any gifts, prizes, grants, etc. they have received. Total such funding must be less than $100,000 including the maximum permitted $25,000 equity investment.
      * There are forms of funding (i.e. accelerators, etc.) that may constitute a grey area and the judgement of the judging panel as to eligibility will be final.
 
 * **Immigration** 
