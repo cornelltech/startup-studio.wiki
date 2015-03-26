@@ -1,4 +1,3 @@
-Press kit
 **Bios**
 * Short paragraph that validates who you are
 * What characteristics validate you for the startup, including Cornell Tech and past experiences. Also anything else that validates you in the space
