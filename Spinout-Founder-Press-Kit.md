@@ -17,6 +17,7 @@
 
 **Public Profiles**
 * See expected profiles [here](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Public-Profiles)
+
 **Visuals** 
 * Screenshots
 * Logos 
