@@ -15,8 +15,8 @@
 **What's special**
 * A short paragraph description what is special and exciting about the company. This could be breakthrough technology, a unique approach to solving a big problem, etc.
 
-**[Public Profiles](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Public-Profiles)**
-
+**Public Profiles**
+* See expected profiles [here](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Public-Profiles)
 **Visuals** 
 * Screenshots
 * Logos 
