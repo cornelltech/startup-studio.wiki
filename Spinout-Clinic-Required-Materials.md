@@ -7,5 +7,4 @@
 * Plan for vesting schedule
 * Year one budget
 * Team bios 
-* Headline story draft
 * 3 public profiles
