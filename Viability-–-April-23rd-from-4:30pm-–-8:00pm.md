@@ -4,4 +4,4 @@ This session trains teams to perform competitively and spin out gracefully. Foll
 
 **Resources:** Accelerator deadlines and crowdsourced accelerator interview questions.
 
-**Expectations:** informal interviews with founders who went through accelerators.
+**Expectations:** completed press kit, informal interviews with founders who went through accelerators.
