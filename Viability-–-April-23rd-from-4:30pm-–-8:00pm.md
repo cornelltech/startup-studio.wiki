@@ -4,4 +4,4 @@ This session trains teams to perform competitively and spin out gracefully. Foll
 
 **Resources:** Accelerator deadlines and crowdsourced accelerator interview questions.
 
-**Pre-Session Expectations:** completed press kit and informal interviews with founders who have gone through accelerators.
+**Pre-Session Expectations:** completed Spinout Founders Press Kit and informal interviews with founders who have gone through accelerators.
