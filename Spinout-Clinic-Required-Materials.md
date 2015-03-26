@@ -7,4 +7,4 @@
 * Plan for vesting schedule
 * Year one budget
 * Team bios 
-* 3 public profiles
+* [3 public profiles](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Public-Profiles)
