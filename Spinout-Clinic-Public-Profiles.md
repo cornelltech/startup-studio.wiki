@@ -3,3 +3,4 @@ Each Spinout Clinic team must create at least three public profiles.
 * [Crunchbase](https://www.crunchbase.com/)
 * [GitHub](https://github.com/)
 * [LinkedIn](http://linkedin.com/)
+* [Twitter handle](https://twitter.com/)
