@@ -133,7 +133,7 @@ _Henrik Werdelin (Founder, BarkBox)_
 **Required Pre-reading**  
 [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)  
 [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)  
-[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product v2, Company Pitch v2, Pitch Deck v2, Investor Deck v1
+
 
 **Optional Reading**  
 [Nail Your Seed Round](http://schlaf.me/post/75496048662)  
@@ -149,7 +149,8 @@ _Amish Jani (Partner, FirstMark)_
 * 4:45pm-6:00pm: Studio time
 
 **Required Pre-reading**  
-[Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html) 
+[Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html)  
+[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product v2, Company Pitch v2, Pitch Deck v2, Investor Deck v1 
 
 ### **April 21: Putting It All Together**  
 * 3:00pm-3:45pm: Group  
@@ -171,7 +172,7 @@ _Amish Jani (Partner, FirstMark)_
 ### **April 30-May 1: Studio Sprint & Demo Day**  
 * 1:00pm-1:00pm  
 Final product demonstrations and selections for Open Studio are made.  
-_**Presentations: 9:30am-1:00pm**_  
+_**Presentations: 9:00am-1:00pm**_  
 [Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product vF, Company Pitch vF, Pitch Deck vF, Investor Deck vF 
 
 ## May
