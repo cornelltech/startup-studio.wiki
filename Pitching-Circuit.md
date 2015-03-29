@@ -5,6 +5,6 @@ Cornell Tech founders have a unique opportunity to present their startups on the
 * **Second Growth** - May 8th, 2015 (qualify during Studio Sprint on May 1st) 
 
 
-The Pitching Circuit is a unique opportunity for student teams to gain exposure, recognition, and real-world pitching practice in the tech community. Top venture capitalists, leading startup founders, and tech community members are present during the pitch sessions and will be encouraged to ask Studio founders questions and give critique. 
+The Pitching Circuit is a unique opportunity for student teams to gain exposure, recognition, and real-world pitching practice in the tech community. Top venture capitalists, leading startup founders, and tech community members are present during the pitch sessions and will be encouraged to ask Cornell Tech founders questions and give critique. 
 
 Students qualify to join the pitching circuit during the second Startup Studio Sprint demos. The speaking circuit will begin the second week of April.
