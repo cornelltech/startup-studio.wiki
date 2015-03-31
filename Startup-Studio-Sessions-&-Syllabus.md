@@ -178,4 +178,4 @@ _**Presentations: 9:00am-1:00pm**_
 ## May
 ### **May 5: Review and Wrap Up**  
 * 3:00pm 4:30pm: Group  
-* 4:30pm-6:00pm: Scrum
+* 4:30pm-5:00pm: Scrum
