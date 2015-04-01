@@ -1,10 +1,8 @@
-* 2 – 3 sentence pitch 
-* Investor deck 
-* Executive summary 
-* Operating agreement 
+* 4 minute Company Pitch 
+* Investor Deck 
 * Thoughts or decision on legal entity (C-corp, S-corp, b-corp, etc.)
-* Capitalization table 
+* Capitalization table (i.e. rough drafts are acceptable) 
 * Plan for vesting schedule
-* Year one budget
+* Ideas for one year budget
 * Team bios 
 * [3 public profiles](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Public-Profiles)
