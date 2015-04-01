@@ -4,7 +4,7 @@
 * Short comment / anecdote that describes why you are passionate or uniquely qualified to pursue the startup
 
 **Mission statement**
-* Explaining in plane language what your company stands for, what it does, and why it is relevant 
+* Concise explanation of what your company stands for, what it does, and why it is relevant 
 * Three to five sentences max
 
 **Product overview**
