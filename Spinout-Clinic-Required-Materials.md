@@ -4,5 +4,4 @@
 * Capitalization table (i.e. rough drafts are acceptable) 
 * Plan for vesting schedule
 * Ideas for one year budget
-* Team bios 
-* [3 public profiles](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Public-Profiles)
+* Team bios
