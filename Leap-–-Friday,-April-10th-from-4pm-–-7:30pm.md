@@ -4,4 +4,4 @@ This session prepares founders for the expectations and dedication required of f
 
 **Resources:** media guidelines , founders list , pitching circuit, and co-working space landscape, standard incorporation, IP, equity, options, and other legal/operating agreements, and accounting resources.
 
-**Pre-Session Expectations:** [all required materials](https://github.com/cornelltech/startup-studio/wiki/Spinout-Clinic-Required-Materials) and completed [legal survey](https://docs.google.com/forms/d/1OdvPgQV5aNIT6ry5BxWFW7LTzkx-mnd8ayoNEIKperg/viewform)
+**Pre-Session Expectations:** Completed [legal survey](https://docs.google.com/forms/d/1OdvPgQV5aNIT6ry5BxWFW7LTzkx-mnd8ayoNEIKperg/viewform)
