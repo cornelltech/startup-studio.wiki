@@ -1,5 +1,5 @@
 See terms and definitions below:
-* **Legal Entity ** - a legal construct through which the law allows a group of natural persons to act as if they were a single person for certain purposes.
+* **Legal Entity** - a legal construct through which the law allows a group of natural persons to act as if they were a single person for certain purposes.
 
 * **Operating Agreement** - an agreement among limited liability company ("LLC") Members governing the LLC's business, and Member's financial and managerial rights and duties.
 
