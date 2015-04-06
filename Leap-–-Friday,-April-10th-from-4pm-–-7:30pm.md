@@ -1,6 +1,6 @@
 This session prepares founders for the expectations and dedication required of founders who spin out of Cornell Tech. Following the open discussion and activities from 4pm - 6pm, there are progress sessions hosted by a consortium of lawyers who offer startup packages for Cornell Tech founders.
 
-**Discussion:** Startup Awards application, time commitment, risks, survival, differing job offers, team + equity, vesting, operating agreements, required materials , and online public profiles.
+**Discussion:** Startup Awards application, time commitment, risks, survival, differing job offers, team + equity, vesting, operating agreements, accounting, and taxes.
 
 **Resources:** standard incorporation, IP, equity, options, and other legal/operating agreements, and accounting resources.
 
