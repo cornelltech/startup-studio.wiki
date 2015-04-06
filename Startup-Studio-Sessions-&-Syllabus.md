@@ -119,12 +119,13 @@ _Moisey Uretsky (Founder, Digital Ocean)_
 24-hours to make accelerated progress.  
 Team Presentations will be held on March 27 from 10:30am-12:00pm.
 
-## April
+_## April_
 ### **April 7: Raising Money Part 1**  
 * 3:00pm-4:00pm: Group: VC Panel  
 _Steve Schlafman (Principal, RRE)_  
 _Matt Witheiler (Partner, FlyBridge)_  
 _Talia Goldberg (Associate, Bessemer)_  
+Randy Brandoff  (ElevenJames)  
 * 4:00pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Presentation Skills  
 * 6:30pm-8:00pm: Presentation Skills Clinic (Optional) 
@@ -144,6 +145,7 @@ _Talia Goldberg (Associate, Bessemer)_
 _Aaron Harris (Partner, YC)_  
 _Karen Klein (Partner, Bloomberg Beta)_  
 _Amish Jani (Partner, FirstMark)_  
+_Jason Davis (Simon Data) _
 * 4:00pm-4:45pm: Scrum  
 * 4:45pm-6:00pm: Studio time
 
