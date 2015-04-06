@@ -2,6 +2,6 @@ This session prepares founders for the expectations and dedication required of f
 
 **Discussion:** Startup Awards application, time commitment, risks, survival, differing job offers, team + equity, vesting, operating agreements, required materials , and online public profiles.
 
-**Resources:** media guidelines , founders list , pitching circuit, standard incorporation, IP, equity, options, and other legal/operating agreements, and accounting resources.
+**Resources:** standard incorporation, IP, equity, options, and other legal/operating agreements, and accounting resources.
 
 **Pre-Session Expectations:** completed [legal survey](https://docs.google.com/forms/d/1OdvPgQV5aNIT6ry5BxWFW7LTzkx-mnd8ayoNEIKperg/viewform)
