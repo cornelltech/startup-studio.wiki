@@ -125,7 +125,6 @@ Team Presentations will be held on March 27 from 10:30am-12:00pm.
 _Steve Schlafman (Principal, RRE)_  
 _Matt Witheiler (Partner, FlyBridge)_  
 _Talia Goldberg (Associate, Bessemer)_  
-_Henrik Werdelin (Founder, BarkBox)_  
 * 4:00pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Presentation Skills  
 * 6:30pm-8:00pm: Presentation Skills Clinic (Optional) 
