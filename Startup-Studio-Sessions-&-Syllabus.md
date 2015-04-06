@@ -125,7 +125,7 @@ _## April_
 _Steve Schlafman (Principal, RRE)_  
 _Matt Witheiler (Partner, FlyBridge)_  
 _Talia Goldberg (Associate, Bessemer)_  
-Randy Brandoff  (ElevenJames)  
+_Randy Brandoff  (ElevenJames)_ 
 * 4:00pm-4:30pm: Scrum  
 * 4:30pm-6:00pm: Presentation Skills  
 * 6:30pm-8:00pm: Presentation Skills Clinic (Optional) 
@@ -145,7 +145,7 @@ Randy Brandoff  (ElevenJames)
 _Aaron Harris (Partner, YC)_  
 _Karen Klein (Partner, Bloomberg Beta)_  
 _Amish Jani (Partner, FirstMark)_  
-_Jason Davis (Simon Data) _
+_Jason Davis (Simon Data)_
 * 4:00pm-4:45pm: Scrum  
 * 4:45pm-6:00pm: Studio time
 
