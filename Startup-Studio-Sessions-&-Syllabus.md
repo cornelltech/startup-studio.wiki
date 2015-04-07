@@ -119,7 +119,7 @@ _Moisey Uretsky (Founder, Digital Ocean)_
 24-hours to make accelerated progress.  
 Team Presentations will be held on March 27 from 10:30am-12:00pm.
 
-_## April_
+_##April_
 ### **April 7: Raising Money Part 1**  
 * 3:00pm-4:00pm: Group: VC Panel  
 _Steve Schlafman (Principal, RRE)_  
