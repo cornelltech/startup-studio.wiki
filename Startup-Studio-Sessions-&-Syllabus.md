@@ -145,7 +145,8 @@ _Randy Brandoff  (ElevenJames)_
 _Aaron Harris (Partner, YC)_  
 _Karen Klein (Partner, Bloomberg Beta)_  
 _Amish Jani (Partner, FirstMark)_  
-_Jason Davis (Simon Data)_
+_Jason Davis (Simon Data)_  
+_Lara Crystal (Founder, Minibar)_
 * 4:00pm-4:45pm: Scrum  
 * 4:45pm-6:00pm: Studio time
 
