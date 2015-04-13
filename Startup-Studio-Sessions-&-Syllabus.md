@@ -165,8 +165,8 @@ _Lara Crystal (Founder, Minibar)_
   
 ### **April 28: Demo Day Practice**
 * 3:00pm-6:00pm: Group: Demo Workshop  
-_3pm-4pm: Brian and Irving's Scrum Cohort_
-_4pm-5pm: Leland's Scrum Cohort_
+_3pm-4pm: Brian and Irving's Scrum Cohort_  
+_4pm-5pm: Leland's Scrum Cohort_  
 _5pm-6pm: Aaron's Scrum Cohort_
  
 
