@@ -164,7 +164,11 @@ _Lara Crystal (Founder, Minibar)_
 [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/ ) 
   
 ### **April 28: Demo Day Practice**
-* 3:00pm-6:00pm: Group: Demo Workshop 
+* 3:00pm-6:00pm: Group: Demo Workshop  
+3pm-4pm: Brian and Irving's Scrum Cohort  
+4pm-5pm: Leland's Scrum Cohort  
+5pm-6pm: Aaron's Scrum Cohort
+ 
 
 **Required Previewing**  
 [Prime at Tech Stars Demo Day](https://www.youtube.com/watch?v=G5OOPb71-b0)  
