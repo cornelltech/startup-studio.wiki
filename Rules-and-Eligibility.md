@@ -5,12 +5,12 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Pitch/demo during the final Startup Studio Sprint.
 
 * **Team makeup** 
-     * An entering team must be composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 or 2014.
+     * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 or 2014.
+     * Each team must have at least one full-time member who is a Startup Studio alum.
      * Cornell University faculty and staff may not be members of any team, and their participation in any company must be limited to an advisor role which does not involve any Cornell IP.
 
 * **Limits on participation** 
      * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
-     * Each team must have at least two full-time members, of which at least one must be a Startup Studio alum
 
 * **Product and IP**
      * Entries must be the original work of entrants, and entrants must have rights to use the corresponding IP.
