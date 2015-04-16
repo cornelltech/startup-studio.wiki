@@ -7,6 +7,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
 * **Team makeup** 
      * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 or 2014.
      * Each team must have at least one full-time member who is a Startup Studio alum.
+     * Part-time Cornell Tech co-founded teams are considered as long as there is at least one full-time Cornell Tech co-founder.
      * Cornell University faculty and staff may not be members of any team, and their participation in any company must be limited to an advisor role which does not involve any Cornell IP.
 
 * **Limits on participation** 
