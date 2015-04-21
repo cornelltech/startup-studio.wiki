@@ -4,3 +4,4 @@ Each Spinout Clinic team must create at least three public profiles.
 * [GitHub](https://github.com/)
 * [LinkedIn](http://linkedin.com/)
 * [Twitter handle](https://twitter.com/)
+* [Cornell Startups list](http://www.cornellstartuplist.com/)
