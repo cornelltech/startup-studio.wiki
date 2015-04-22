@@ -179,9 +179,10 @@ _5pm-6pm: Aaron's Scrum Cohort_
 * 1:00pm-1:00pm  
 Final product demonstrations and selections for Open Studio are made.  
 _**Presentations: 9:00am-1:00pm**_  
-[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product vF, Company Pitch vF, Pitch Deck vF, Investor Deck vF 
+[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Company Pitch vF, Pitch Deck vF, Investor Deck vF 
 
 ## May
 ### **May 5: Review and Wrap Up**  
 * 3:00pm 4:30pm: Group  
-* 4:30pm-5:00pm: Scrum
+* 4:30pm-5:00pm: Scrum  
+[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product vF (May 5) 
