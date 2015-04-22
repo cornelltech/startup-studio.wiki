@@ -185,4 +185,4 @@ _**Presentations: 9:00am-1:00pm**_
 ### **May 5: Review and Wrap Up**  
 * 3:00pm 4:30pm: Group  
 * 4:30pm-5:00pm: Scrum  
-[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product vF (May 5) 
+[Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Product vF
