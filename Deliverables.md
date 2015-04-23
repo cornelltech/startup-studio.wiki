@@ -15,7 +15,7 @@ _example: [Name] is the best way to throw a party, we provide all the supplies a
 * Product v1, Company Pitch v1, Pitch Deck v1, Contract **(March 3)**  
 * Product v2, Company Pitch v2, Pitch Deck v2, Investor Deck v1 **(April 14)**  
 * Company Pitch vF, Pitch Deck vF, Investor Deck vF **(May 1)**  
-* Product vf: the final, narrative-complete version of your Product** (May 5)**
+* Product vf: the final, narrative-complete version of your Product **(May 5)**
 
 **Terms Defined:**  
 **Elevator Pitch:** One sentence description of company  
