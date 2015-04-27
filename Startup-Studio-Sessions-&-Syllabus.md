@@ -176,9 +176,9 @@ _5pm-6pm: Aaron's Scrum Cohort_
 
 
 ### **April 30-May 1: Studio Sprint & Demo Day**  
-* 1:00pm-1:00pm  
+* 1:00pm-1:10pm  
 Final product demonstrations and selections for Open Studio are made.  
-_**Presentations: 9:00am-1:00pm**_  
+_**Presentations: 9:00am-1:10pm**_  
 [Deliverables](https://github.com/cornelltech/startup-studio/wiki/Deliverables): Company Pitch vF, Pitch Deck vF, Investor Deck vF 
 
 ## May
