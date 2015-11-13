@@ -12,6 +12,8 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Part-time Cornell Tech co-founded teams are considered as long as there is at least one full-time Cornell Tech co-founder.
      * Cornell University faculty and staff may not be members of any team, and their participation in any company must be limited to an advisor role which does not involve any Cornell IP.
      * The judging panel reserves the right to disqualify any entry.
+     * All teams will be evaluated on specific qualitative evaluation criteria:
+     ** **Impact** - the value and influence that the company will have on people and/or organizations.
 
 * **Limits on participation** 
      * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
