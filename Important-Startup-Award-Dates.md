@@ -1,3 +1,5 @@
+-- Dates for Fall 2015 coming soon --
+
 **Feb. 24th, 2015** - Startup Award announcement by Dan Huttenlocher
 
 **April 6th, 2015** - Startup Award application goes live
