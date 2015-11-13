@@ -4,11 +4,14 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Fully complete the official application and submit the application before the deadline.
      * Pitch/demo during the final Startup Studio Sprint.
 
-* **Team makeup** 
+* **Criteria** 
      * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 or 2014.
+     * Preference will be given to companies that are headquartered in New York City.
+     * Preference will be given to well balanced teams: companies that have a mix of engineers, MBAs, and individuals with domain knowledge.
      * Each team must have at least one full-time member who is a Startup Studio alum.
      * Part-time Cornell Tech co-founded teams are considered as long as there is at least one full-time Cornell Tech co-founder.
      * Cornell University faculty and staff may not be members of any team, and their participation in any company must be limited to an advisor role which does not involve any Cornell IP.
+     * The judging panel reserves the right to disqualify any entry.
 
 * **Limits on participation** 
      * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
@@ -36,7 +39,6 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * A summary of the company’s proposed business and initial product must be included in the entry and cannot be marked as confidential information.
 
 * **Receiving an award**
-     * The judging panel reserves the right to disqualify any entry. Preference will be given to companies that are headquartered in New York City.
      * In order to receive an Award the company specified in a winning entry must be registered as a Corporation based in the United States and have a Federal Tax ID Number (also known as an Employer Identification Number or EIN) by June 15, 2015. All members of the team must certify in writing that this company is the intended recipient of the Award. The team must provide Cornell with the EIN and proof of incorporation.
      * In order to receive an Award Cornell Tech will provide the specified company a [AFE](https://github.com/cornelltech/startup-studio/blob/master/startup-awards/Startup%20Award%20Agreement%20for%20Future%20Equity%20final.pdf) (Agreement for Future Equity) to issue in the amount of $61,600 with a cap of $3,000,000 to Cornell University in consideration of the investment (corresponding to a 2% stake in a company that is valued at $3 million or more in the first funding round that sets a valuation).
      * In order to receive access to the co-working space the specified company must execute a [space agreement](https://github.com/cornelltech/startup-studio/blob/master/startup-awards/Cornell%20Tech%20Co-working%20Space%20Membership%20Agreement%20final.pdf) with Cornell. Prior to the formation of the company access to the co-working space will require execution of individual agreements with Cornell.
