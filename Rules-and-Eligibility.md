@@ -14,7 +14,9 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * The judging panel reserves the right to disqualify any entry.
      * All teams will be evaluated on specific qualitative evaluation criteria:
           * **Impact** - the value and influence that the company will have on people and/or organizations.
-
+          * **Innovation** - invention or creative use of existing technology.
+          * **Product** - stage of the team's product upon spinout.
+          * **Funding Potential**
 * **Limits on participation** 
      * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
 
