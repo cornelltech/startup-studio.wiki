@@ -12,7 +12,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Part-time Cornell Tech co-founded teams are considered as long as there is at least one full-time Cornell Tech co-founder.
      * Cornell University faculty and staff may not be members of any team, and their participation in any company must be limited to an advisor role which does not involve any Cornell IP.
      * The judging panel reserves the right to disqualify any entry.
-     * All teams will be evaluated on specific qualitative evaluation criteria:
+     * All teams will be evaluated on specific qualitative evaluation criteria. See summary below and scoring rubric [here](https://docs.google.com/spreadsheets/d/17w0b2lwN8TMSul6Wd5fvhCkwFRjqW2HBaECQILCuQvY/edit#gid=1929923996):
           * **Impact** - the value and influence that the company will have on people and/or organizations.
           * **Innovation** - invention or creative use of existing technology.
           * **Product** - stage of the team's product upon spinout.
