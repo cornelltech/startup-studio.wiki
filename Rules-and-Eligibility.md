@@ -5,7 +5,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Pitch/demo during the final Startup Studio Sprint.
 
 * **Criteria** 
-     * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013, 2014, or 2015.
+     * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 - 2015.
      * Preference will be given to companies that are headquartered in New York City.
      * Preference will be given to well-balanced teams: companies that have a mix of engineers, MBAs, and individuals with domain knowledge.
      * Each team must have at least one full-time member who is a Startup Studio alum.
