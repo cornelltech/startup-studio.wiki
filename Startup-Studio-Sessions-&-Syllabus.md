@@ -11,7 +11,7 @@
 [Dustin Moskowitz – Good and Bad Reasons to Become an Entrepreneur](https://medium.com/i-m-h-o/good-and-bad-reasons-to-become-an-entrepreneur-decf0766de8d)  
 Peter Thiel, _Zero to One_  
 Ben Horowitz, _The Hard Thing About Hard Things_  
-Feld and Mendelson, _Venture Hacks_
+Feld and Mendelson, _Venture Deals_
 
 ### **February 10: Be Great At Everything You Do**  
 * 3:00pm-3:45pm: Group   
