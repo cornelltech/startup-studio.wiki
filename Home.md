@@ -3,7 +3,7 @@ This is the Startup Studio wiki for Spring 2015.
 * [[Team Formation and Startup Idea Rules]]
 * [Startup Studio Sessions & Syllabus](https://github.com/cornelltech/startup-studio/wiki/Startup-Studio-Sessions-&-Syllabus)
 * [[Deliverables]]
-* [Resources](https://github.com/cornelltech/startup-studio/wiki/Resources)
+* [Resources & Tools](https://github.com/cornelltech/startup-studio/wiki/Resources)
 * [[Equity and IP]]
 * [Grading](https://github.com/cornelltech/startup-studio/wiki/Grading)
 * [Studio Culture](https://github.com/cornelltech/startup-studio/wiki/Studio-Culture)
