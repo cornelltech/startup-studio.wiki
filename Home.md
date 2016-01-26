@@ -8,6 +8,6 @@ This is the Startup Studio wiki for Spring 2015.
 * [Grading](https://github.com/cornelltech/startup-studio/wiki/Grading)
 * [Studio Culture](https://github.com/cornelltech/startup-studio/wiki/Studio-Culture)
 * [Pitching Circuit](https://github.com/cornelltech/startup-studio/wiki/Pitching-Circuit)  
-* [Scrum Master Tips](https://github.com/cornelltech/startup-studio/wiki/Scrum-Master-Tips)
+
 
 
