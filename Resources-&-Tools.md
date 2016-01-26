@@ -26,13 +26,11 @@
 * All masters students have[free account access](https://proto.io/)for the academic school year.
 
 
-**  **
- 
+
 ## **Databases & Research**
 
 * If your project has research that needs to be done, you have access to the Cornell library resources. Here is the[link](https://confluence.cornell.edu/login.action?os_destination=%2Fpages%2Fviewpage.action%3FspaceKey%3DCTSR%26title%3DCornell%2BTech%2BLibrary%2BResources) to the library resources page under the student resources wiki. Here is the[ link to the online guide](http://guides.library.cornell.edu/CornellTechEntre) the library put together for entrepreneurship research.
 
-**  **
 
 ## **Funding**
 
