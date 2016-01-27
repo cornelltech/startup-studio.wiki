@@ -81,7 +81,7 @@ Paragraph pitch
 
 * 4pm kickoff (2/25)
 * 5-6:30pm presentations, happy hour 6:30-7:30pm (2/26)
-* Update Buildboard and raise your flag on your whiteboard.
+* Update the Buildboard and raise your flag on your whiteboard.
 
 ### March 1: Building Your Company in NYC
 
