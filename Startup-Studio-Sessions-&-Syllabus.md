@@ -1,6 +1,6 @@
 ## Syllabus
 
-### Feb 2: Introduction; Pitch 1
+### Feb 2: Introduction
 
 * 4:00pm-7:00pm: Group
 
