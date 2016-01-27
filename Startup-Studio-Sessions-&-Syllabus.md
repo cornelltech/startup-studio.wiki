@@ -119,7 +119,7 @@ Paragraph pitch
 
 **Reading & Videos**
 
-* [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/%2016%20Startup%20Metrics)
+* [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
 * [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)
 * [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)
 * [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
