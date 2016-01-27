@@ -6,7 +6,8 @@ This is the Startup Studio wiki for Spring 2015.
 * [Resources & Tools](https://github.com/cornelltech/startup-studio/wiki/Resources)
 * [[Equity and IP]]
 * [Grading](https://github.com/cornelltech/startup-studio/wiki/Grading)
-* [Pitching Circuit](https://github.com/cornelltech/startup-studio/wiki/Pitching-Circuit)  
+* [Pitching Circuit](https://github.com/cornelltech/startup-studio/wiki/Pitching-Circuit) 
+ 
 
 
 
