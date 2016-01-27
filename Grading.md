@@ -1,3 +1,10 @@
-Students are graded based on both their team's execution of their Startup Studio project and on their individual performance.
+## Grading
 
-Students will receive a mid-semester check-in grade to help them understand where their work and effort stands.
+Students are graded based on both their team's execution of their startup and on their individual performance:
+
+* **Team performance** (50%)
+ * Completion of all homework and deliverables (note that teams will be graded on the quality of their tasks but not on whether or not they plan to spin out.)
+* **Individual performance** (50%)
+ * Instructors' performance review (20%)
+ * Peer feedback (20%)
+ * Professionalism (10%)
