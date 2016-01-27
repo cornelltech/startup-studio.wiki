@@ -19,7 +19,7 @@
 
 * 20 Questions (top 20 questions about your company/concerns etc) 
 * Weekly status email (emailed to entire class)
-* Sign the [CSP-EC](http://tech.cornell.edu/uploads/CSP-SC_Agreement_v1.0_07-13-2015.pdf) and email to J
+* Sign the [CSP-SC](http://tech.cornell.edu/uploads/CSP-SC_Agreement_v1.0_07-13-2015.pdf) and email to J
 
 
 **Readings**
