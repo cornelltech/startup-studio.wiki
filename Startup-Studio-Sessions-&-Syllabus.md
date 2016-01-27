@@ -147,7 +147,6 @@ Paragraph pitch
 
 * [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
 * [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
-* [The Press Is a Tool](https://docs.google.com/document/d/1LQxnHxQ6xO54BHcoOmgEeuhdHwWwujKuSpzQbQnlThk)
 
 ### March 22: Building a Brand
 
