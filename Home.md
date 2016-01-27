@@ -7,6 +7,8 @@ This is the Startup Studio wiki for Spring 2016.
 * [[Equity and IP]]
 * [Grading](https://github.com/cornelltech/startup-studio/wiki/Grading)
 
+[Schedule of sessions](https://github.com/cornelltech/startup-studio)
+
  
 
 
