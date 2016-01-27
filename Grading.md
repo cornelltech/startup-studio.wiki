@@ -7,4 +7,4 @@ Students are graded based on both their team's execution of their startup and on
 * **Individual performance** (50%)
  * Instructors' performance review (20%)
  * Peer feedback (20%)
- * Professionalism (10%)
+ * Adherence to [Studio Culture & Ownership](https://github.com/cornelltech/studio/wiki/Studio-Culture-&-Ownership) (10%)
