@@ -389,7 +389,7 @@ Use note cards to turn in investment so no one else can see what companies you a
 
 * Weekly status email with commit graph
 
-### May 5-6: Studio Sprint#3
+### May 5-6: Studio Sprint #3
 
 * 4pm kickoff (5/5)
 
