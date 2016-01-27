@@ -7,7 +7,7 @@
 **Required Pre-work**
 
 * Come to class prepared to pitch as a team
-* Fill out startup survey by Tuesday @ noon (link sent in welcome email, ask J if you can't find it)
+* Fill out startup survey by Monday @ noon (link sent in welcome email, ask J if you can't find it)
 
 **Required Pre-reading**
 
