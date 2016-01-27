@@ -21,7 +21,6 @@
 * Weekly status email (emailed to entire class)
 * Sign the [CSP-SC](http://tech.cornell.edu/uploads/CSP-SC_Agreement_v1.0_07-13-2015.pdf) and email to J
 
-
 **Readings**
 
 * [Roy Bahat - Introductions and the "Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
@@ -29,7 +28,6 @@
 * [Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)
 * [If you do this, your emails might be rude](https://medium.com/@AdamMGrant/if-you-do-this-your-emails-might-be-rude-89bf28656578)
 * [Here's the Advice I Give All of Our First Time Founders](http://firstround.com/review/Heres-the-Advice-I-Give-All-of-Our-First-Time-Founders/)
-
 
 ### February 9: Be Great At Everything You Do
 
@@ -41,7 +39,6 @@
 
 * Scrum rooms assigned
 * Answer the 20 questions from homework with group
-
 
 **Homework**
 
@@ -94,11 +91,11 @@ Paragraph pitch
 
 **Guest Panel**
 
-* Marcela Sapone, Alfred
 * Peter Brodsky, Hypercience
+* Aaron Harris, YCombinator
 * Mike Jaconi, Button
 * Steve Martocci, Splice/Blade
-* Aaron Harris, YCombinator
+* Marcela Sapone, Alfred
 
 **Homework**
 
@@ -110,7 +107,6 @@ Paragraph pitch
 * 4:00pm-6:00pm: Presentation workshop with David Feldshuh
 * 6:00pm-7:00pm: Crit (Group B)
 * 6:00pm-7:00pm: Get work done (Group A)
-
 
 **Homework**
 
@@ -125,7 +121,6 @@ Paragraph pitch
 * [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
 * [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)
 
- 
 ### March 15: Talking to Users
 
 * 4:00pm-5:00pm: Group
@@ -155,7 +150,6 @@ Paragraph pitch
 * 6:00pm-7:00pm: Crit (Group B)
 * 6:00pm-7:00pm: Get work done (Group A)
 
-
 **Scrum Activity**
 
 * Create a radio ad for your product 
@@ -173,17 +167,16 @@ Paragraph pitch
 
 **Guest Panel**
 
-* Liz Wessel, WayUp
 * Alex Chung, Giphy
-* Jeff Dachis, OneDrop
 * Octavian Costache, Spring
+* Jeff Dachis, OneDrop
+* Liz Wessel, WayUp
 
 **Homework**
 
 * Work on your demo
 * Weekly status email with commit graph
  
-
 ### April 7-8: Studio Sprint #2
 
 * 4pm kickoff (4/7)
@@ -196,11 +189,9 @@ Paragraph pitch
 * 6:00pm-7:00pm: Crit (Group A)
 * 6:00pm-7:00pm: Get work done (Group B)
 
-
 **Scrum Activity**
 
 * Present onboarding someone to your product
-
 
 **Homework**
 
@@ -250,10 +241,10 @@ Paragraph pitch
 
 **Guest Panel**
 
-* Chris Paik, Thrive
-* Andy Weissman, USV
 * Chieh Huang, Boxed
+* Chris Paik, Thrive
 * Katie Rae, Project11
+* Andy Weissman, USV
 
 **Scrum Activity**
 
@@ -276,14 +267,12 @@ Use note cards to turn in investment so no one else can see what companies you a
 * [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
 * [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)
 
-
 ### May 3: Go Be Great
 
 * 4:00pm-5:00pm: Group
 * 5:00pm-6:00pm: Scrum
 * 6:00pm-7:00pm: Crit (Group B)
 * 6:00pm-7:00pm: Get work done (Group A)
-
 
 **Scrum Activity**
 
@@ -306,8 +295,6 @@ Use note cards to turn in investment so no one else can see what companies you a
 ### May 20: Open Studio
 
 * 3:30pm-6:30pm
-
- 
 
 
 
