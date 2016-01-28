@@ -28,6 +28,7 @@
 * [Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)
 * [If you do this, your emails might be rude](https://medium.com/@AdamMGrant/if-you-do-this-your-emails-might-be-rude-89bf28656578)
 * [Here's the Advice I Give All of Our First Time Founders](http://firstround.com/review/Heres-the-Advice-I-Give-All-of-Our-First-Time-Founders/)
+*[How to Divide an Imaginary Pie](http://www.npr.org/sections/money/2014/09/17/349034928/episode-569-how-to-divide-an-imaginary-pie)
 
 ### February 9: Be Great At Everything You Do
 
