@@ -19,7 +19,7 @@
 
 * 20 Questions (top 20 questions about your company/concerns, etc.)  
 What are the top 20 questions that investors, users, etc. that will ask you about your company.
-* Weekly status email (emailed to entire class)
+* Weekly status email (emailed to entire class using Startup Studio listserv)
 * Sign the [CSP-SC](http://tech.cornell.edu/uploads/CSP-SC_Agreement_v1.0_07-13-2015.pdf) and email to J
 
 **Readings**
