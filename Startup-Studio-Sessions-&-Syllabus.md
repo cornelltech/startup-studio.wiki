@@ -18,7 +18,7 @@
 **Homework (Due Sundays)**
 
 * 20 Questions (top 20 questions about your company/concerns, etc.)  
-What are the top 20 questions that investors, users, etc. that will ask you. The answers should give a complete view of your company and answer any holes.
+What are the top 20 questions that investors, users, etc. that will ask you about your company.
 * Weekly status email (emailed to entire class)
 * Sign the [CSP-SC](http://tech.cornell.edu/uploads/CSP-SC_Agreement_v1.0_07-13-2015.pdf) and email to J
 
