@@ -33,20 +33,13 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 ### February 9: Be Great At Everything You Do
 
-* 4:00pm-5:00pm: Group
-* 5:00pm-6:00pm: Scrum
+* 4:00pm-6:00pm: Group
 * 6:00pm-7:00pm: Work
-
-**Scrum Activity**
-
-* Scrum rooms assigned
-* Answer the 20 questions from homework with group
 
 **Homework**
 
-* Fill out the answers to the 20 questions
+* Meet with another team to discuss your answers, then fill out the answers to the 20 questions
 * Weekly status email
-* Scrum survey 
 
 **Reading & Examples**
 
