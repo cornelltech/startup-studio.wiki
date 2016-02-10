@@ -21,9 +21,7 @@
 What are the top 20 questions that investors, users, etc. that will ask you about your company.
 * Weekly status email (emailed to entire class using Startup Studio listserv)
 * Sign the [CSP-SC](http://tech.cornell.edu/uploads/CSP-SC_Agreement_v1.0_07-13-2015.pdf) and email to J
-
-**Readings**
-
+* Read the following:
 * [Roy Bahat - Introductions and the "Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
 * [David Lee - Business Development Introductions](http://daslee.me/business-development-introductions)
 * [Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)
@@ -40,9 +38,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 * Meet with another team to discuss your answers, then fill out the answers to the 20 questions
 * Weekly status email
-
-**Reading & Examples**
-
+* Read the following:
 * [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
 * [Guy Kawasaki](http://www.slideshare.net/QuintinAdamis/pitch-deck-template-by-guy-kawasaki)
 * [Airbnb Deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)
@@ -70,7 +66,7 @@ Paragraph pitch
 
 * Turn in elevator pitch + paragraph pitch
 * Weekly status email
-* Scrum survey
+
 
 ### February 25-26: Studio Sprint#1
 
@@ -108,9 +104,7 @@ Paragraph pitch
 
 * Customer development framework
 * Weekly status email
-
-**Reading & Videos**
-
+* Read and watch the following:
 * [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
 * [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)
 * [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)
@@ -132,10 +126,7 @@ Paragraph pitch
 
 * Brand homework (need to fill in)
 * Weekly status email with commit graph from github repository
-* Scrum survey
-
-**Readings**
-
+* Read the following:
 * [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
 * [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
 
@@ -154,7 +145,6 @@ Paragraph pitch
 
 * Script of demo (what and why)
 * Weekly status email with commit graph
-* Scrum survey
 
 ### April 5: Product First: How to Show Off a Great Product
 
@@ -193,10 +183,7 @@ Paragraph pitch
 
 * Onboarding script
 * Weekly status email with commit graph
-* Scrum survey
-
-**Readings**
-
+* Read the following:
 * [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)
 * [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
 * [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
@@ -220,9 +207,7 @@ Paragraph pitch
 
 * VC Pitch
 * Weekly status email with commit graph
-
-**Reading**
-
+* Read the following:
 * [Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html)
 
 ### April 21: Presentations Skills
@@ -255,10 +240,7 @@ Use note cards to turn in investment so no one else can see what companies you a
 
 * Deck V2
 * Weekly status email with commit graph
-* Scrum survey
-
-**Readings**
-
+* Read the following:
 * [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
 * [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
 * [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)
