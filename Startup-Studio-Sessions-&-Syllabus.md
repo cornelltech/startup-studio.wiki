@@ -37,7 +37,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 **Homework**
 
 * Meet with another team to discuss your answers, then fill out the answers to the 20 questions
-* Weekly status email
+* Weekly status email (Your 20 answers should be included in this email.)
 * Read the following:
 * [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
 * [Guy Kawasaki](http://www.slideshare.net/QuintinAdamis/pitch-deck-template-by-guy-kawasaki)
