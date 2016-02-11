@@ -55,12 +55,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Scrum Activity**
 
-Elevator pitch (20sec)
-Paragraph pitch
-* How are you focusing the narrative of you pitch deck
-* Focus on the hard stuff, the big questions
-* Biggest Insight
-* Biggest risk
+20 Questions discussions
 
 **Homework**
 
