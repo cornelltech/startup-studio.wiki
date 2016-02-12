@@ -1,1 +1,1 @@
-Go [here] (https://github.com/cornelltech/studio/wiki/Resources-&-Tools) for resources. 
+Go [here] (https://github.com/cornelltech/studio/wiki/Resources-&-Tools) for resources and tools. 
