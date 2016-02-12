@@ -21,6 +21,9 @@
 
 * [Portfolium](https://portfolium.com/network/cornell-tech/members) accounts are free to create. Cornell Tech has its own network.
 
+**IBM Bluemix**
+* Students can use [IBM Bluemix] (https://developer.ibm.com/academic/resources/cloud-offer/), an open-standards-based platform, to rapidly build apps in their coursework with no charges and no credit cards for 6 or 12 months of access that can be renewed as needed.
+
 **proto.io**
 
 * All masters students have[free account access](https://proto.io/)for the academic school year.
