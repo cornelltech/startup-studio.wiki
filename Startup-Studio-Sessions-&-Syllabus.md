@@ -119,7 +119,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Homework**
 
-* Brand homework (need to fill in)
+* Brand homework
 * Weekly status email with commit graph from github repository
 * Read the following:
 * [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
