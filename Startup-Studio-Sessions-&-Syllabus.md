@@ -172,7 +172,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Scrum Activity**
 
-* Present onboarding someone to your product
+* Present onboarding for your product
 
 **Homework**
 
