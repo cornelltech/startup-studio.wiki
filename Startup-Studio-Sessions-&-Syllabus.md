@@ -55,11 +55,11 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Scrum Activity**
 
-20 Questions discussions
+20 Questions
 
 **Homework**
 
-* Turn in elevator pitch + paragraph pitch
+* Elevator pitch (max 300 characters) + paragraph pitch (100 words)
 * Weekly status email
 
 
@@ -120,7 +120,8 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 **Homework**
 
 * Brand homework
-* Weekly status email with commit graph from github repository
+* Commit graph from github repository
+* Weekly status email
 * Read the following:
 * [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
 * [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
@@ -134,12 +135,14 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Scrum Activity**
 
-* Create a radio ad for your product 
+* Radio ad
 
 **Homework**
 
 * Script of demo (what and why)
-* Weekly status email with commit graph
+* Commit graph
+* Weekly status email 
+
 
 ### April 5: Product First: How to Show Off a Great Product
 
@@ -155,8 +158,10 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Homework**
 
+* Onboarding prototype
 * Work on your demo
-* Weekly status email with commit graph
+* Commit graph
+* Weekly status email
  
 ### April 7-8: Studio Sprint #2
 
@@ -172,12 +177,12 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Scrum Activity**
 
-* Present onboarding for your product
+* Onboarding your peers
 
 **Homework**
 
-* Onboarding script
-* Weekly status email with commit graph
+* Commit graph
+* Weekly status email 
 * Read the following:
 * [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)
 * [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
@@ -200,8 +205,9 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Homework**
 
-* VC Pitch
-* Weekly status email with commit graph
+* VC Pitch (presentation deck, not a takeaway deck)
+* Commit graph
+* Weekly status email 
 * Read the following:
 * [Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html)
 
@@ -224,17 +230,13 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Scrum Activity**
 
-Every team does a quick elevator pitch to the room
-Each student can invites in three companies, need to be able to say why you are investing
-* 100k to invest
-* Max of three investments
-* Minimum investment is 10k
-Use note cards to turn in investment so no one else can see what companies you are investing in
+Be an investor
 
 **Homework**
 
 * Deck V2
-* Weekly status email with commit graph
+* Commit graph
+* Weekly status email 
 * Read the following:
 * [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
 * [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
@@ -254,7 +256,8 @@ Use note cards to turn in investment so no one else can see what companies you a
 **Homework**
 
 * Link to product V2
-* Weekly status email with commit graph
+* Commit graph
+* Weekly status email 
 
 ### May 5-6: Studio Sprint #3
 
