@@ -50,8 +50,8 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 ### February 23: How To's
 
 * 4:00pm-5:00pm: Group
-* 6:00pm-7:00pm: Scrum
 * 6:00pm-7:00pm: Crit Practice
+* 6:00pm-7:00pm: Scrum
 
 **Scrum Activity**
 
