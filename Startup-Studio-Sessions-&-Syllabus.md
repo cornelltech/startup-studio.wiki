@@ -152,7 +152,6 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 **Guest Panel**
 
 * Alex Chung, Giphy
-* Octavian Costache, Spring
 * Jeff Dachis, OneDrop
 * Liz Wessel, WayUp
 
