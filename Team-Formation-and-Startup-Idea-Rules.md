@@ -17,9 +17,10 @@
 
 ### Startup Idea
 
-* Teams can decide to pursue any startup idea they wish, with two constraints:
+* Teams can decide to pursue any startup idea they wish, with three constraints:
  * The idea must be digitally-enabled—i.e., it must be a "tech startup"
  * The team must be able to accomplish all required deliverables in a semester timeframe (among other deliverables, the team must build an alpha product)
+ * Your idea cannot involve or result in activity that is a felony in New York.
 * Faculty will not kill any idea
  * However, faculty will tell students what they honestly think of ideas and why
 * Teams can pivot their idea in the course of the semester, however they must still accomplish all required deliverables
