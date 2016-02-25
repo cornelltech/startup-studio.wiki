@@ -97,7 +97,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Homework**
 
-* Customer development framework
+* Customer development framework: answer [these questions](https://docs.google.com/document/d/1yGQrAxlYMTFa-N8NcJsQZgbHzbCdaaFdyqbOlqh7_mw/edit?usp=sharing)
 * Weekly status email
 * Read and watch the following:
 * [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
