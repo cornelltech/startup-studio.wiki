@@ -87,7 +87,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 **Homework**
 
 * Send a link to your product
-* [Presentation prep](https://docs.google.com/document/d/1GBE1mONppvqat5kEVizRAzS3_4lqdT1Gn17LqYMHnaY/edit?usp=sharing) for next week's workshop
+* Every member of them must be prepared to give your two-minute Sprint presentation
 * Weekly status email
 
 ### March 8: Presentation Prep
