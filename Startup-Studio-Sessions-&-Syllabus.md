@@ -87,6 +87,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 **Homework**
 
 * Send a link to your product
+* Presentation prep for next week's workshop.
 * Weekly status email
 
 ### March 8: Presentation Prep
