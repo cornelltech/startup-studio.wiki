@@ -87,7 +87,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 **Homework**
 
 * Send a link to your product
-* Every member of them must be prepared to give your two-minute Sprint presentation
+* Every team member must be prepared to give your two-minute Sprint presentation in front of the class
 * Weekly status email
 
 ### March 8: Presentation Prep
