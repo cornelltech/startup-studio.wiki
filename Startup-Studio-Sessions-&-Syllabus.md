@@ -15,7 +15,7 @@
 * [Paul Graham - Do Things That Don't Scale](http://paulgraham.com/ds.html)
 * [Paul Graham - Startup Ideas](http://www.paulgraham.com/startupideas.html)
 
-**Homework (Due Sundays)**
+**Homework (Due Mondays)**
 
 * 20 Questions (top 20 questions about your company/concerns, etc.)  
 What are the top 20 questions that investors, users, etc. that will ask you about your company.
