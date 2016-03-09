@@ -120,7 +120,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Homework**
 
-* Brand homework
+* Brand homework: answer [these questions]https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing
 * Commit graph from github repository
 * Weekly status email
 * Read the following:
