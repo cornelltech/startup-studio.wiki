@@ -143,6 +143,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 * Script of demo (what and why)
 * Commit graph
 * Weekly status email 
+* Complete the mid-semester peer feedback and class feedback surveys (J will send the links)
 
 
 ### April 5: Product First: How to Show Off a Great Product
