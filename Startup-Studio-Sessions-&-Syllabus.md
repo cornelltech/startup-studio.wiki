@@ -155,6 +155,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 * Alex Chung, Giphy
 * Jeff Dachis, OneDrop
+* Jordana Kier, LOLA
 * Liz Wessel, WayUp
 
 **Homework**
