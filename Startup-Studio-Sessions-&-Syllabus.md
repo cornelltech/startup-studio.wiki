@@ -258,6 +258,7 @@ Be an investor
 **Homework**
 
 * Link to product V2
+* Startup Studio team poster
 * Commit graph
 * Weekly status email 
 
