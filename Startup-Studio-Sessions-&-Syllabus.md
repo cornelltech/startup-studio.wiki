@@ -200,6 +200,7 @@ What are the top 20 questions that investors, users, etc. that will ask you abou
 
 **Guest Panel**
 
+* Nimi Katragadda, BoxGroup
 * Kanyi Maqubela, Collaborative Fund
 * Henrik Werdelin, BarkBox
 * Ellie Wheeler, Greycroft
