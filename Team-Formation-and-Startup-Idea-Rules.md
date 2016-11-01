@@ -23,6 +23,7 @@
  * Your idea cannot involve or result in activity that is a felony in New York
  * Your idea must be approved for Startup Studio by the Head of Startup Studio
   * The Head of Startup Studio will not kill any ideas outright, but will push teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio
+  * Use the Teaming spreadsheet that will be emailed to you to converge on your final teams and approved startup ideas
 * Teams can pivot their idea in the course of the semester, however they must still accomplish all required deliverables
 * Teams can pursue startup ideas that students have brought with them to Cornell Tech, or ideas based on pre-existing technologies, however those ideas cannot be operating companies or businesses: the purpose of Startup Studio is for all students on the team to have an end-to-end founding experience
  * If the idea stems from a company that a student has already incorporated, that company must be "non-operating": pre-product/market fit, no customers, no revenue—all students on the team must potentially have founding roles in the "new" company
