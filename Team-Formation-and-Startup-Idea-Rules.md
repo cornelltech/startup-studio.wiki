@@ -8,24 +8,24 @@
 
 ### Team Composition
 
-* Students must self-organize into teams (there is no matching process as with Company Challenges)
+* Students must self-organize into teams (Dreamteam is not used, as in Product Studio)
 * Teams may consist of students from any degree program in any combination 
 * HOWEVER, team members themselves must be capable of accomplishing all required deliverables, which include both substantial technical deliverables and substantial business deliverables
 * THEREFORE, our expectation is that most teams will require cross-program team members to accomplish all of the deliverables
-* Teams can engage outside help (students in other programs, external practitioners, graphic designers, etc.), however that help cannot substitute for the team members themselves accomplishing all required deliverables—that would be cheating!
+* Teams can engage outside help (students in other schools, external practitioners, graphic designers, etc.), however that help cannot substitute for the team members themselves accomplishing all required deliverables—that would be cheating!
 * For students interested in continuing to develop their startup idea as a startup company after graduation, and are international students or are considering teaming with international students, note that international students can obtain F1 OPT work visas to continue working in the USA for 12 months after graduation—and STEM (MEng) students can extend their F1 OPT work visas an additional 24 months on top of the initial 12 months—during which period students can apply for another work visa (e.g., an H1B) to remain in the USA for longer periods. For more information, refer to the [[ISSO|http://www.isso.cornell.edu/immigration/f1/opta.php]], [watch this video] (https://confluence.cornell.edu/display/CTSR/International+Students), and talk to student services at Cornell Tech *before you graduate*.
 
 ### Startup Idea
 
-* Teams can decide to pursue any startup idea they wish, with three constraints:
+* Teams can decide to pursue any startup idea they wish, with four constraints:
  * The idea must be digitally-enabled—i.e., it must be a "tech startup"
- * The team must be able to accomplish all required deliverables in a semester timeframe (among other deliverables, the team must build an alpha product)
- * Your idea cannot involve or result in activity that is a felony in New York.
-* Faculty will not kill any idea
- * However, faculty will tell students what they honestly think of ideas and why
+ * The team must be able to accomplish all required course deliverables in a semester timeframe (among other deliverables, the team must build an alpha product)—but this should not limit the vision of your startup idea!
+ * Your idea cannot involve or result in activity that is a felony in New York
+ * Your idea must be approved for Startup Studio by the Head of Startup Studio
+  * The Head of Startup Studio will not kill any ideas outright, but will push teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio
 * Teams can pivot their idea in the course of the semester, however they must still accomplish all required deliverables
-* Teams can pursue startup ideas that students have brought with them to Cornell Tech, or ideas based on pre-existing technology, however those ideas cannot be operating companies or businesses—the purpose of Startup Studio is for all students on the team to have an end-to-end founding experience
- * If the idea stems from a company that a student has already incorporated, that company must be "non-operating": pre-product/market fit, no customers, no revenue—all students on the team must have founding roles in the "new" company
+* Teams can pursue startup ideas that students have brought with them to Cornell Tech, or ideas based on pre-existing technologies, however those ideas cannot be operating companies or businesses: the purpose of Startup Studio is for all students on the team to have an end-to-end founding experience
+ * If the idea stems from a company that a student has already incorporated, that company must be "non-operating": pre-product/market fit, no customers, no revenue—all students on the team must potentially have founding roles in the "new" company
  * Some students with business relationships may have an opportunity to start up an "internal venture" within an existing company. Depending on the nature of the internal venture, this may be an acceptable startup idea—talk to your instructor for approval
 
 ### Teaming Up
