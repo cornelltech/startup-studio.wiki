@@ -36,7 +36,7 @@
 * There will be some people that have a hard time forming or joining a team
 * Everyone should have enough emotional intelligence to help everyone in the class team up—no founder left behind!
 * Your team and idea must be pre-approved for Startup Studio by the Head of Startup Studio, using the following process:
-  * Enter your information in the Teaming spreadsheet (that will be emailed to you)—the Teaming spreadsheet will help you converge on teams and request approval of your ideas
+  * Enter your information in the Teaming spreadsheet (that will be emailed to you): the Teaming spreadsheet will help you converge on teams and request approval of your ideas
   * When you or your team have an idea you wish to be approved:
     * Add the idea to Unicornucopia, including all teammates as contributors
     * Add a comment on the idea in Unicornucopia that explains where the idea came from (e.g., from a Startup Ideas homework, using a Startup Ideas method, or anything else)
