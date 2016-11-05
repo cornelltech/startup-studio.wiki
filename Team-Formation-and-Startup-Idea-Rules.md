@@ -20,7 +20,7 @@
 ### Startup Idea
 
 * Teams can decide to pursue any startup idea they wish, with four constraints:
- * The idea must be digitally-enabled—i.e., it must be a "tech startup"
+ * The idea must be digitally-enabled, i.e., it must be a "tech startup"
  * The team must be able to accomplish all required course deliverables in a semester timeframe (among other deliverables, the team must build an alpha product)—but this should not limit the vision of your startup idea!
  * Your idea cannot involve or result in activity that is a felony in New York
  * Your idea must be approved for Startup Studio by the Head of Startup Studio (see Teaming, below)
