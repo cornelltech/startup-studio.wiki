@@ -40,6 +40,7 @@
   * When you or your team have an idea you wish to be approved:
     * Add the idea to Unicornucopia, including all teammates as contributors
     * Add a comment on the idea in Unicornucopia that explains where the idea came from (e.g., from a Startup Ideas homework, using a Startup Ideas method, or anything else)—we use this information for research on entrepreneurship, so please share details
+    * Add a comment on the idea in Unicornucopia that explains how the team formed (e.g., from a Dreamteam homework, based on Unicornucopia interactions, etc.)—we use this information for research on entrepreneurship, so please share details
     * Each teammate must add a comment on the idea that highlights what they individually bring to the team (skills, experiences, personality, etc.)
     * Add the Unicornucopia link to the Teaming spreadsheet
     * Change the "Approved for Startup Studio" column to "Pending", at which point the Head of Startup Studio will review the team and idea
