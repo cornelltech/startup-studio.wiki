@@ -45,10 +45,11 @@
     * Add a comment on the idea in Unicornucopia that explains how the team formed (e.g., from a Dreamteam homework, based on Unicornucopia interactions, etc.)—we use this information for research on entrepreneurship, so please share details
     * Add any other comments you like to the idea to substantiate it
     * Add the Unicornucopia link to the Teaming spreadsheet
-    * Change the "Approved for Startup Studio" column to "Pending", at which point the Head of Startup Studio will review the team and idea
-    * Upon review, the Head of Startup Studio will change the "Approved for Startup Studio" column to "Yes" or "No", leaving comments in Unicornucopia with further details, and pushing teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio
-    * If approved, you are good to go! Change your "Teaming Status" to "Teaming Complete"
-    * If not approved, you must try again, paying attention to any comments left in Unicornucopia
+    * Change the "Approved for Startup Studio" column to "Pending"
+    * Email the Head of Startup Studio to ask for your team and idea to be reviewed
+    * The Head of Startup Studio will push teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio, and let you know if you are approved or need to improve your idea further 
+    * If approved, you are good to go! Change the "Approved for Startup Studio" column to "Yes" and "Teaming Status" to "Teaming Complete"
+    * If not approved, you must try again, paying attention to any comments you received over email or in Unicornucopia
     
 ### Reteaming  
 
