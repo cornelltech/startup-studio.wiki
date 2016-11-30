@@ -41,8 +41,8 @@
     * Add the idea to Unicornucopia (if it's not already in Unicornucopia), including all teammates as contributors
     * Each teammate must add a comment on the idea that highlights what they individually bring to the team (skills, experiences, personality, etc.)
     * Add a comment on the idea that estimates its #marketsize
-    * Add a comment on the idea in Unicornucopia that explains where the idea came from (e.g., from a Startup Ideas homework, using a Startup Ideas method, or anything else)—we use this information for research on entrepreneurship, so please share details
-    * Add a comment on the idea in Unicornucopia that explains how the team formed (e.g., from a Dreamteam homework, based on Unicornucopia interactions, etc.)—we use this information for research on entrepreneurship, so please share details
+    * Add an #ideasource comment on the idea in Unicornucopia that explains where the idea came from (e.g., from a Startup Ideas homework, using a Startup Ideas method, or anything else)—we use this information for research on entrepreneurship, so please share details
+    * Add a #teamformation comment on the idea in Unicornucopia that explains how the team formed (e.g., from a Dreamteam homework, based on Unicornucopia interactions, etc.)—we use this information for research on entrepreneurship, so please share details
     * Add any other comments you like to the idea to substantiate it
     * Add the Unicornucopia link to the Teaming spreadsheet
     * Change the "Approved for Startup Studio" column to "Pending"
