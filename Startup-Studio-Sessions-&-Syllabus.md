@@ -157,6 +157,22 @@
  * [30 Best Pieces of Advice for Entrepreneurs](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2016/)
  * [My Launch Lessons from 37 Minutes in an Amazon War Room](http://firstround.com/review/my-launch-lessons-from-37-minutes-in-an-amazon-war-room/)
 
+### March 28: The First 100 Days
+
+* 3:15pm-4:15pm: Group
+* 4:30pm-5:30pm: Team Time
+* 6:00pm-7:00pm: Crit (Group B)
+* 6:00pm-7:00pm: Get work done (Group A)
+
+**Homework**
+
+* Brand homework: answer [these questions](https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing)
+* Weekly status email
+* Read the following:
+ * [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
+ * [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
+ * [What I learn From Developing Branding for Airbnb, Dropbox and Thumbtack](http://firstround.com/review/what-i-learned-from-developing-branding-for-airbnb-dropbox-and-thumbtack/)
+
 ### April 5: Product First: How to Show Off a Great Product
 
 * 4:00pm-5:00pm: Group
