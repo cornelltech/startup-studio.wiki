@@ -199,6 +199,32 @@
  * [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
  * [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
 
+### April 18: Raising Money (VCs)
+
+* 3:15pm-4:45pm: Panel (VC and founders)
+* 5:00pm-6:00pm: Team Time
+* 6:00pm-7:00pm: Crit (Group B)
+* 6:00pm-7:00pm: Get work done (Group A)
+
+**Guest Panel**
+
+* Hayley Barna, First Round / Birchbox
+* Scott Belsky, Angel Investor / Benchmark
+* Peter Boyce, Rough Draft Ventures / General Catalyst
+* Irving Fain, Bowery Farms
+* Alexa Von Tobel, Angel Investor / Learnvest
+
+**Homework**
+
+* VC Pitch (presentation deck)
+* Weekly status email
+* Read the following:
+ * [Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html)
+ * [Getting a VC Job](http://robgo.org/2017/01/10/getting-a-vc-job/)
+ * [Definitions on the Economics of VC](http://a16z.com/2016/09/11/vc-economics/)
+ * [The Beginner's Guide to VC](https://mattermark.com/want-learn-venture-capital/)
+
+
 ### April 5: Product First: How to Show Off a Great Product
 
 * 4:00pm-5:00pm: Group
