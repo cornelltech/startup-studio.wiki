@@ -266,3 +266,10 @@
 * Final Pitch (takeaway and presentation deck)
 * Startup Studio team poster
 * Weekly status email
+
+### May 4-5: Studio Sprint #3
+
+* 4:00pm kickoff (5/4)
+* 5:00pm-6:30pm presentations, happy hour 6:30pm-7:30pm (5/5)
+* Every team member must be prepared to give your Sprint presentation in front of the class
+* Finalize Buildboard
