@@ -53,10 +53,10 @@
  * [NextView Ventures](http://nextviewventures.com/blog/free-startup-pitch-decks-template/)
  * [Pitch Deck Overview](http://www.inc.com/larry-kim/your-startup-s-pitch-only-needs-these-10-slides.html)
 
-### February 23: How To's
+### February 14: How To's
 
-* 4:00pm-5:00pm: Group
-* 6:00pm-7:00pm: Crit Practice
+* 3:15pm-4:30pm: Group
+* 4:45pm-5:30pm: Crit Intro (Group)
 * 6:00pm-7:00pm: Scrum
 
 **Scrum Activity**
@@ -67,7 +67,6 @@
 
 * Elevator pitch (max 300 characters) + paragraph pitch (100 words)
 * Weekly status email
-
 
 ### February 25-26: Studio Sprint#1
 
