@@ -7,7 +7,7 @@ Students are graded based on both their team's execution of their startup and on
 * **Individual performance** (50%)
  * Pop Quizzes (25%) (if you miss more than 1 pop quiz, you lose one letter grade)
  * Peer feedback (15%)
- * Adherence to [Studio Culture & Ownership](https://github.com/cornelltech/studio/wiki/Studio-Culture-&-Ownership) (10%)
+ * Adherence to [Studio Culture & Ownership](https://github.com/cornelltech/studio/wiki/Culture) (10%)
 
 **Things to note about your grade:**
 * No cell phones or laptops (take notes in a notebook)
