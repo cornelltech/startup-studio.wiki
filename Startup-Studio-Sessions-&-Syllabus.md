@@ -224,135 +224,32 @@
  * [Definitions on the Economics of VC](http://a16z.com/2016/09/11/vc-economics/)
  * [The Beginner's Guide to VC](https://mattermark.com/want-learn-venture-capital/)
 
+### April 25: Raising Money (Entrepreneurs)
 
-### April 5: Product First: How to Show Off a Great Product
-
-* 4:00pm-5:00pm: Group
-* 5:00pm-6:30pm: Panel
+* 3:15pm-4:45pm: Panel (VC and founders)
+* 5:00pm-6:00pm: Scrum 
+* 6:00pm-7:00pm: Crit (Group A)
+* 6:00pm-7:00pm: Get work done (Group B)
 
 **Guest Panel**
 
-* Alex Chung, Giphy
-* Jeff Dachis, OneDrop
-* Jordana Kier, LOLA
-* Liz Wessel, WayUp
+* Nick Chirls, Notation Capital
+* Allison Goldberg, Time Warner Investments
+* Richard Kerby, Venrock
+* Andy Weissman, Union Square Ventures
+
+**Scrum Activity**
+
+* Be an investor
 
 **Homework**
 
-* Onboarding prototype
-* Work on your demo
-* Commit graph
+* VC Pitch (takeaway deck)
 * Weekly status email
- 
-### April 7-8: Studio Sprint #2
-
-* 4pm kickoff (4/7)
-* 5-6:30pm presentations, happy hour 6:30-7:30pm (4/8)
-
-### April 12: Onboarding
-
-* 4:00pm-5:00pm: Group
-* 5:00pm-6:00pm: Scrum
-* 6:00pm-7:00pm: Crit (Group A)
-* 6:00pm-7:00pm: Get work done (Group B)
-
-**Scrum Activity**
-
-* Onboarding your peers
-
-**Homework**
-
-* Commit graph
-* Weekly status email 
 * Read the following:
-* [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)
-* [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
-* [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
-
-
-### April 19: Raising Money
-
-* 4:00pm-5:00pm: Group
-* 5:00pm-6:00pm: Panel (VC and founders)
-* 6:00pm-7:00pm: Crit (Group B)
-* 6:00pm-7:00pm: Get work done (Group A)
-
-**Guest Panel**
-
-* Nimi Katragadda, BoxGroup
-* Kanyi Maqubela, Collaborative Fund
-* Henrik Werdelin, BarkBox
-* Ellie Wheeler, Greycroft
-
-**Homework**
-
-* VC Pitch (presentation deck, not a takeaway deck)
-* Commit graph
-* Weekly status email 
-* Read the following:
-* [Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html)
-
-### April 21: Presentations Skills
-* 4:00pm-6:00pm: David Feldshuh
-
-### April 26: Raising Money and Company Building
-
-* 4:00pm-5:00pm: Panel
-* 5:00pm-6:00pm: Scrum
-* 6:00pm-7:00pm: Crit (Group A)
-* 6:00pm-7:00pm: Get work done (Group B)
-
-**Guest Panel**
-
-* Chieh Huang, Boxed
-* Chris Paik, Thrive
-* Katie Rae, Project11
-* Andy Weissman, USV
-
-**Scrum Activity**
-
-Be an investor
-
-**Homework**
-
-* Deck V2
-* Commit graph
-* Weekly status email 
-* Read the following:
-* [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
-* [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
-* [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)
-
-### May 3: Go Be Great
-
-* 4:00pm-5:00pm: Group
-* 5:00pm-6:00pm: Scrum
-* 6:00pm-7:00pm: Crit (Group B)
-* 6:00pm-7:00pm: Get work done (Group A)
-
-**Scrum Activity**
-
-* Practice your pitch
-
-**Homework**
-
-* Link to product V2
-* Startup Studio team poster
-* Commit graph
-* Weekly status email 
-
-### May 5-6: Studio Sprint #3
-
-* 4pm kickoff (5/5)
-* 5-6:30pm presentations, happy hour 6:30-7:30pm (5/6)
-
-### May 10: Final Presentations
-
-* 4:00pm-7:00pm: Graded presentations
-
-### May 20: Open Studio
-
-* 3:30pm-6:30pm
-
-
+ * [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
+ * [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
+ * [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)
+ * [Don’t Get Trampled: The Puzzle for “Unicorn” Employees](https://medium.com/positiveslope/dont-get-trampled-the-puzzle-for-unicorn-employees-8f00f33c784f#.bdljnm4u3)
+ * [This Chart](https://twitter.com/moskov/status/653277637142577152/photo/1)
 
