@@ -101,22 +101,24 @@
  * [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)
  * [Misused Mobile UX Patterns](https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.q3ymo248w)
 
-### March 8: Presentation Prep
+### March 7: Talking to Users
 
-* 4:00pm-6:00pm: Presentation workshop with David Feldshuh
+* 3:15pm-4:15pm: Group
+* 4:30pm-5:30pm: Team Time
 * 6:00pm-7:00pm: Crit (Group B)
 * 6:00pm-7:00pm: Get work done (Group A)
 
 **Homework**
 
-* Customer development framework: answer [these questions](https://docs.google.com/document/d/1yGQrAxlYMTFa-N8NcJsQZgbHzbCdaaFdyqbOlqh7_mw/edit?usp=sharing)
-* Weekly status email
-* Read and watch the following:
-* [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
-* [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)
-* [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)
-* [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
-* [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)
+* Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
+* Read the following:
+ * [Five Ways to Build a 100m Business](http://christophjanz.blogspot.com/2014/10/five-ways-to-build-100-million-business.html)
+ * [Subtle Mid-Stage Startup Pitfalls](http://foundersatwork.posthaven.com/subtle-mid-stage-pitfalls)
+ * [16 Startup Metrics](http://a16z.com/2015/08/21/16-metrics/)
+ * [10 Marketplace KPIs That Matter](https://www.linkedin.com/pulse/10-marketplace-kpis-matter-andrei-brasoveanu)
+ * [Ten Things I Learned Researching Ten of the World’s Fastest Growing Startups](https://medium.com/@morganb/ten-things-i-learned-researching-ten-of-the-worlds-fastest-growing-startups-a53106e2599a#.i1s7rcond)
+
+
 
 ### March 15: Talking to Users
 
