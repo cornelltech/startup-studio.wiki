@@ -1,33 +1,36 @@
 ## Syllabus
 
-### Feb 2: Introduction
+### Jan 31: Introduction
 
-* 4:00pm-7:00pm: Group
+* 3:15-5:30pm: Group
+* 6:00pm-7:00pm: Work
 
 **Required Pre-work**
 
 * Come to class prepared to pitch as a team
-* Fill out startup survey by Monday @ noon (link sent in welcome email, ask J if you can't find it)
+* Add your product narrative to the homework doc (see Homework link in list of [Studio Links](https://confluence.cornell.edu/display/studio/Studio+Links+and+Info))
+* Fill out startup survey (one/team) by Monday 1/30 @ noon (link sent in welcome email, ask J if you can't find it)
+* Fill-out [Napkin Business Canvas](https://hackernoon.com/the-napkin-business-canvas-9b019550ae3#.ru40gdiq5)
 
 **Required Pre-reading**
 
 * [Startup Playbook - Sam Altman](http://playbook.samaltman.com/)
 * [Paul Graham - Do Things That Don't Scale](http://paulgraham.com/ds.html)
 * [Paul Graham - Startup Ideas](http://www.paulgraham.com/startupideas.html)
+* [Here's the Advice I Give All of Our First Time Founders](http://firstround.com/review/Heres-the-Advice-I-Give-All-of-Our-First-Time-Founders/)
 
 **Homework (Due Mondays)**
 
-* 20 Questions (top 20 questions about your company/concerns, etc.)  
-What are the top 20 questions that investors, users, etc. that will ask you about your company.
-* Weekly status email (emailed to entire class using Startup Studio listserv)
-* Sign the [CSP-SC](http://tech.cornell.edu/uploads/CSP-SC_Agreement_v1.0_07-13-2015.pdf) and email to J
+* 20 Questions (top 20 questions about your company/concerns, etc.) What are the top 20 questions that investors, users, etc. will ask you about your company.
+* Weekly status email (emailed to weekly status email listserv found [here](https://confluence.cornell.edu/display/studio/Studio+Links+and+Info).)
+* Investment homework
 * Read the following:
-* [Roy Bahat - Introductions and the "Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
-* [David Lee - Business Development Introductions](http://daslee.me/business-development-introductions)
-* [Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)
-* [If you do this, your emails might be rude](https://medium.com/@AdamMGrant/if-you-do-this-your-emails-might-be-rude-89bf28656578)
-* [Here's the Advice I Give All of Our First Time Founders](http://firstround.com/review/Heres-the-Advice-I-Give-All-of-Our-First-Time-Founders/)
-* [How to Divide an Imaginary Pie](http://www.npr.org/sections/money/2014/09/17/349034928/episode-569-how-to-divide-an-imaginary-pie)
+ * [Roy Bahat - Introductions and the "Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
+ * [David Lee - Business Development Introductions](http://daslee.me/business-development-introductions)
+ * Invest in Lines, Not Dots - [Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)
+ * [If you do this, your emails might be rude](https://medium.com/@AdamMGrant/if-you-do-this-your-emails-might-be-rude-89bf28656578)
+ * [How to Divide an Imaginary Pie](http://www.npr.org/sections/money/2014/09/17/349034928/episode-569-how-to-divide-an-imaginary-pie)
+ * [How to Cold Email an Investor](http://continuations.com/post/154374385935/how-to-cold-email-an-investor)
 
 ### February 9: Be Great At Everything You Do
 
