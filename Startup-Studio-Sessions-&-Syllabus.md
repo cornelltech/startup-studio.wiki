@@ -2,7 +2,7 @@
 
 ### Jan 31: Introduction
 
-* 3:15-5:30pm: Group
+* 3:15pm-5:30pm: Group
 * 6:00pm-7:00pm: Work
 
 **Required Pre-work**
@@ -32,9 +32,9 @@
  * [How to Divide an Imaginary Pie](http://www.npr.org/sections/money/2014/09/17/349034928/episode-569-how-to-divide-an-imaginary-pie)
  * [How to Cold Email an Investor](http://continuations.com/post/154374385935/how-to-cold-email-an-investor)
 
-### February 9: Be Great At Everything You Do
+### February 7: Be Great At Everything You Do
 
-* 4:00pm-6:00pm: Group
+* 3:15pm-5:30pm: Group
 * 6:00pm-7:00pm: Work
 
 **Homework**
@@ -42,13 +42,16 @@
 * Meet with another team to discuss your answers, then fill out the answers to the 20 questions
 * Weekly status email (Your 20 answers should be included in this email.)
 * Read the following:
-* [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
-* [Guy Kawasaki](http://www.slideshare.net/QuintinAdamis/pitch-deck-template-by-guy-kawasaki)
-* [Airbnb Deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)
-* [Airbnb Deck](http://www.slideshare.net/PitchDeckCoach/airbnb-first-pitch-deck-editable)
-* [LinkedIn Deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)
-* [Best Pitch Decks](http://bestpitchdecks.com/)
-* [NextView Ventures](http://nextviewventures.com/blog/free-startup-pitch-decks-template/)
+ * [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
+ * [Startup Pitch Decks](https://attach.io/startup-pitch-decks/)
+ * [Guy Kawasaki](http://www.slideshare.net/QuintinAdamis/pitch-deck-template-by-guy-kawasaki)
+ * [Airbnb Deck](http://www.slideshare.net/benjaminevans/air-bed-breakfast-pitch-deck-18014008)
+ * [Airbnb Deck](http://www.slideshare.net/PitchDeckCoach/airbnb-first-pitch-deck-editable)
+ * [LinkedIn Deck](http://reidhoffman.org/linkedin-pitch-to-greylock/)
+ * [Front Deck](http://www.businessinsider.com/front-raised-10-million-with-these-21-slides-2016-11/#the-deck-starts-with-fronts-company-vision-in-one-simple-sentence-1)
+ * [Best Pitch Decks](http://alexanderjarvis.com/2015/05/19/pitch-deck-collection-from-vc-funded-startups/)
+ * [NextView Ventures](http://nextviewventures.com/blog/free-startup-pitch-decks-template/)
+ * [Pitch Deck Overview](http://www.inc.com/larry-kim/your-startup-s-pitch-only-needs-these-10-slides.html)
 
 ### February 23: How To's
 
