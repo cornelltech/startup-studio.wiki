@@ -273,3 +273,12 @@
 * 5:00pm-6:30pm presentations, happy hour 6:30pm-7:30pm (5/5)
 * Every team member must be prepared to give your Sprint presentation in front of the class
 * Finalize Buildboard
+
+### May 9: Final Presentations
+
+* 3:15pm-7:00pm: Graded presentations
+
+### May 19: Open Studio
+
+* 3:30pm-6:30pm
+
