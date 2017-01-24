@@ -180,7 +180,24 @@
 * Every team member must be prepared to give your Sprint presentation in front of the class
 * Update Buildboard
 
+### April 11: Building a Brand
 
+* 3:15pm-4:15pm: Group
+* 4:30pm-5:30pm: Scrum
+* 6:00pm-7:00pm: Crit (Group A)
+* 6:00pm-7:00pm: Get work done (Group B)
+
+**Scrum Activity**
+
+* Radio ad
+
+**Homework**
+
+* Weekly status email
+* Read the following:
+ * [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)
+ * [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
+ * [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
 
 ### April 5: Product First: How to Show Off a Great Product
 
