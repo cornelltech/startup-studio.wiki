@@ -173,6 +173,15 @@
  * [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
  * [What I learn From Developing Branding for Airbnb, Dropbox and Thumbtack](http://firstround.com/review/what-i-learned-from-developing-branding-for-airbnb-dropbox-and-thumbtack/)
 
+### March 30-31: Studio Sprint #2
+
+* 4pm kickoff (3/30)
+* 5-6:30pm presentations, party 6:30-7:30pm (3/31)
+* Every team member must be prepared to give your Sprint presentation in front of the class
+* Update Buildboard
+
+
+
 ### April 5: Product First: How to Show Off a Great Product
 
 * 4:00pm-5:00pm: Group
