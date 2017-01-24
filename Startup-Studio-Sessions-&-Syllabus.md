@@ -75,26 +75,31 @@
 * Update the Buildboard and raise your flag on your whiteboard
 * Every team member must be prepared to give your Sprint presentation in front of the class
 
-### March 1: Building Your Company in NYC
+### February 28: Building Your Company in NYC
 
-* 4:00pm-5:30pm: Group (Panel)
-* 5:30pm-6:00pm: Crit Review
+* 3:15pm-4:45pm: Group (Panel)
+* 5:00pm-5:30pm: Crit Review
 * 6:00pm-7:00pm: Crit (Group A)
 * 6:00pm-7:00pm: Get work done (Group B)
 
 **Guest Panel**
 
-* Peter Brodsky, Hypercience
-* Aaron Harris, YCombinator
-* Mike Jaconi, Button
-* Steve Martocci, Splice/Blade
-* Marcela Sapone, Alfred
+* Nadia Boujarwah, Dia and Co
+* Jonathan Frankel, Nucleus
+* Danny Moon, Viro
+* Neil Parikh, Casper
 
 **Homework**
 
 * Send a link to your product
-* Every team member must be prepared to give your two-minute Sprint presentation in front of the class
 * Weekly status email
+* Read and watch the following:
+ * [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
+ * [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)
+ * [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)
+ * [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
+ * [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)
+ * [Misused Mobile UX Patterns](https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.q3ymo248w)
 
 ### March 8: Presentation Prep
 
