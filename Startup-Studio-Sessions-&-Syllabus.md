@@ -135,24 +135,27 @@
 * Script of demo (what and why)
 * Weekly status email
 
-### March 22: Building a Brand
+### March 21: Hot NYC Companies
 
-* 4:00pm-5:00pm: Group
-* 5:00pm-6:00pm: Scrum
-* 6:00pm-7:00pm: Crit (Group B)
-* 6:00pm-7:00pm: Get work done (Group A)
+* 3:15pm-4:15pm: Group 
+* 4:30pm-6:00pm: Panel
+* 6:00pm-7:00pm: Work Time
 
-**Scrum Activity**
+**Guest Panel**
 
-* Radio ad
+* Ben Anderson, Amino
+* Nancy Lublin, Crisis Text Hotline
+* Shan Lyn Ma, Zola
+* Ilia Papas, Blue Apron
+* Kate Ryder, Maven
 
 **Homework**
 
-* Script of demo (what and why)
-* Commit graph
-* Weekly status email 
-* Complete the mid-semester peer feedback and class feedback surveys (J will send the links)
-
+* Outline of what you want to accomplish the first 100 days of your company, specifically, product milestones, user/customer milestones, revenue milestones, team composition, investment requirements.
+* Read the following:
+ * [UserOnboard](http://www.useronboard.com/)
+ * [30 Best Pieces of Advice for Entrepreneurs](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2016/)
+ * [My Launch Lessons from 37 Minutes in an Amazon War Room](http://firstround.com/review/my-launch-lessons-from-37-minutes-in-an-amazon-war-room/)
 
 ### April 5: Product First: How to Show Off a Great Product
 
