@@ -11,7 +11,7 @@ Students are graded based on both their team's execution of their startup and on
 
 **Things to note about your grade:**
 * No cell phones or laptops (take notes in a notebook)
-* Attendance is mandatory. If you miss more than one class you cannot get a higher grade than a B. (If you have an extenuating circumstance, it need to be stated to the professor before the class.) 
+* Attendance is mandatory. If you miss more than one class you cannot get a higher grade than a B. (If you have an extenuating circumstance, it needs to be stated to the professor before the class.) 
 * If you miss more than one Sprint you cannot get a higher grade than a C
 * If you are more than five minutes late to class, it will be counted as an absence
 * Negative peer feedback will impact your grade negatively
