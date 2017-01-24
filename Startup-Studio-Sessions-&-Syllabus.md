@@ -253,3 +253,16 @@
  * [Don’t Get Trampled: The Puzzle for “Unicorn” Employees](https://medium.com/positiveslope/dont-get-trampled-the-puzzle-for-unicorn-employees-8f00f33c784f#.bdljnm4u3)
  * [This Chart](https://twitter.com/moskov/status/653277637142577152/photo/1)
 
+### May 2: Go Be Great
+
+* 3:15pm-4:45pm: Group
+* 5:00pm-6:00pm: Team Time 
+* 6:00pm-7:00pm: Crit (Group B)
+* 6:00pm-7:00pm: Get work done (Group A)
+
+**Homework**
+
+* Final Product
+* Final Pitch (takeaway and presentation deck)
+* Startup Studio team poster
+* Weekly status email
