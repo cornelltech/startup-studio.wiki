@@ -68,11 +68,12 @@
 * Elevator pitch (max 300 characters) + paragraph pitch (100 words)
 * Weekly status email
 
-### February 25-26: Studio Sprint#1
+### February 23-24: Studio Sprint #1
 
-* 4pm kickoff (2/25)
-* 5-6:30pm presentations, happy hour 6:30-7:30pm (2/26)
-* Update the Buildboard and raise your flag on your whiteboard.
+* 4pm kickoff (2/23)
+* 5-6:30pm presentations, party 6:30-7:30pm (2/24)
+* Update the Buildboard and raise your flag on your whiteboard
+* Every team member must be prepared to give your Sprint presentation in front of the class
 
 ### March 1: Building Your Company in NYC
 
