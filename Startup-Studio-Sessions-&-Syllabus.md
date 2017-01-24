@@ -118,27 +118,22 @@
  * [10 Marketplace KPIs That Matter](https://www.linkedin.com/pulse/10-marketplace-kpis-matter-andrei-brasoveanu)
  * [Ten Things I Learned Researching Ten of the World’s Fastest Growing Startups](https://medium.com/@morganb/ten-things-i-learned-researching-ten-of-the-worlds-fastest-growing-startups-a53106e2599a#.i1s7rcond)
 
+### March 14: VC Pattern Matching
 
-
-### March 15: Talking to Users
-
-* 4:00pm-5:00pm: Group
-* 5:00pm-6:00pm: Scrum
+* 3:15pm-4:15pm: Group
+* 4:30pm-5:30pm: Scrum
 * 6:00pm-7:00pm: Crit (Group A)
 * 6:00pm-7:00pm: Get work done (Group B)
 
 **Scrum Activity**
 
-* Sell your product
+* Investment exercise with your company discoveries from your homework
 
 **Homework**
 
-* Brand homework: answer [these questions](https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing)
-* Commit graph from github repository
+* Complete the mid-semester peer feedback and class feedback surveys (J will send the links)
+* Script of demo (what and why)
 * Weekly status email
-* Read the following:
-* [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
-* [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
 
 ### March 22: Building a Brand
 
