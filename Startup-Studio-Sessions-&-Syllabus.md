@@ -86,6 +86,7 @@
 
 * Nadia Boujarwah, Dia and Co
 * Jonathan Frankel, Nucleus
+* Shan Lyn Ma, Zola
 * Danny Moon, Viro
 * Neil Parikh, Casper
 
@@ -145,7 +146,6 @@
 
 * Ben Anderson, Amino
 * Nancy Lublin, Crisis Text Hotline
-* Shan Lyn Ma, Zola
 * Ilia Papas, Blue Apron
 * Kate Ryder, Maven
 
