@@ -9,11 +9,16 @@ Students are graded based on both their team's execution of their startup and on
  * Peer feedback (15%)
  * Adherence to [Studio Culture & Ownership](https://github.com/cornelltech/studio/wiki/Culture) (10%)
 
-**Things to note about your grade:**
+**Attendance Policy:**
+
+Attendance in class and at sprint is both expected and mandatory. For the sake of attendance, sprints are divided into work sessions and presentation sessions. You are allowed two (2) penalty-free absences (no distinction is made based on excuse) from a class session or a sprint presentation session. Additional absences will result in a reduced letter grade (i.e., after three (3) absences, max grade is a B+, after four (4) absences, max grade is a C+, etc). If you are more than five minutes late to class, it will be counted as an absence
+
+If you are unable to participate in a sprint work session with your team, you are allowed one (1) makeup without penalty to your grade. You must propose and present a solo sprint project of roughly the same amount of work that we would expect you to accomplish during the sprint (~8 hrs). Projects must be approved by the TA and your team members. To prevent your team from falling behind, it is recommended that you complete your project prior to the missed sprint. You must at least notify the TA and propose a project prior to the missed sprint. If you miss more than one sprint work session, you cannot get a higher grade than a C.
+
+Any attempts to circumvent this policy will result in an additional three (3) absences (i.e., just be honest!).
+
+**Other things to note about your grade:**
 * No cell phones or laptops (take notes in a notebook)
-* Attendance is mandatory. If you miss more than one class you cannot get a higher grade than a B. (If you have an extenuating circumstance, it needs to be stated to the professor before the class.) 
-* If you miss more than one Sprint you cannot get a higher grade than a C
-* If you are more than five minutes late to class, it will be counted as an absence
 * Negative peer feedback will impact your grade negatively
 
 If you disrupt the learning experience of your classmates, you will be removed from the class and receive a failing grade. Disruptions in class include the following unprofessional behaviors:
