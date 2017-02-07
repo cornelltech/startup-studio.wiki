@@ -39,7 +39,7 @@
 
 **Homework**
 
-* Meet with another team to discuss your answers, then fill out the answers to the 20 questions
+* Meet with another team to discuss what you think your answers will be, then fill out the answers to the 20 questions
 * Weekly status email (Your 20 answers should be included in this email.)
 * Read the following:
  * [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
