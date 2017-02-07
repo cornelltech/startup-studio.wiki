@@ -40,7 +40,7 @@
 **Homework**
 
 * Meet with another team to discuss your questions, then fill in your twenty answers
-* Weekly status email (Your 20 answers should be included in this email.)
+* Weekly status email
 * Read the following:
  * [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
  * [Startup Pitch Decks](https://attach.io/startup-pitch-decks/)
