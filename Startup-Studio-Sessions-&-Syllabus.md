@@ -246,7 +246,7 @@
 
 * VC Pitch (takeaway deck)
 * Weekly status email
-* Investment activity
+* Investment activity (Google form to be sent)
 * Read the following:
  * [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
  * [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
