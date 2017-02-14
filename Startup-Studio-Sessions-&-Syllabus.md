@@ -75,6 +75,14 @@
 * Update the Buildboard and raise your flag on your whiteboard
 * Every team member must be prepared to give your Sprint presentation in front of the class
 * Add the link to your presentation deck in the homework doc (due Friday by presentations)
+* Presentation deck should include the following:
+ * Vision
+ * Market
+ * Product
+ * Why / Why Now
+ * Team
+ * Business Model
+ * Competitive Landscape
 
 ### February 28: Building Your Company in NYC
 
