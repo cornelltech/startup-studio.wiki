@@ -74,6 +74,7 @@
 * 5-6:30pm presentations, party 6:30-7:30pm (2/24)
 * Update the Buildboard and raise your flag on your whiteboard
 * Every team member must be prepared to give your Sprint presentation in front of the class
+* Add the link to your presentation deck in the homework doc (due Friday by presentations)
 
 ### February 28: Building Your Company in NYC
 
