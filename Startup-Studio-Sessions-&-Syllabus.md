@@ -186,7 +186,8 @@
 
 * 4pm kickoff (3/30)
 * 5-6:30pm presentations, party 6:30-7:30pm (3/31)
-* Every team member must be prepared to give your Sprint presentation in front of the class
+* Every team member must be prepared to demonstrate your product in front of the class
+ * Add link to homework spreadsheet (working website, app, etc.)
 * Update Buildboard
 
 ### April 11: Building a Brand
