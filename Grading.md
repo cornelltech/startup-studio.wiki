@@ -5,7 +5,7 @@ Students are graded based on both their team's execution of their startup and on
 * **Team performance** (50%)
  * Completion of all homework and deliverables (Note: teams will be graded on the quality of their deliverables but not on whether or not they plan to spin out their startup.)
 * **Individual performance** (50%)
- * Pop Quizzes (25%) (if you miss more than 1 pop quiz, you lose one letter grade)
+ * Attendance (25%) (see below)
  * Peer feedback (15%)
  * Adherence to [Studio Culture & Ownership](https://github.com/cornelltech/studio/wiki/Culture) (10%)
 
