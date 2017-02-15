@@ -15,6 +15,8 @@ Attendance in class and at sprint is both expected and mandatory. For the sake o
 
 If you are unable to participate in a sprint work session with your team, you are allowed one (1) makeup without penalty to your grade. You must propose and present a solo sprint project of roughly the same amount of work that we would expect you to accomplish during the sprint (~8 hrs). Projects must be approved by the TA and your team members. To prevent your team from falling behind, it is recommended that you complete your project prior to the missed sprint. You must at least notify the TA and propose a project prior to the missed sprint. If you miss more than one sprint work session, you cannot get a higher grade than a C.
 
+Please note that final presentations on May 9th are equivalent to your final exam; therefore, students **MUST** be present.
+
 Any attempts to circumvent this policy will result in an additional three (3) absences (i.e., just be honest!).
 
 **Other things to note about your grade:**
