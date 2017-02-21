@@ -17,7 +17,7 @@ If you are unable to participate in a sprint work session with your team, you ar
 
 Any attempts to circumvent this policy will result in an additional three (3) absences (i.e., just be honest!).
 
-**Final Presentations**
+**Final Presentations:**
 
 Final presentations on May 9th are the equivalent of your final exam. A makeup session will be held on May 16th if one or more of your team members is unable to attend the May 9th session due to an emergency or an approved absence. Please keep in mind that if you are competing for a startup award, your entire team must be present for the May 9th session.
 
