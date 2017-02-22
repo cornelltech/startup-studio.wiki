@@ -72,9 +72,9 @@
 
 * 4pm kickoff (2/23)
 * 5-6:30pm presentations, party 6:30-7:30pm (2/24)
-* Update the Buildboard and raise your flag on your whiteboard
-* Every team member must be prepared to give your Sprint presentation in front of the class
-* Add the link to your presentation deck in the homework doc (due Friday by presentations)
+* Create your team entry in the Buildboard and raise your flag on your whiteboard
+* Every team member must be prepared to give your Sprint presentation in front of the class next week
+* Add the link to your presentation deck (V1) in the homework doc (due Friday by presentations)
 * Presentation deck should include the following:
  * Vision
  * Market
