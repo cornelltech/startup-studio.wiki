@@ -70,7 +70,7 @@
 
 ### February 23-24: Studio Sprint #1
 
-* 4pm kickoff (2/23)
+* 4:15pm kickoff (2/23)
 * 5-6:30pm presentations, party 6:30-7:30pm (2/24)
 * Create your team entry in the Buildboard and raise your flag on your whiteboard
 * Every team member must be prepared to give your Sprint presentation in front of the class next week
