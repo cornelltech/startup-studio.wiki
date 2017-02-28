@@ -94,7 +94,6 @@
 **Guest Panel**
 
 * Nadia Boujarwah, Dia and Co
-* Jonathan Frankel, Nucleus
 * Shan Lyn Ma, Zola
 * Danny Moon, Viro
 * Neil Parikh, Casper
