@@ -140,7 +140,6 @@
 
 **Homework**
 
-* Complete the mid-semester peer feedback and class feedback surveys (J will send the links)
 * Script of demo (what and why)
 * Weekly status email
 
@@ -159,6 +158,7 @@
 
 **Homework**
 
+* Complete the mid-semester peer feedback and class feedback surveys (J will send the links)
 * Outline of what you want to accomplish the first 100 days of your company, specifically, product milestones, user/customer milestones, revenue milestones, team composition, investment requirements.
 * Read the following:
  * [UserOnboard](http://www.useronboard.com/)
