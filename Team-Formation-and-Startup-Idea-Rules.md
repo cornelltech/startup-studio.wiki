@@ -46,7 +46,7 @@
     * Add any other comments you like to the idea to substantiate it
     * Add the Unicornucopia link to the Teaming spreadsheet
     * Change the "Approved for Startup Studio" column to "Pending"
-    * Email the Head of Startup Studio to ask for your team and idea to be reviewed
+    * Each team must fill out one Startup Studio Team Application (link to come) by date (TBD)
     * The Head of Startup Studio will push teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio, and let you know if you are approved or need to improve your idea further 
     * If approved, you are good to go! Change the "Approved for Startup Studio" column to "Yes" and "Teaming Status" to "Teaming Complete"
     * If not approved, you must try again, paying attention to any comments you received over email or in Unicornucopia
