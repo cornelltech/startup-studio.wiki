@@ -48,7 +48,10 @@
     * Change the "Approved for Startup Studio" column to "Pending"
 
 ### Startup Studio Team Application
-    * Each team must fill out one Startup Studio Team Application (link to come) by date (TBD). Part of the application requires your team to submit links to two videos. Please upload these videos to GoogleDrive, YouTube, Vimeo or similar platforms and add the links of your videos to the application. Make sure any viewing permission is set correctly
+* Each team must fill out one Startup Studio Team Application (link to come) by date (TBD). Part of the application requires your team to submit links to two videos. Please upload these videos to GoogleDrive, YouTube, Vimeo or similar platforms and add the links of your videos to the application. Make sure any viewing permission is set correctly
+* The Head of Startup Studio will push teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio and let you know if you are approved or need to improve your idea further
+* If approved, you are good to go! Change the "Approved for Startup Studio" column to "Yes" and "Teaming Status" to "Teaming Complete" in the Teaming spreadsheet
+* If not approved, you must try again, paying attention to any comments you received over email or in Unicornucopia
 
 ### Reteaming  
 
