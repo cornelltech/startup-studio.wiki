@@ -35,23 +35,14 @@
 * Forming a team around a startup idea is hard, both intellectually and socially
 * There will be some people that have a hard time forming or joining a team
 * Everyone should have enough emotional intelligence to help everyone in the class team up—no founder left behind!
-* Your team and idea must be approved for Startup Studio by the Head of Startup Studio, using the following process:
-  * Everyone must enter their individual information in the Teaming spreadsheet that will be emailed to you; this spreadsheet will help you converge and gain approval on your teams and ideas
-  * When you or your team have a team and idea you wish to be approved:
-    * Add the idea to Unicornucopia (if it's not already in Unicornucopia), including all teammates as contributors
-    * Each teammate must add a comment on the idea that highlights what they individually bring to the team (skills, experiences, personality, etc.)
-    * Add a comment on the idea that estimates its #marketsize
-    * Add an #ideasource comment on the idea in Unicornucopia that explains where the idea came from (e.g., from a Startup Ideas homework, using a Startup Ideas method, or anything else)—we use this information for research on entrepreneurship, so please share details
-    * Add a #teamformation comment on the idea in Unicornucopia that explains how the team formed (e.g., from a Dreamteam homework, based on Unicornucopia interactions, etc.)—we use this information for research on entrepreneurship, so please share details
-    * Add any other comments you like to the idea to substantiate it
-    * Add the Unicornucopia link to the Teaming spreadsheet
-    * Change the "Approved for Startup Studio" column to "Pending"
+* Your team and idea must be approved for Startup Studio by the Head of Startup Studio, by submitting the Startup Studio Team Application.
 
 ### Startup Studio Team Application
-* Each team must fill out one Startup Studio Team Application (link to come) by date (TBD). Part of the application requires your team to submit links to two videos. Please upload these videos to GoogleDrive, YouTube, Vimeo or similar platforms and add the links of your videos to the application. Make sure any viewing permission is set correctly
+* Each team must fill out one Startup Studio Team Application (link to come) by date (TBD). 
+* Part of the application requires your team to submit links to two videos. Please upload these videos to GoogleDrive, YouTube, Vimeo or similar platforms and add the links of your videos to the application. Make sure any viewing permission is set correctly
 * The Head of Startup Studio will push teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio and let you know if you are approved or need to improve your idea further
-* If approved, you are good to go! Change the "Approved for Startup Studio" column to "Yes" and "Teaming Status" to "Teaming Complete" in the Teaming spreadsheet
-* If not approved, you must try again, paying attention to any comments you received over email or in Unicornucopia
+* If approved, you are good to go!
+* If not approved, you must try submitting again, paying attention to any comments you received over email or in Unicornucopia
 
 ### Reteaming  
 
