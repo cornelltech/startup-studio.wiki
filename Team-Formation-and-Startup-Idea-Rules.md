@@ -39,7 +39,7 @@
 
 ### Startup Studio Team Application
 
-* Each team must fill out one Startup Studio Team Application (link to come) due by December 1, 2017 
+* Each team must fill out one Startup Studio Team Application (preview the application questions [here](https://docs.google.com/document/d/10uxgQaaybTrNn0-chaBCDcjrwYcjh2sCnPXr1QnP_KY/edit)) due by December 1, 2017 
 * Part of the application requires your team to submit links to two videos. Please upload these videos to GoogleDrive, YouTube, Vimeo or similar platforms and add the links of your videos to the application. Make sure any viewing permission is set correctly
 * The Head of Startup Studio will push teams to improve their ideas and pursue opportunities "big enough" to be worthy pursuits for Startup Studio and let you know if you are approved or need to improve your idea further
 * If approved, you are good to go!
