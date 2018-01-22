@@ -1,4 +1,4 @@
-**Startup Studio Syllabus: Spring 2018 **
+**Startup Studio Syllabus: Spring 2018**
 
 ### **Jan 30: Introduction**
 
