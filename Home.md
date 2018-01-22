@@ -1,4 +1,4 @@
-This is the Startup Studio wiki for Spring 2016.
+This is the Startup Studio wiki for Spring 2018.
 
 * [Syllabus](https://github.com/cornelltech/startup-studio/wiki/Startup-Studio-Sessions-&-Syllabus)
 * [Optional Readings](https://github.com/cornelltech/startup-studio/wiki/Optional-Readings)
