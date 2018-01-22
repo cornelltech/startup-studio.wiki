@@ -547,7 +547,7 @@ Homework
 
 * Post Sprint 3 presentation to Buildboard
 
-### **May 8: Go and Be Great!**
+### **May 8: Go and Be Great**
 
 **Section 1: **
 3:20p- 4:35p: Lecture
