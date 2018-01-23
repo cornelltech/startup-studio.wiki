@@ -566,7 +566,7 @@ Homework
 
 * For spin out teams Startup awards applications due
 
-### **May 18: Open Studio**
+### **May 18: Open Studio & Startup Awards**
 
 * 3:30pm-7:00pm
 
