@@ -124,7 +124,7 @@ Homework
 
 6:10p- 7:25p: Work time
 
-Scrum Activity: 20 Questions
+[Scrum Activity: 20 Questions](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 Homework
 
