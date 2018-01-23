@@ -263,7 +263,7 @@ Homework
 
 6:10p- 7:25p: Work Time
 
-[VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+[Scrum Activity: VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 * Investment exercise with your company discoveries from your homework
 
@@ -383,7 +383,7 @@ Homework
 
 6:10p- 7:25p: Work time
 
-[Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+[Scrum Activity: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 * VC Pitches 
 
@@ -485,7 +485,7 @@ Guest Panel
 
 * Andy Weissman, Union Square Ventures
 
-[Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+[Scrum Activity: Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 Homework
 
