@@ -20,9 +20,9 @@ Students are graded based on both their team's execution of their startup and on
 
 * Attendance is mandatory. If you miss class, homework, quizzes, and do not complete the make-up assignment your final grade will drop a one-half letter grade (A drops to B+, B drops to C+, etc.)
 
-* If you miss any class, homework, or quizzes quiz *for any reason*, you can make up the class by completing an optional make-up assignment
+* If you miss any class, homework, or quizzes quiz *for any reason*, you can make up the class by completing an optional make-up assignment (see below)
 
-* You do not need to share why you missed class with the instructor or ask for an excused absence, just ask for and complete a make-up assignment to receive full credit for the absent
+* You do not need to share why you missed class with the instructor or ask for an excused absence, just ask for and complete a make-up assignment to receive full credit for the absent by emailing David and cc Khoa
 
 * Make-up assignments are due before the next class, just like homework
 
