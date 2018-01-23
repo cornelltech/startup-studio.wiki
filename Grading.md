@@ -44,7 +44,7 @@ If you disrupt the learning experience of your classmates, you will be removed f
 
 * Late to / absent from class or Crit
 
-_**Any attempts to circumvent this policy will result in an additional three (3) absences (i.e., just be honest!).**_
+_**Any attempts to circumvent this policy will result in an additional three (3) absences with no option for making it up(i.e., just be honest!).**_
 
 **Final Presentations:**
 
