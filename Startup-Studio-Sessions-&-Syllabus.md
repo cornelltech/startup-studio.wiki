@@ -79,6 +79,7 @@ Homework (Due Sundays)
 6:10p- 7:25p: Sherpa Team Coaching Orientation
 
 Homework
+* Add your Individual GitHub Handle next to your name in Column E of the artifact sheets. (link to doc: [Section 1](https://docs.google.com/spreadsheets/d/1Rpx-iOGqiaNs-PdmCtV6L9Z3mf1n4YZ1wis5xaTHRdk/edit#gid=0);  [Section 2](https://goo.gl/aiNduW)]
 
 * Meet with another team to discuss your answers, then fill out the answers to the 20 questions
 
