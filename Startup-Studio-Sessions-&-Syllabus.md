@@ -126,8 +126,6 @@ Homework
 
 Homework
 
-* Elevator pitch (max 300 characters) + paragraph pitch (100 words)
-
 * Weekly status email
 
 **February Break Feb 17 - Feb 20**
@@ -187,6 +185,8 @@ Homework
 
 * Send a link to your product
 
+* Elevator pitch (max 300 characters) + paragraph pitch (100 words)
+
 * Weekly status email
 
 * Read and watch the following:
@@ -227,7 +227,7 @@ Homework
 
 Homework 
 
-* Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
+* Comapny Research : Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
 
 * Readings
 
@@ -521,15 +521,9 @@ Homework
 
 6:10p- 7:25p: Work time
 
-Homework
+Homework:
+*  VC Pitch (takeaway deck)
 
-* Final Product
-
-* Final Pitch (takeaway and presentation deck)
-
-* Startup Studio team poster
-
-* Weekly status email
 
 ### **May 3-4: Studio Sprint #3**
 
@@ -555,6 +549,16 @@ Homework
 
 **Spinout Teams**
 6:10p- 7:25p: VC Day
+
+Homework
+
+* Final Product
+
+* Final Pitch (takeaway and presentation deck)
+
+* Startup Studio team poster
+
+* Weekly status email
 
 ### **May 10: Graded presentations**
 
