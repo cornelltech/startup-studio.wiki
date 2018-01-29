@@ -22,7 +22,7 @@ Required Pre-work
 
 * Come to class prepared to pitch as a team
 
-* Add your product narrative to the homework doc (link to doc: [https://goo.gl/aiNduW](https://goo.gl/aiNduW))
+* Add your product narrative to the homework doc (link to doc: [Section 1](https://docs.google.com/spreadsheets/d/1Rpx-iOGqiaNs-PdmCtV6L9Z3mf1n4YZ1wis5xaTHRdk/edit#gid=0);  [Section 2](https://goo.gl/aiNduW)]
 
 * [Fill-out Napkin Business Canvas ](https://hackernoon.com/the-napkin-business-canvas-9b019550ae3#.ru40gdiq5)
 
