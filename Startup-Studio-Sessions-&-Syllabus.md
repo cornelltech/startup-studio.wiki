@@ -46,8 +46,6 @@ Homework (Due Sundays)
 
 * Weekly status email (emailed to weekly status email listserv found [here](https://confluence.cornell.edu/display/studio/Studio+Links+and+Info).)
 
-* Investment homework
-
 * Read the following:
 
 * [Roy Bahat - Introductions and the "Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
