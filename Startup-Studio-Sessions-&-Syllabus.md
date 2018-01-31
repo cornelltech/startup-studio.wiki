@@ -296,7 +296,7 @@ Optional Reading:
 
 4:45p- 6:00p: Group (Panel)
 
-**Crit B: All Section 1**
+**Crit B: All Section 2**
 
 6:10p- 7:25p: Crit B
 
