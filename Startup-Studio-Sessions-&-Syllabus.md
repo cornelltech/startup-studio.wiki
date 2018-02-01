@@ -60,6 +60,8 @@ Homework (Due Sundays)
 
 * [How to Cold Email an Investor ](http://continuations.com/post/154374385935/how-to-cold-email-an-investor)
 
+[Deck From Jan 30](https://drive.google.com/file/d/1Mo-disol7ILDT3xGr60r6QFEs4KQfmq3/view?usp=sharing)
+
 ### **February 6: Be Great At Everything You Do**
 
 **Section 1:**
