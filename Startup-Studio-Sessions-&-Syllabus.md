@@ -87,6 +87,8 @@ Homework
 
 * Weekly status email (Your 20 answers should be included in this email.)
 
+* Team Contract: Please email Khoa at khoama@cornell.edu a copy of your team contract
+
 * Read the following:
 
 * [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
