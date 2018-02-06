@@ -93,7 +93,7 @@ Homework
 
 * [Startup Pitch Decks ](https://attach.io/startup-pitch-decks/)
 
-* [Guy Kawasaki](http://www.slideshare.net/QuintinAdamis/pitch-deck-template-by-guy-kawasaki)
+* [Guy Kawasaki- Pitch Deck](https://medium.com/@Raydar/10-free-stock-photos-to-boost-your-guy-kawasaki-10-slides-pitch-deck-template-83eb55c2fff7)
 
 * [Front Deck](http://www.businessinsider.com/front-raised-10-million-with-these-21-slides-2016-11/#the-deck-starts-with-fronts-company-vision-in-one-simple-sentence-1)
 
