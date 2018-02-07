@@ -109,6 +109,8 @@ Homework
 
 * [Ubers First Pitch Deck](https://techcrunch.com/gallery/here-is-ubers-first-pitch-deck/?ncid=rss)
 
+[Deck From Feb 6](https://drive.google.com/file/d/1SDxvqVfBtik9AnZlxLmIsVLIFlr39Mjo/view?usp=sharing) 
+
 ### **February 13: How To's**
 
 **Section 1:**
