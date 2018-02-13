@@ -1,5 +1,9 @@
 ### **Startup Studio Syllabus: Spring 2018**
 
+[Homework Artifact Section 1](https://docs.google.com/spreadsheets/d/1Rpx-iOGqiaNs-PdmCtV6L9Z3mf1n4YZ1wis5xaTHRdk/edit#gid=0)
+
+[Homework Artifact Section 2](https://docs.google.com/spreadsheets/d/1FJfSQSBIZAJIzYFGDq5CbOiRBO4kk5L_6HsKG476n3U/edit#gid=0)
+
 ### **Jan 30: Introduction**
 
 **Section 1:**
