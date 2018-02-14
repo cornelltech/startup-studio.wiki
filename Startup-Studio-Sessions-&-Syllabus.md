@@ -177,20 +177,19 @@ Homework
 
 **Guest Panel**
 
-**TBD**
+**Section 1**
+* Liz Wessel, WayUp
+* Susannah Vila - Flip
+* Brian Schecter - Selfmade
+* Kurt Schraeder - Clubhouse
+* Ryan Shea - Blockstack
 
-
-*(Last Year’s)*
-
-Guest Panel
-
-* Nadia Boujarwah, Dia and Co
-
-* Jonathan Frankel, Nucleus
-
-* Danny Moon, Viro
-
-* Neil Parikh, Casper
+**Section 2**
+* Liz Wessel, WayUp
+* Rafael Telahun - Zinc
+* Sarah Adler - Spoon University
+* Zachariah Reitano - Roman
+* Ryan Shea - Blockstack
 
 Homework
 
