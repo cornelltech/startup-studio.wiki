@@ -30,7 +30,7 @@ Students are graded based on both their team's execution of their startup and on
 
 * If you miss more than one Sprint you cannot get a higher grade than a C.
 
-If you are unable to participate in a sprint work session with your team, you are allowed one (1) makeup without penalty to your grade. You must propose and present a solo sprint project of roughly the same amount of work that we would expect you to accomplish during the sprint (~8 hrs). Projects must be approved by the Khoa and your team members. To prevent your team from falling behind, it is recommended that you complete your project prior to the missed sprint. You must at least notify the Khoa and propose a project prior to the missed sprint. If you miss more than one sprint work session, you cannot get a higher grade than a C.
+If you are unable to participate in a sprint work session with your team, you are allowed one (1) makeup without penalty to your grade. You must propose and present a solo sprint project of roughly the same amount of work that we would expect you to accomplish during the sprint (~15 hrs). Projects must be approved by the Khoa and your team members. To prevent your team from falling behind, it is recommended that you complete your project prior to the missed sprint. You must at least notify the Khoa and propose a project prior to the missed sprint. If you miss more than one sprint work session, you cannot get a higher grade than a C.
 
 * Negative peer feedback will impact your grade negatively by 15%.
 
