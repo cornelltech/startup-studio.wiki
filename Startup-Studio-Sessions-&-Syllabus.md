@@ -113,7 +113,10 @@ Homework
 
 * [Ubers First Pitch Deck](https://techcrunch.com/gallery/here-is-ubers-first-pitch-deck/?ncid=rss)
 
-[Deck From Feb 6](https://drive.google.com/file/d/1SDxvqVfBtik9AnZlxLmIsVLIFlr39Mjo/view?usp=sharing) 
+[Deck From Feb 6](https://drive.google.com/file/d/1SDxvqVfBtik9AnZlxLmIsVLIFlr39Mjo/view?usp=sharing)
+
+[Sherpa Orientation Deck](https://docs.google.com/presentation/d/1HBdrhiFbA4C9EvktaO5_wvHVA-3xxE0YnrpUoWftvYM/edit?usp=sharing)
+
 
 ### **February 13: How To's**
 
