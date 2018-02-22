@@ -585,6 +585,8 @@ Homework
 
 * Final Pitch (takeaway and presentation deck)
 
+* Final Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) update with product narrative (140 characters max), company logo, team images, and individual member photos, company tags, all Sprints and final decks are uploaded with viewing permissions
+
 * Startup Studio team poster
 
 * Weekly status email
