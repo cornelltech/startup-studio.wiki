@@ -152,11 +152,13 @@ Homework
 
 * 5-6:30pm presentations, party 6:30-7:30pm (2/23)
 
-* Update the Buildboard with product narrative (140 characters max), add team and individual members photo, and raise your flag on your whiteboard
+* Update the Buildboard with product narrative (140 characters max), add team and individual members photo, upload company logo, and raise your flag on your whiteboard, upload Sprint #1 deck
 
 * Every team member must be prepared to give your Sprint presentation in front of the class 
 
-* Post Sprint #1 Presentation 
+* Post Sprint #1 Presentation, in the artifact sheet
+
+[Sprint #1 Deck] (https://docs.google.com/presentation/d/1jSPqMplSORrLw2_XvvsBfsw2iMCgEVwsOWqWtEyqxGc/edit?usp=sharing)
 
 ### **February 27: Building Your Company in NYC**
 
