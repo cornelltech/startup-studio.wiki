@@ -361,7 +361,7 @@ Readings
 
 * 5-6:30pm presentations, party 6:30-7:30pm (3/23)
 
-* Update the Buildboard [sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company names/logo, individual photos
+* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company names/logo, individual photos
 
 * Every team member must be prepared to give your Sprint presentation in front of the class
 
@@ -562,7 +562,7 @@ Homework:
 
 * Every team member must be prepared to give your Sprint presentation in front of the class
 
-* Finalize Buildboard [sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml) update with product narrative (140 characters max), company logo, team images, and individual member photos
+* Finalize Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) update with product narrative (140 characters max), company logo, team images, and individual member photos
 
 * Post Sprint 3 presentation to Buildboard and artifact sheets
 
