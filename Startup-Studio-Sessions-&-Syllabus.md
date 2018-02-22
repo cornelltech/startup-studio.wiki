@@ -174,6 +174,10 @@ Homework
 
 6:10p- 7:25p: Crit A
 
+[Section 1 Crit Room](https://docs.google.com/spreadsheets/d/17NsA0Xjel6L9q2UaydZMP3BoluAZ2842ozg-WiqSsNQ/edit?usp=drive_web&ouid=109484145835649701448)
+
+[Crit Deck](https://docs.google.com/presentation/d/1pwFUdeIwFTddtLsWtVCZ4dBvbO_FztEc5JDZNMAuEBk/edit?usp=sharing)
+
 **Section 2:**
 
 3:20p- 4:35p: Work time
