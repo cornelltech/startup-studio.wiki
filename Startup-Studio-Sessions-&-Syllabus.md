@@ -152,7 +152,7 @@ Homework
 
 * 5-6:30pm presentations, party 6:30-7:30pm (2/23)
 
-* Update the Buildboard [sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml) with product narrative (140 characters max), add team and individual members photo, upload company logo, and raise your flag on your whiteboard, upload Sprint #1 deck
+* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), add team and individual members photo, upload company logo, and raise your flag on your whiteboard, upload Sprint #1 deck
 
 * Every team member must be prepared to give your Sprint presentation in front of the class 
 
