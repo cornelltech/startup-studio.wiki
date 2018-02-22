@@ -144,6 +144,8 @@ Homework
 
 **February Break Feb 17 - Feb 20**
 
+[Deck From Feb 13] (https://drive.google.com/file/d/1KevsFz06nwLGdkRzWGK2IxX-f1FctX5g/view?usp=sharing)
+
 ### **February 22-23: Studio Sprint #1**
 
 * 4pm kickoff (2/22)
