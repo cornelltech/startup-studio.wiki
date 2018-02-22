@@ -208,6 +208,8 @@ Homework
 
 * Elevator pitch (max 300 characters) + paragraph pitch (100 words)
 
+* Where did you Startup Studio company idea originate from? (i.e Startup Ideas, student meetups, other connections, add 140 characters max in the artifact sheets)
+
 * Weekly status email
 
 * Read and watch the following:
