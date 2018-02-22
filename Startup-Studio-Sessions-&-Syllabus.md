@@ -246,6 +246,10 @@ Homework
 
 6:10p- 7:25p: Crit B
 
+[Section 2 Crit Room](https://docs.google.com/spreadsheets/d/1g5LrWgtkvHTf-lhuHRmZ3uiNTdz6ysuqUvQ6m4KQmxM/edit#gid=870843878)
+
+[Crit Deck](https://docs.google.com/presentation/d/1pwFUdeIwFTddtLsWtVCZ4dBvbO_FztEc5JDZNMAuEBk/edit?usp=sharing)
+
 Homework 
 
 * Comapny Research : Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
