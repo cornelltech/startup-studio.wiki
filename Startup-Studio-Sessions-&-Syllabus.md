@@ -152,13 +152,15 @@ Homework
 
 * 5-6:30pm presentations, party 6:30-7:30pm (2/23)
 
-* Update the Buildboard with product narrative (140 characters max), add team and individual members photo, upload company logo, and raise your flag on your whiteboard, upload Sprint #1 deck
+* Update the Buildboard [sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml) with product narrative (140 characters max), add team and individual members photo, upload company logo, and raise your flag on your whiteboard, upload Sprint #1 deck
 
 * Every team member must be prepared to give your Sprint presentation in front of the class 
 
 * Post Sprint #1 Presentation, in the artifact sheet
 
 [Sprint #1 Deck] (https://docs.google.com/presentation/d/1jSPqMplSORrLw2_XvvsBfsw2iMCgEVwsOWqWtEyqxGc/edit?usp=sharing)
+
+[sample Buildboard report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)
 
 ### **February 27: Building Your Company in NYC**
 
@@ -359,11 +361,11 @@ Readings
 
 * 5-6:30pm presentations, party 6:30-7:30pm (3/23)
 
-* Update the Buildboard with product narrative (140 characters max)
+* Update the Buildboard [sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company names/logo, individual photos
 
 * Every team member must be prepared to give your Sprint presentation in front of the class
 
-* Post Sprint #2 Presentation to Buildboard and sheet
+* Post Sprint #2 Presentation to Buildboard and artifact sheet
 
 ### **March 27: Building a Brand**
 
@@ -560,9 +562,9 @@ Homework:
 
 * Every team member must be prepared to give your Sprint presentation in front of the class
 
-* Finalize Buildboard update with product narrative (140 characters max)
+* Finalize Buildboard [sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml) update with product narrative (140 characters max), company logo, team images, and individual member photos
 
-* Post Sprint 3 presentation to Buildboard
+* Post Sprint 3 presentation to Buildboard and artifact sheets
 
 ### **May 8: Go and Be Great**
 
