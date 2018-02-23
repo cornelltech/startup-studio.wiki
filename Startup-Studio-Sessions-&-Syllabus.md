@@ -162,6 +162,8 @@ Homework
 
 [sample Buildboard report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)
 
+[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
+
 ### **February 27: Building Your Company in NYC**
 
 **Section 1:**
@@ -367,6 +369,8 @@ Readings
 
 * Post Sprint #2 Presentation to Buildboard and artifact sheet
 
+[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
+
 ### **March 27: Building a Brand**
 
 **Section 1:**
@@ -566,6 +570,8 @@ Homework:
 
 * Post Sprint 3 presentation to Buildboard and artifact sheets
 
+[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
+
 ### **May 8: Go and Be Great**
 
 **Section 1: **
@@ -586,6 +592,8 @@ Homework
 * Final Pitch (takeaway and presentation deck)
 
 * Final Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) update with product narrative (140 characters max), company logo, team images, and individual member photos, company tags, all Sprints and final decks are uploaded with viewing permissions
+
+[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
 
 * Startup Studio team poster
 
