@@ -292,7 +292,7 @@ Homework
 
 6:10p- 7:25p: Work Time
 
-[Scrum Activity: VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+[Scrum Activity Section 2: VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 * Investment exercise with your company discoveries from your homework
 
@@ -348,6 +348,8 @@ Guest Panel
 * Ilia Papas, Blue Apron
 
 * Kate Ryder, Maven
+
+[Scrum Activity Section 1: VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 Readings
 
@@ -416,7 +418,7 @@ Homework
 
 6:10p- 7:25p: Work time
 
-[Scrum Activity: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+[Scrum Activity Section 2: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 * VC Pitches 
 
@@ -468,6 +470,8 @@ Guest Panel
 
 * Alexa Von Tobel, Angel Investor / Learnvest
 
+[Scrum Activity Section 1: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+
 Homework
 
 * Weekly status email
@@ -518,7 +522,7 @@ Guest Panel
 
 * Andy Weissman, Union Square Ventures
 
-[Scrum Activity: Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+[Scrum Activity Section 2: Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 Homework
 
@@ -555,6 +559,8 @@ Homework
 **Both**
 
 6:10p- 7:25p: Work time
+
+[Scrum Activity Section 1: Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 Homework:
 *  VC Pitch (takeaway deck)
