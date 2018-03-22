@@ -522,6 +522,8 @@ Homework
 
 * [This Chart](https://twitter.com/moskov/status/653277637142577152/photo/1)
 
+* April 30: Startup awards applications open
+
 ### **May 1: Putting it All Together**
 
 **Section 1:**
@@ -589,12 +591,11 @@ Homework
 
 * Startup Studio team poster
 
+* May 7: Startup awards applications closes at 11:59pm
 
 ### **May 10: Graded presentations**
 
 * TIME: TBD
-
-* For spin out teams Startup awards applications due
 
 ### **May 18: Open Studio & Startup Awards**
 
