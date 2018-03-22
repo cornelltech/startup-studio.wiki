@@ -332,22 +332,13 @@ Optional Reading:
 
 **Guest Panel**
 
-**TBD**
+* Alexandra Cavoulacos, The Muse
+* Brynn Putnam, The Mirror
+* Payal Kadakia, ClassPass
 
-
-*(Last Year’s)*
-
-Guest Panel
-
-* Ben Anderson, Amino
-
-* Nancy Lublin, Crisis Text Hotline
-
-* Shan Lyn Ma, Zola
-
-* Ilia Papas, Blue Apron
-
-* Kate Ryder, Maven
+* Eli Broverman, Betterment
+* Irving Fain, Bowery Farm
+* Carly Strife, BarkBox
 
 [Scrum Activity Section 1: VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
@@ -361,19 +352,21 @@ Readings
 
 ### **March 22-23: Studio Sprint #2**
 
-* 4pm kickoff (3/22)
+* 4pm kickoff (3/22) in Studio 141
 
 * 5-6:30pm presentations, party 6:30-7:30pm (3/23)
 
-* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company names/logo, individual photos
+* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company name/logo, individual photos, and decks. All components **must** be showing. Validate your report.yaml [here](https://codebeautify.org/yaml-validator)
 
-* Every team member must be prepared to give your Sprint presentation in front of the class
+[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
+
+* Every team member must be prepared to give your Sprint presentation
 
 * Post Sprint #2 Presentation to Buildboard and artifact sheet
 
 * Post Sprint #2 Product URL/Demo
 
-[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
+[Sprint #2 Deck](https://docs.google.com/presentation/d/1SCeOgKVgwnsObqcEEGdjX5lqmZoU-3OzikZ0_-0Qs00/edit?usp=sharing)
 
 ### **March 27: Building a Brand**
 
@@ -453,22 +446,16 @@ Homework
 
 **Guest Panel**
 
-**TBD**
+* Melody Koh - NextView Ventures
+* Lee Linden - Angel
+* Caitlin Strandberg - FirstMark Capital
+* Peter Boyce - Rough Draft Ventures / General Catalyst
+* Nick Chirls - Notation Capital
 
-
-*(Last Year’s)*
-
-Guest Panel
-
-* Hayley Barna, First Round / Birchbox
-
-* Scott Belsky, Angel Investor / Benchmark
-
-* Peter Boyce, Rough Draft Ventures / General Catalyst
-
-* Irving Fain, Bowery Farms
-
-* Alexa Von Tobel, Angel Investor / Learnvest
+* Ellie Wheeler - Greycroft
+* Nick Chirls - Notation Capital
+* Hayley Barna - First Round / Birchbox
+* Peter Boyce - Rough Draft Ventures / General Catalyst
 
 [Scrum Activity Section 1: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
@@ -507,20 +494,15 @@ Homework
 
 **Guest Panel**
 
-**TBD**
+* Joanne Wilson - Angel Investor
+* Ben Lerer - Lerer Hippeau
+* Barry Silbert - Crypto
+* Nimi Katragadda - BoxGroup
 
-
-*(Last Year’s)*
-
-Guest Panel
-
-* Nick Chirls, Notation Capital
-
-* Allison Goldberg, Time Warner Investments
-
-* Richard Kerby, Venrock
-
-* Andy Weissman, Union Square Ventures
+* Catherine Ulrich - First Mark
+* Joel Monero - Placeholder Ventures
+* Rebecca Kaden - Union Square Ventures
+* Kal Vepuri - Brainchild
 
 [Scrum Activity Section 2: Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
