@@ -356,7 +356,7 @@ Readings
 
 * 5-6:30pm presentations, party 6:30-7:30pm (3/23)
 
-* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company name/logo, individual photos, and decks. All components **must** be showing. Validate your report.yaml [here](https://codebeautify.org/yaml-validator). View your BuildBoard page [here](http://buildboard-10044.cornelltech.io/)
+* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company name/logo, individual photos, and decks. All components **must** be showing. Validate your report.yaml [here](https://codebeautify.org/yaml-validator). View your BuildBoard page [here](http://buildboard-10044.cornelltech.io/).
 
 * Every team member must be prepared to give your Sprint presentation
 
