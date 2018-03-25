@@ -388,8 +388,6 @@ Homework
 
 * Brand homework: answer [these questions](https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing)
 
-* Weekly status email
-
 ### **April 10: Raising Money (Lecture)**
 
 **Section 1:**
