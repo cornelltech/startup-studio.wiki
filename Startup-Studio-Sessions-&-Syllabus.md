@@ -593,7 +593,13 @@ Homework
 
 ### **May 10: Graded presentations**
 
-* TIME: TBD
+* 1:00p- 2:15p: Group 1
+10 min break
+* 2:25p- 3:40p: Group 2
+10 min break
+* 3:50p - 5:10p: Group 3
+
+* Snacks, coffee, and water will be provided for all sessions
 
 ### **May 18: Open Studio & Startup Awards**
 
