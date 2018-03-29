@@ -606,7 +606,7 @@ Homework
 
 ### **May 18: Open Studio & Startup Awards**
 
-* 3:30pm-7:00pm
+* Presentations 3:30pm-7:00pm/ Party: 7:00pm- 8:00pm
 
 
 ## **Grading**
