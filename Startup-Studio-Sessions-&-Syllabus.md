@@ -469,6 +469,8 @@ Homework
 
 * [The Beginner's Guide to VC](https://mattermark.com/want-learn-venture-capital/)
 
+### **April 20: Startup awards applications open**
+
 ### **April 24: Raising Money (Entrepreneurs)**
 
 **Section 1:**
@@ -520,8 +522,6 @@ Homework
 
 * [This Chart](https://twitter.com/moskov/status/653277637142577152/photo/1)
 
-### **April 30: Startup awards applications open**
-
 ### **May 1: Putting it All Together**
 
 **Section 1:**
@@ -545,6 +545,7 @@ Homework
 Homework:
 *  VC Pitch (takeaway deck)
 
+### **May 2: Startup awards applications close at 11:59pm**
 
 ### **May 3-4: Studio Sprint #3**
 
@@ -589,8 +590,6 @@ Homework
 
 * Startup Studio team poster
 
-### **May 7: Startup awards applications close at 11:59pm**
-
 ### **May 10: Final Graded presentations**
 
 **1:00p- 2:15p: Group 1**
@@ -602,6 +601,8 @@ Homework
 **3:50p - 5:10p: Group 3**
 
 * Snacks, coffee, and water will be provided for all sessions
+
+### **May 14: Startup Awards finalist announced**
 
 ### **May 18: Open Studio & Startup Awards**
 
