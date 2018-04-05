@@ -18,7 +18,7 @@ Students are graded based on both their team's execution of their startup and on
 
 * No cell phones or laptops (take notes in a notebook)
 
-* Attendance is mandatory. If you miss class, homework, quizzes, and do not complete the make-up assignment your final grade will drop a one-half letter grade (A drops to B+, B drops to C+, etc.)
+* Attendance is mandatory. If you miss class, homework, quizzes, and do not complete the make-up assignment your final grade will drop a one-half letter grade (A drops to B+, B drops to C+, etc.) for each missed
 
 * If you miss any class, homework, or quizzes quiz *for any reason*, you can make up the class by completing an optional make-up assignment (see below)
 
