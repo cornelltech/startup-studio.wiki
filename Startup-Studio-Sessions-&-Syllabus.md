@@ -502,7 +502,7 @@ Homework
 * Rebecca Kaden - Union Square Ventures
 * Kal Vepuri - Brainchild
 
-[Scrum Activity Section 2: Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+**Code & Development Check**
 
 Homework
 
@@ -540,7 +540,7 @@ Homework
 
 6:10p- 7:25p: Work time
 
-[Scrum Activity Section 1: Raising Money (Entrepreneurs)](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+**Code & Development Check**
 
 Homework:
 *  VC Pitch (takeaway deck)
