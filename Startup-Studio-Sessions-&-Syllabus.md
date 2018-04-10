@@ -502,7 +502,7 @@ Homework
 * Rebecca Kaden - Union Square Ventures
 * Kal Vepuri - Brainchild
 
-**Code & Development Check**
+**Section 2: Code & Development Check**
 
 Homework
 
@@ -540,7 +540,7 @@ Homework
 
 6:10p- 7:25p: Work time
 
-**Code & Development Check**
+**Section 1: Code & Development Check**
 
 Homework:
 *  VC Pitch (takeaway deck)
