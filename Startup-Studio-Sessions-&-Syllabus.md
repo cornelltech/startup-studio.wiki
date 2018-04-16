@@ -407,6 +407,8 @@ Homework
 
 6:10p- 7:25p: Work time
 
+Slides [Here](https://drive.google.com/file/d/1fzL4nl0aPcMcjcOCif7FKOQfyNFzkgXI/view?usp=sharing)
+
 [Scrum Activity Section 2: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
 
 * VC Pitches 
