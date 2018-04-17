@@ -459,6 +459,8 @@ Homework
 
 Homework
 
+Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http://bit.ly/2HzpGyR)
+
 * Weekly status email
 
 * Read the following:
@@ -512,6 +514,8 @@ Homework
 
 * Weekly status email
 
+Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http://bit.ly/2HzpGyR)
+
 * Read the following:
 
 * [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
@@ -523,6 +527,8 @@ Homework
 * [Don’t Get Trampled: The Puzzle for "Unicorn" Employees](https://medium.com/positiveslope/dont-get-trampled-the-puzzle-for-unicorn-employees-8f00f33c784f#.bdljnm4u3)
 
 * [This Chart](https://twitter.com/moskov/status/653277637142577152/photo/1)
+
+
 
 ### **May 1: Putting it All Together**
 
