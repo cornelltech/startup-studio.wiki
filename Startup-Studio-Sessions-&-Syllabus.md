@@ -610,6 +610,10 @@ Homework
 
 * Snacks, coffee, and water will be provided for all sessions
 
+Final Peer-Feedback DUE by EOD: 15% of your grade
+
+
+
 ### **May 14: Startup Awards finalist announced**
 
 ### **May 18: Open Studio & Startup Awards**
