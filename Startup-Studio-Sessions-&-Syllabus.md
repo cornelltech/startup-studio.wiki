@@ -530,28 +530,22 @@ Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http
 
 
 
-### **May 1: Putting it All Together**
+### **May 1: No Lecture**
 
 **Section 1:**
 
-3:20p- 4:35p: Lecture
-
-4:45p - 6:00p: Work time
+3:20p- 4:25p: Tech Development Check-in #1 and Work Time
+4:30p- 5:30p: Tech Development Check-in #2 and Work Time
+Tech Development Check-in room assignment and deck is posted here: http://bit.ly/2HFzXfn
 
 **Section 2:**
 
-3:20p- 4:35p: Work time
-
-4:45p- 6:00p: Lecture
-
-**Both**
-
-6:10p- 7:25p: Work time
-
-**Section 1: Code & Development Check**
+3:20p- 5:30p: Work time
 
 Homework:
-*  VC Pitch (takeaway deck)
+**Final Peer-Feedback DUE by EOD: 15% of your grade**
+15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
+[Submit Here](https://cornell.qualtrics.com/jfe/form/SV_6XtuPQn4GnXnv2l)
 
 ### **May 2: Startup awards applications close at 11:59pm**
 
@@ -571,7 +565,8 @@ Homework:
 
 [View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
 
-### **May 8: Go and Be Great**
+### **May 8: Putting it All Together 
+& Go and Be Great**
 
 **Section 1: **
 3:20p- 4:35p: Lecture
@@ -584,19 +579,7 @@ Homework:
 **Spinout Teams**
 6:10p- 7:25p: VC Day
 
-Homework
-
-* Final Product
-
-* Final Product URL/Demo
-
-* Final Pitch (takeaway and presentation deck)
-
-* Final Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) update with product narrative (140 characters max), company logo, team images, and individual member photos, company tags, all Sprints and final decks are uploaded with viewing permissions
-
-[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
-
-* Startup Studio team poster
+* Startup Studio team poster for team presenting and demoing at Open Studio
 
 ### **May 10: Final Graded presentations**
 
@@ -610,15 +593,32 @@ Homework
 
 * Snacks, coffee, and water will be provided for all sessions
 
-Final Peer-Feedback DUE by EOD: 15% of your grade
+**Final Peer-Feedback DUE by EOD: 15% of your grade**
+15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
+[Submit Here](https://cornell.qualtrics.com/jfe/form/SV_6XtuPQn4GnXnv2l)
 
+Homework
+
+* Final Product
+
+* Final Product URL/Demo
+
+* Final Pitch (takeaway and presentation deck)
+
+* Final Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) update with product narrative (140 characters max), company logo, team images, and individual member photos, company tags, all Sprints and final decks are uploaded with viewing permissions
+
+[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
+
+### **May 11: Final Peer-Feedback Survey**
+15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
+[Submit Here](https://cornell.qualtrics.com/jfe/form/SV_6XtuPQn4GnXnv2l)
 
 
 ### **May 14: Startup Awards finalist announced**
 
 ### **May 18: Open Studio & Startup Awards**
 
-* Presentations 3:30pm-7:00pm/ Party: 7:00pm- 8:00pm
+* Presentations 4:00pm-7:00pm/ Party: 7:00pm- 8:00pm
 
 
 ## **Grading**
