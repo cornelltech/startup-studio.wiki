@@ -535,7 +535,9 @@ Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http
 **Section 1:**
 
 3:20p- 4:25p: Tech Development Check-in #1 and Work Time
+
 4:30p- 5:30p: Tech Development Check-in #2 and Work Time
+
 Tech Development Check-in room assignment and deck is posted here: http://bit.ly/2HFzXfn
 
 **Section 2:**
@@ -544,6 +546,7 @@ Tech Development Check-in room assignment and deck is posted here: http://bit.ly
 
 Homework:
 **Final Peer-Feedback DUE by EOD: 15% of your grade**
+
 15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
 [Submit Here](https://cornell.qualtrics.com/jfe/form/SV_6XtuPQn4GnXnv2l)
 
