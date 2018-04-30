@@ -586,15 +586,9 @@ Homework:
 
 ### **May 10: Final Graded presentations**
 
-**1:00p- 2:15p: Group 1**
-* 10 min break
+**[Presentations Assessment](https://docs.google.com/presentation/d/1P2-HEF4_p2PjOb2v5H08Oy2tgW0UnPYZGScf31j6oEk/edit?usp=sharing)**
 
-**2:25p- 3:40p: Group 2**
-* 10 min break
-
-**3:50p - 5:10p: Group 3**
-
-* Snacks, coffee, and water will be provided for all sessions
+* Be on time to your sections. Snacks, coffee, and water will be provided for all sessions
 
 **Final Peer-Feedback DUE by EOD: 15% of your grade**
 15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
