@@ -506,7 +506,7 @@ Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http
 * Rebecca Kaden - Union Square Ventures
 * Kal Vepuri - Brainchild
 
-**Section 2: Code & Development Check**
+**Section 2: Tech-in**
 
 Homework
 
@@ -534,11 +534,11 @@ Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http
 
 **Section 1:**
 
-3:20p- 4:25p: Tech Development Check-in #1 and Work Time
+3:20p- 4:25p: Tech-in #1 and Work Time
 
-4:30p- 5:30p: Tech Development Check-in #2 and Work Time
+4:30p- 5:30p: Tech-in #2 and Work Time
 
-Tech Development Check-in room assignment and deck is posted here: http://bit.ly/2HFzXfn
+Tech-in room assignment and deck is posted here: http://bit.ly/2HFzXfn
 
 **Section 2:**
 
