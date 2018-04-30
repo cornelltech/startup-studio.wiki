@@ -586,7 +586,7 @@ Homework:
 
 ### **May 10: Final Graded presentations**
 
-**[Presentations Assessment](https://docs.google.com/presentation/d/1P2-HEF4_p2PjOb2v5H08Oy2tgW0UnPYZGScf31j6oEk/edit?usp=sharing)**
+**[Presentation Assignments](https://docs.google.com/presentation/d/1P2-HEF4_p2PjOb2v5H08Oy2tgW0UnPYZGScf31j6oEk/edit?usp=sharing)**
 
 * Be on time to your sections. Snacks, coffee, and water will be provided for all sessions
 
