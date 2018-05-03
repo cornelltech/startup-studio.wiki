@@ -568,6 +568,8 @@ Homework:
 
 [View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
 
+[Sprint #3 Deck](https://docs.google.com/presentation/d/1fJYRqno6Nj42i7IzUearJBcHL_8MlRaXD5LWr4bPrlw/edit#slide=id.p)
+
 ### **May 8: Putting it All Together 
 & Go and Be Great**
 
