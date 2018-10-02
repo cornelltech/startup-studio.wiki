@@ -9,9 +9,7 @@
 
 ### BigCo Studio Team Size
 
-* Teams of one are not permitted
-* Teams of two not permitted
-* Teams of three are not permitted
+* Teams of one to three are not permitted
 * Teams of four or more are encouraged
 * Teams of more than 8 are not permitted
 
