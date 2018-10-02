@@ -34,7 +34,7 @@
 * Teams can pursue ideas that students have brought with them to Cornell Tech, or ideas based on pre-existing technologies, however, those ideas cannot be operating companies or businesses: the purpose of Spring Studio is for all students on the team to have an end-to-end experience
 * For Startup Studio, if the idea stems from a company that a student has already incorporated, that company must be "non-operating": pre-product/market fit, no customers, no revenue—all students on the team must potentially have founding roles in the "new" company
 * Some students with business relationships may have an opportunity to start up an "internal venture" within an existing company. Depending on the nature of the internal venture, this may be an acceptable startup idea—talk to your instructor for approval
-* For ECE students, ideas must be related to building a hardware-digitally-enabled product
+* _**For ECE students, ideas must be related to building a hardware-digitally-enabled product**_
 
 ### Teaming
 
