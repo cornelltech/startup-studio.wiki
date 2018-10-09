@@ -11,7 +11,7 @@
 
 * Teams of one to three are not permitted
 * Teams of four or more are encouraged
-* Teams of more than 8 are not permitted
+* Teams of more than eight are not permitted
 
 ### Team Composition
 
