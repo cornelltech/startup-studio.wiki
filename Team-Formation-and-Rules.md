@@ -23,7 +23,7 @@
 * Teams serious about in spinning out can engage outside help (students in other schools, external practitioners, graphic designers, etc.), however, **that help cannot substitute for the team members themselves accomplishing all required deliverables—that would be cheating! All teams getting help must submit a Statement Of Work (SOW) outlining in details what work is being completed for the team.**
 * For students interested in continuing to develop their startup idea as a startup company after graduation, and are international students or are considering teaming with international students, note that international students can obtain F1 OPT work visas to continue working in the USA for 12 months after graduation—and STEM (MEng) students can extend their F1 OPT work visas an additional 24 months on top of the initial 12 months—during which period students can apply for another work visa (e.g., an H1B) to remain in the USA for longer periods. For more information, refer to the [[ISSO|http://www.isso.cornell.edu/immigration/f1/opta.php]], [watch this video] (https://confluence.cornell.edu/display/CTSR/International+Students), and talk to student services at Cornell Tech *before you graduate*
 
-### Startup Idea
+### Ideas
 
 * Teams can decide to pursue any startup idea they wish, with the below constraints:
  * The idea must be digitally-enabled, i.e., it must be a "tech startup"
