@@ -44,7 +44,7 @@
 * Everyone should have enough emotional intelligence to help everyone in the class team up—**no entrepreneurs left behind!**
 * Your team and idea must be approved for Startup Studio or BigCo Studio by the Head of Startup Studio or Head of BigCo Studio, by submitting the Spring Team Application
 
-### Startup Studio Team Application
+### Team Application
 
 * Each team must fill out one [Studio Spring Team Application](Link will go live Oct. 29, 2018) due by November 26, 2018 
 * Part of the application requires your team to submit links to two videos. Please upload these videos to GoogleDrive, YouTube, Vimeo or similar platforms and add the links of your videos to the application. Make sure any viewing permission is set correctly
