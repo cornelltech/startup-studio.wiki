@@ -42,17 +42,17 @@
 ### Teaming
 
 * Students _must self-organize_ into teams
-* Forming a team around an idea is hard, both intellectually and socially
+* Forming a team around an idea or goal is hard, both intellectually and socially
 * There will be some people that have a hard time forming or joining a team
 * Everyone should have enough emotional intelligence to help everyone in the class team up—**no entrepreneurs left behind!**
 * Be thoughtful about the size of your team. We expect larger teams to get more done and have more output to show, and you will be measured accordingly
-* Your team and idea must be approved for Startup Studio or BigCo Studio by the Head of Startup Studio or Head of BigCo Studio, by submitting the Spring Team Application
+* Your team must be approved for Startup Studio or BigCo Studio by the Head of Startup Studio or Head of BigCo Studio, by submitting the Spring Team Application
 
 ### Team Application
 
 * Each team must fill out one [[Studio Spring Team Application](bit.ly/studio19-teaming)](Link will go live Oct. 29, 2018) and close on November 26, 2018 at 11:59p
 * Part of the application requires your team to submit links to two videos. Please upload these videos to GoogleDrive, YouTube, Vimeo or similar platforms and add the links of your videos to the application. Make sure any viewing permission is set correctly
-* The Head of Startup Studio and BigCo Studio will push teams to improve their application and pursue opportunities "big enough" to be worthy pursuits for Startup Studio or change teaming makeup and let you know if you are approved or need to improve further
+* The Head of Startup Studio and BigCo Studio will push teams to improve their application and pursue opportunities "big enough" to be worthy pursuits for their respective Studio or change teaming makeup and let you know if you are approved or need to improve further
 * If approved, you are good to go!
 * If not approved, you must try submitting again, paying attention to any comments you received over email or in conversations 
 
