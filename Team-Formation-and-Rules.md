@@ -4,7 +4,7 @@
 * Teams of two are acceptable
 * Teams of three are encouraged
 * Teams of four are reasonable
-* Teams of five must be approved
+* Teams of five or more must be approved
 * Teams of six or more are not permitted
 
 ### BigCo Studio Team Size
@@ -12,6 +12,8 @@
 * Teams of one to three are not permitted
 * Teams of four or more are encouraged
 * Teams of more than eight are not permitted
+
+**_Larger teams will be expected to deliver more_**
 
 ### Team Composition
 
