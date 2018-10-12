@@ -30,7 +30,7 @@
 * Teams can decide to pursue any idea they wish, with the below constraints:
  * For Startup Studio idea must be digitally-enabled, i.e., For Startup Studio teams it must be a "tech startup"
  * For BigCo Studio idea must be a digitally-enabled product related to your matched company's area of businesses or new focus areas (BigCo Studio teams will be matched with a company after the 2nd class)
- * The team must be able to accomplish all required course deliverables in a semester timeframe (among other deliverables, the team must build an alpha product)—but this should not limit the vision of your startup idea!
+ * The team must be able to accomplish all required course deliverables in a semester timeframe (among other deliverables, the team must build an alpha product)—but this should not limit the vision of your idea!
  * Your idea cannot involve or result in an activity that is a felony in New York
  * Your idea must be approved by the Head of Startup Studio or Head of BigCo Studio (see Teaming, below)
 * Teams can pivot their idea in the course of the semester, however, they must still accomplish all required deliverables
