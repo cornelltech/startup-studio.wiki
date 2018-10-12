@@ -30,6 +30,7 @@
 * Teams can decide to pursue any idea they wish, with the below constraints:
  * For Startup Studio idea must be digitally-enabled, i.e., For Startup Studio teams it must be a "tech startup"
  * For BigCo Studio idea must be a digitally-enabled product related to your matched company's area of businesses or new focus areas (BigCo Studio teams will be matched with a company after the 2nd class)
+ * ECE students must be working on ideas related to building a hardware-digitally-enabled product
  * The team must be able to accomplish all required course deliverables in a semester timeframe (among other deliverables, the team must build an alpha product)—but this should not limit the vision of your idea!
  * Your idea cannot involve or result in an activity that is a felony in New York
  * Your idea must be approved by the Head of Startup Studio or Head of BigCo Studio (see Teaming, below)
@@ -37,7 +38,6 @@
 * Teams can pursue ideas that students have brought with them to Cornell Tech or ideas based on pre-existing technologies, however, those ideas cannot be operating companies or businesses: the purpose of Spring Studio is for all students on the team to have an end-to-end experience
 * If the idea stems from a company that a student has already incorporated, that company must be "non-operating": pre-product/market fit, no customers, no revenue—all students on the team must potentially have founding role options
 * Some students with business relationships may have an opportunity to start up an "internal venture" within an existing company. Depending on the nature of the internal venture, this may be an acceptable startup idea—talk to your instructor for approval
-* _**For ECE students, ideas must be related to building a hardware-digitally-enabled product**_
 
 ### Teaming
 
