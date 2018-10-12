@@ -13,7 +13,7 @@
 * Teams of four or more are encouraged
 * Teams of more than eight are not permitted
 
-**_Larger teams will be expected to deliver more_**
+**_Larger teams in both Studio will be expected to deliver more_**
 
 ### Team Composition
 
