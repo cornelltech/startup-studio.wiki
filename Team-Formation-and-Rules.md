@@ -41,7 +41,7 @@
 
 ### Teaming
 
-* Students must self-organize into teams (Dreamteam is not used, as in Product Studio)
+* Students _must self-organize_ into teams
 * Forming a team around an idea is hard, both intellectually and socially
 * There will be some people that have a hard time forming or joining a team
 * Everyone should have enough emotional intelligence to help everyone in the class team up—**no entrepreneurs left behind!**
