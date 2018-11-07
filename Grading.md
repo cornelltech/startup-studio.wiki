@@ -13,8 +13,8 @@ Students are graded based on both their team's execution of their startup and on
 
 *   No cell phones or laptops (take notes in a notebook)
 *   Attendance is mandatory. If you miss class, homework, quizzes, and do not complete the make-up assignment your final grade will drop a one-half letter grade (A drops to B+, B drops to C+, etc.)
-*   If you miss any class, homework, or quizzes quiz _for any reason_, you can make up 3 classes by completing an optional make-up assignment
-*   You do not need to share why you missed class with the instructor or ask for an excused absence, just ask for and complete a make-up assignment to receive full credit for the absent by emailing David, cc your class grader +  Khoa
+*   If you miss any class, homework, or quizzes quiz _for any reason_, you can make up 2 classes by completing an optional make-up assignment
+*   You do not need to share why you missed class with the instructor or ask for an excused absence, just ask for and complete a make-up assignment to receive full credit for the absent by emailing your professors, cc your class grader +  Khoa
 *   Make-up assignments are due before the next class, just like homework
 *   Note that the make-up assignments are **more** work than the class time you missed
 *   If you miss more than one Sprint you cannot get a higher grade than a C.
@@ -34,4 +34,4 @@ Any attempts to circumvent this policy will result in an additional three (3) ab
 
 **Final Presentations:**
 
-Final presentations are the equivalent of your final exam. Your entire team must be present for the final presentations.
+Final presentations are the equivalent of your final exam. **Your entire team must be present for the final presentations.**
