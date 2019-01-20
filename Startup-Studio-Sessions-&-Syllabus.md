@@ -8,27 +8,6 @@
 
 **Crit**: 6:10p- 7:25p
 
-
-
-*   Welcome to Startup Studio (1/22)
-*   Introduction / Be Great at Everything You Do (1/29)
-*   How To's (2/5)
-*   Building Your Company in NYC (2/12) (Panel)
-*   Sprint #1 (Feb 13-14)
-*   Talking to Users (2/19)
-*   VC Pattern Matching (3/5)
-*   Hot NYC Companies (3/12) (Panel after Tisch's Spring case study)
-*   Sprint #2 (March 14-15)
-*   Building a Brand (3/19)
-*   Raising Money (Lecture) (3/26)
-*   Sprint #3 (April 11-12)
-*   Raising Money (VCs) (4/16) (Panel)
-*   Raising Money (Entrepreneurs) (4/23) (Panel)
-*   Putting it All Together/ Go Be Great (4/30)
-*   Final Presentations (May 2)
-*   Open Studio + Startup Awards (May 17)
-
-
 ### **Syllabus**
 
 
