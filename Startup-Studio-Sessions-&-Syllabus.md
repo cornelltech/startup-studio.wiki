@@ -3,7 +3,7 @@
 
 ## **1/22: Welcome to Startup Studio**
 
-**All Sections:** 3:20p- 4:35p
+**All Sections: 3:20p- 4:35p**
 
 Meeting in Bloomberg Auditorium
 
@@ -51,13 +51,13 @@ Cornhole Tournament + Welcome Back!
 ## **1/29: Introduction/ Be Great At Everything You Do**
 
 
-**Section 1: **
+**Section 1:**
 
 3:20p- 4:35p: Lecture
 
 4:45p - 6:00p: Scrum Activity: 20 Questions (Room breakdown TBD)
 
-**Section 2: **
+**Section 2:**
 
 3:20p- 4:35p: Scrum Activity: 20 Questions (Room breakdown TBD)
 
@@ -96,13 +96,13 @@ Cornhole Tournament + Welcome Back!
 ## **2/5: How To's**
 
 
-**Section 1: **
+**Section 1:**
 
 3:20p- 4:35p: Lecture
 
 4:45p - 6:00p: Team time
 
-**Section 2: **
+**Section 2:**
 
 3:20p- 4:35p: Team time
 
@@ -122,7 +122,7 @@ Cornhole Tournament + Welcome Back!
 ## **2/12: Building Your Company in NYC**
 
 
-**Both** **Sections**
+**Both Sections**
 
 3:20p- 4:35p: Team time
 
@@ -180,7 +180,7 @@ Ryan Shea - Blockstack
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-**Requirements: **4 mins
+**Requirements:** 4 mins
 
 Team/ Intro  \
 Product narrative  \
@@ -195,13 +195,13 @@ Next steps \
 
 ## **2/19: Talking to Users**
 
-**Section 1: **
+**Section 1:**
 
 3:20p- 4:35p: Lecture
 
 4:45p- 6:00p:  Team Time
 
-**Section 2: **
+**Section 2:**
 
 3:20p- 4:35p: Team time
 
@@ -236,13 +236,13 @@ Next steps \
 
 ## **3/5: VC Pattern Matching**
 
-**Section 1: **
+**Section 1:**
 
 3:20p- 4:35p: Lecture
 
 4:45p - 6:00p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#) (Room assigments TBD)
 
-**Section 2: **
+**Section 2:**
 
 3:20p- 4:35p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#) (Room assigments TBD)
 
@@ -328,7 +328,7 @@ Guest Panel
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-**Requirements: **4 mins
+**Requirements:** 4 mins
 
 Team/ Intro  \
 Product narrative / wedge \
@@ -344,13 +344,13 @@ Next steps \
 
 ## **3/19: Building a Brand**
 
-**Section 1: **
+**Section 1:**
 
 3:20p- 4:35p: Lecture
 
 4:45p - 6:00p: Team Time
 
-**Section 2: **
+**Section 2:**
 
 3:20p- 4:35p: Team time
 
@@ -380,13 +380,13 @@ Next steps \
 ## **3/26: Raising Money (Lecture)**
 
 
-**Section 1: **
+**Section 1:**
 
 3:20p- 4:35p: Lecture
 
 4:45p- 6:00p:  Team Time
 
-**Section 2: **
+**Section 2:**
 
 3:20p- 4:35p: Team time
 
@@ -425,7 +425,7 @@ Next steps \
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-**Requirements: **4 mins
+**Requirements:** 4 mins
 
 Team/ Intro  \
 Product narrative / wedge \
@@ -497,8 +497,8 @@ Guest Panel
 ## **4/23: Raising Money (Entrepreneurs)**
 
 
-**Both Sections \
-**3:20p- 4:35p: Tech in (Team assigment TBD)
+**Both Sections**
+3:20p- 4:35p: Tech in (Team assigment TBD)
 
 4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
 
@@ -545,13 +545,13 @@ Guest Panel
 
 ## **4/30: Putting it All Together / Go and Be Great!**
 
-**Section 1: **
+**Section 1:**
 
 3:20p- 4:35p: Lecture
 
 4:45p - 6:00p: Team time
 
-**Section 2: **
+**Section 2:**
 
 3:20p- 4:35p: Team time
 
@@ -561,7 +561,7 @@ Guest Panel
 
 6:10p- 7:25p: Work time
 
-**Spinout Teams** \
+**Spinout Teams**
 6:10p- 7:25p: VC Day 2
 
 **Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
@@ -596,4 +596,4 @@ Guest Panel
 *   3:30pm-7:00pm
 
 ### 
-**Grading**
+**Grading Policy**
