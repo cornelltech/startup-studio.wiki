@@ -143,7 +143,7 @@ Kurt Schraeder - Clubhouse \
 Rafael Telahun - Zinc \
 Sarah Adler - Spoon University \
 Zachariah Reitano - Roman \
-Ryan Shea - Blockstack \
+Ryan Shea - Blockstack 
 
 **Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
@@ -188,7 +188,7 @@ Why/Why now/ Vision \
 Personas  \
 Validation  \
 Demo (lo-fi or hi-fi)  \
-Next steps \
+Next steps 
 
 
 
@@ -291,7 +291,6 @@ Next steps \
 **TBD**
 
 _(Last Year's)_
-
 Guest Panel
 *   Alexandra Cavoulacos, The Muse
 *   Brynn Putnam, The Mirror
@@ -332,7 +331,7 @@ Personas  \
 Validation \
 Demo (hi-fi) \
 Tech specs \
-Next steps \
+Next steps 
 
 
 ## **3/19: Building a Brand**
@@ -447,9 +446,6 @@ Next steps
 _(Last Year's)_
 
 Guest Panel
-
-
-
 *   Melody Koh - NextView Ventures
 *   Lee Linden - Angel
 *   Caitlin Strandberg - FirstMark Capital
