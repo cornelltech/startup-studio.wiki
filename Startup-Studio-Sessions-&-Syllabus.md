@@ -431,8 +431,8 @@ Next steps
 
 ## **4/16: Raising Money (VCs)**
 
-**Both Sections \
-**3:20p- 4:35p: Scrum [VC Pitching](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#)
+**Both Sections**
+3:20p- 4:35p: Scrum [VC Pitching](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#)
 
 4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
 
@@ -442,9 +442,8 @@ Next steps
 
 **TBD**
 
- \
-_(Last Year's)_
 
+_(Last Year's)_
 Guest Panel
 *   Melody Koh - NextView Ventures
 *   Lee Linden - Angel
@@ -552,16 +551,17 @@ Guest Panel
 **Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
 
+
+*   Brand homework: answer [these questions] 
+
     **Your Bi-Weekly email should include:**
-
-
 
     *   Team Info: Name & ID Number
     *   Startup Pitch: Pitch for your product
     *   Weeks Behind: Outline what has your team accomplished
     *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
-    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum  
 
 ## **5/2: Graded presentations**
 
