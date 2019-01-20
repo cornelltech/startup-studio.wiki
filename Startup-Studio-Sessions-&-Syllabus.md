@@ -13,7 +13,7 @@
 
 ## **1/22: Welcome to Startup Studio**
 
-**All Sections: **3:20p- 4:35p
+**All Sections:** 3:20p- 4:35p
 
 Meeting in Bloomberg Auditorium
 
@@ -57,8 +57,8 @@ Cornhole Tournament + Welcome Back!
 *   [How to Divide an Imaginary Pie](http://www.npr.org/sections/money/2014/09/17/349034928/episode-569-how-to-divide-an-imaginary-pie)
 *   [How to Cold Email an Investor ](http://continuations.com/post/154374385935/how-to-cold-email-an-investor)
 
-#### 
-**1/29: Introduction/ Be Great At Everything You Do**
+
+## **1/29: Introduction/ Be Great At Everything You Do**
 
 
 **Section 1: **
@@ -103,8 +103,7 @@ Cornhole Tournament + Welcome Back!
 *   [Pitch Deck Overview](http://www.inc.com/larry-kim/your-startup-s-pitch-only-needs-these-10-slides.html)
 *   [Ubers First Pitch Deck](https://techcrunch.com/gallery/here-is-ubers-first-pitch-deck/?ncid=rss)
 
-#### 
-**2/5: How To's**
+## **2/5: How To's**
 
 
 **Section 1: **
@@ -130,8 +129,7 @@ Cornhole Tournament + Welcome Back!
 *   Elevator pitch of your company (max 300 characters)
 *   Paragraph pitch of yuor company (100 words)
 
-#### 
-**2/12: Building Your Company in NYC**
+## **2/12: Building Your Company in NYC**
 
 
 **Both** **Sections**
@@ -184,8 +182,7 @@ Ryan Shea - Blockstack
 *   [Misused Mobile UX Patterns](https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.q3ymo248w)
 *   [Biggest Food Delivery Service](https://www.recode.net/2017/10/3/16384050/food-delivery-service-ubereats-grubhub-doordash-city-takeout)
 
-#### 
-**Feb 13-14: Sprint 1**
+## **Feb 13-14: Sprint 1**
 
 *   3:30pm kickoff (2/13)
 *   3pm presentations, party 5:00-6:30pm (2/14)
@@ -206,8 +203,7 @@ Next steps \
 
 
 
-#### 
-**2/19: Talking to Users**
+## **2/19: Talking to Users**
 
 **Section 1: **
 
@@ -245,11 +241,10 @@ Next steps \
 *   [10 Marketplace KPIs That Matter](https://www.linkedin.com/pulse/10-marketplace-kpis-matter-andrei-brasoveanu)
 *   [Ten Things I Learned Researching Ten of the World's Fastest Growing Startups](https://medium.com/@morganb/ten-things-i-learned-researching-ten-of-the-worlds-fastest-growing-startups-a53106e2599a#.i1s7rcond)
 
-**Feb 23-27: Mid-winter Break**
+## **Feb 23-27: Mid-winter Break**
 
 
-#### 
-**3/5: VC Pattern Matching**
+## **3/5: VC Pattern Matching**
 
 **Section 1: **
 
@@ -293,8 +288,7 @@ Next steps \
 [http://andrewchen.co/startups-are-cheaper-to-build-more-expensive-to-grow/](http://andrewchen.co/startups-are-cheaper-to-build-more-expensive-to-grow/)
 
 
-#### 
-**3/12: Hot NYC Companies**
+## **3/12: Hot NYC Companies**
 
 **Both Sections \
 **3:20p- 4:35p: Tech in (Team assigment TBD)
@@ -336,8 +330,7 @@ Guest Panel
 *   [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
 *   [What I learn From Developing Branding for Airbnb, Dropbox and Thumbtack](http://firstround.com/review/what-i-learned-from-developing-branding-for-airbnb-dropbox-and-thumbtack/)
 
-#### 
-**Mar 14-15: Sprint 2**
+## **Mar 14-15: Sprint 2**
 
 *   3:30pm kickoff (2/14)
 *   3pm presentations, party 5:00-6:30pm (3/15)
@@ -359,9 +352,7 @@ Tech specs \
 Next steps \
 
 
-
-#### 
-**3/19: Building a Brand**
+## **3/19: Building a Brand**
 
 **Section 1: **
 
@@ -396,8 +387,7 @@ Next steps \
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
     *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
-#### 
-**3/26: Raising Money (Lecture)**
+## **3/26: Raising Money (Lecture)**
 
 
 **Section 1: **
@@ -432,11 +422,10 @@ Next steps \
 *   [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
 *   [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
 
-**Mar 30- April 7: Spring Break**
+## **Mar 30- April 7: Spring Break**
 
 
-#### 
-**April 11-12: Sprint 3**
+## **April 11-12: Sprint 3**
 
 
 
@@ -460,8 +449,7 @@ Tech wedge \
 Next steps
 
 
-#### 
-**4/16: Raising Money (VCs)**
+## **4/16: Raising Money (VCs)**
 
 **Both Sections \
 **3:20p- 4:35p: Scrum [VC Pitching](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#)
@@ -516,8 +504,7 @@ Guest Panel
 *   [Definitions on the Economics of VC](http://a16z.com/2016/09/11/vc-economics/)
 *   [The Beginner's Guide to VC](https://mattermark.com/want-learn-venture-capital/)
 
-#### 
-**4/23: Raising Money (Entrepreneurs)**
+## **4/23: Raising Money (Entrepreneurs)**
 
 
 **Both Sections \
@@ -566,8 +553,7 @@ Guest Panel
 **_For Spinout teams Startup Awards applications DUE April 19 by 11:59p EST_**
 
 
-#### 
-**4/30: Putting it All Together / Go and Be Great!**
+## **4/30: Putting it All Together / Go and Be Great!**
 
 **Section 1: **
 
@@ -602,8 +588,7 @@ Guest Panel
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
     *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
-#### 
-**5/2: Graded presentations**
+## **5/2: Graded presentations**
 
 *   **TIME: TBD**
 
@@ -616,8 +601,7 @@ Guest Panel
 *   Final Buildboard updates with all sprint presentations, product narrative updated, link to repos, and all grammar checked
 *   Startup Studio team poster
 
-#### 
-**May 17: Open Studio**
+## **May 17: Open Studio**
 
 *   3:30pm-7:00pm
 
