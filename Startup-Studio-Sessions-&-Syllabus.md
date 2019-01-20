@@ -143,7 +143,7 @@ Kurt Schraeder - Clubhouse \
 Rafael Telahun - Zinc \
 Sarah Adler - Spoon University \
 Zachariah Reitano - Roman \
-Ryan Shea - Blockstack
+Ryan Shea - Blockstack \
 
 **Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
@@ -186,8 +186,7 @@ Team/ Intro  \
 Product narrative  \
 Why/Why now/ Vision \
 Personas  \
-Validation
-
+Validation  \
 Demo (lo-fi or hi-fi)  \
 Next steps \
 
@@ -290,6 +289,7 @@ Next steps \
 **Guest Panel**
 
 **TBD**
+
 _(Last Year's)_
 
 Guest Panel
