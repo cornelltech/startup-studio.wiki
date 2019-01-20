@@ -1,14 +1,4 @@
-# **Startup Studio Spring 19: **
-
-**Tuesdays 3:20p- 7:25p**
-
-**Section 1 Lecture:** 3:20p- 4:35p
-
-**Section 2 Lecture:** 4:45p- 6:00p
-
-**Crit**: 6:10p- 7:25p
-
-## **Syllabus**
+#Startup Studio Spring 19: Syllabus
 
 
 ## **1/22: Welcome to Startup Studio**
