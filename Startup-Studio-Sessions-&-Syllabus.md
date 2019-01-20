@@ -280,8 +280,8 @@ Next steps \
 
 ## **3/12: Hot NYC Companies**
 
-**Both Sections \
-**3:20p- 4:35p: Tech in (Team assigment TBD)
+**Both Sections**
+3:20p- 4:35p: Tech in (Team assigment TBD)
 
 4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
 
@@ -290,14 +290,9 @@ Next steps \
 **Guest Panel**
 
 **TBD**
-
- \
 _(Last Year's)_
 
 Guest Panel
-
-
-
 *   Alexandra Cavoulacos, The Muse
 *   Brynn Putnam, The Mirror
 *   Payal Kadakia, ClassPass
@@ -334,10 +329,8 @@ Team/ Intro  \
 Product narrative / wedge \
 Why/Why now/ Vision \
 Personas  \
-Validation
-
-Demo (hi-fi) 
-
+Validation \
+Demo (hi-fi) \
 Tech specs \
 Next steps \
 
@@ -431,10 +424,8 @@ Team/ Intro  \
 Product narrative / wedge \
 Why/Why now/ Vision \
 Personas  \
-Validation
-
-Demo (hi-fi only) 
-
+Validation  \
+Demo (hi-fi only) \
 Tech wedge \
 Next steps
 
@@ -508,9 +499,7 @@ Guest Panel
 
 **TBD**
 
- \
 _(Last Year's)_
-
 Guest Panel
 
 
