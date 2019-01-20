@@ -581,4 +581,4 @@ Guest Panel
 *   3:30pm-7:00pm
 
 ### 
-**Grading Policy**
+**[Grading Policy](https://github.com/cornelltech/startup-studio/wiki/Grading)**
