@@ -1,310 +1,312 @@
-### **Startup Studio Syllabus: Spring 2018**
+## **Startup Studio Spring 19: **
 
-[Homework Artifact Section 1](https://docs.google.com/spreadsheets/d/1Rpx-iOGqiaNs-PdmCtV6L9Z3mf1n4YZ1wis5xaTHRdk/edit#gid=0)
+**<span style="text-decoration:underline;">Tuesdays 3:20p- 7:25p</span>**
 
-[Homework Artifact Section 2](https://docs.google.com/spreadsheets/d/1FJfSQSBIZAJIzYFGDq5CbOiRBO4kk5L_6HsKG476n3U/edit#gid=0)
+**Section 1 Lecture:** 3:20p- 4:35p
 
-### **Jan 30: Introduction**
+**Section 2 Lecture:** 4:45p- 6:00p
 
-**Section 1:**
+**Crit**: 6:10p- 7:25p
+
+
+
+*   Welcome to Startup Studio (1/22)
+*   Introduction / Be Great at Everything You Do (1/29)
+*   How To's (2/5)
+*   Building Your Company in NYC (2/12) (Panel)
+*   Sprint #1 (Feb 13-14)
+*   Talking to Users (2/19)
+*   VC Pattern Matching (3/5)
+*   Hot NYC Companies (3/12) (Panel after Tisch's Spring case study)
+*   Sprint #2 (March 14-15)
+*   Building a Brand (3/19)
+*   Raising Money (Lecture) (3/26)
+*   Sprint #3 (April 11-12)
+*   Raising Money (VCs) (4/16) (Panel)
+*   Raising Money (Entrepreneurs) (4/23) (Panel)
+*   Putting it All Together/ Go Be Great (4/30)
+*   Final Presentations (May 2)
+*   Open Studio + Startup Awards (May 17)
+
+
+### **Syllabus**
+
+
+#### 
+**1/22: Prework**
+
+**All Sections: **3:20p- 4:35p
+
+Meeting in Bloomberg Auditorium
+
+Cornhole Tournament + Welcome Back!
+
+5:00p- 8:00p in Tata 141
+
+**Required Pre-work**
+
+
+
+*   Come to class prepared to pitch as a team
+
+**Reading:**
+
+
+
+*   [Startup Playbook - Sam Altman](http://playbook.samaltman.com/)
+*   [Paul Graham - Do Things That Don't Scale](http://paulgraham.com/ds.html)
+*   [Paul Graham - Startup Ideas](http://www.paulgraham.com/startupideas.html)
+*   [Here's the Advice I Give All of Our First Time Founders](http://firstround.com/review/Heres-the-Advice-I-Give-All-of-Our-First-Time-Founders/)
+*   [30 Best Pieces of Advice for Entrepreneurs](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2016/)
+*   [Essential Startup advice](http://blog.ycombinator.com/ycs-essential-startup-advice/)
+
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+
+
+
+*   Update your product narrative in the artifactsheet
+*   20 Questions (top 20 questions about your company/concerns, etc.) What are the top 20 questions that investors, users, etc. will ask you about your company?
+*   [Fill-out Napkin Business Canvas ](https://hackernoon.com/the-napkin-business-canvas-9b019550ae3#.ru40gdiq5)
+
+**Readings:**
+
+
+
+*   [Roy Bahat - Introductions and the "Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
+*   [David Lee - Business Development Introductions](http://daslee.me/business-development-introductions)
+*   <span style="text-decoration:underline;">Invest in Lines, Not Dots - [Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)</span>
+*   [If you do this, your emails might be rude](https://medium.com/@AdamMGrant/if-you-do-this-your-emails-might-be-rude-89bf28656578)
+*   [How to Divide an Imaginary Pie](http://www.npr.org/sections/money/2014/09/17/349034928/episode-569-how-to-divide-an-imaginary-pie)
+*   [How to Cold Email an Investor ](http://continuations.com/post/154374385935/how-to-cold-email-an-investor)
+
+#### 
+**1/29: Introduction/ Be Great At Everything You Do**
+
+
+**Section 1: **
 
 3:20p- 4:35p: Lecture
 
-4:45p - 6:00p: Work time
+4:45p - 6:00p: Scrum Activity: 20 Questions (Room breakdown TBD)
 
-**Section 2:**
+**Section 2: **
 
-3:20p- 4:35p: Work time
+3:20p- 4:35p: Scrum Activity: 20 Questions (Room breakdown TBD)
 
 4:45p- 6:00p: Lecture
 
-**Both**
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+
+
+
+*   Scrum Activity: [20 Questions info here](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#), submit updated 20 questions and answers. 
+*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+
+    **Your Bi-Weekly email should include:**
+
+    *   Team Info: Name & ID Number
+    *   Startup Pitch: Pitch for your product
+    *   Weeks Behind: Outline what has your team accomplished
+    *   Key Takeaways: What are some key takeaways your team has learned in the past weeks?
+    *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks?
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
+**Readings:**
+
+
+
+*   [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
+*   [Startup Pitch Decks ](https://attach.io/startup-pitch-decks/)
+*   [Guy Kawasaki](https://medium.com/@Raydar/10-free-stock-photos-to-boost-your-guy-kawasaki-10-slides-pitch-deck-template-83eb55c2fff7)
+*   [Front Deck](http://www.businessinsider.com/front-raised-10-million-with-these-21-slides-2016-11/#the-deck-starts-with-fronts-company-vision-in-one-simple-sentence-1)
+*   [Best Pitch Decks ](http://alexanderjarvis.com/2015/05/19/pitch-deck-collection-from-vc-funded-startups/)
+*   [NextView Ventures](http://nextviewventures.com/blog/free-startup-pitch-decks-template/)
+*   [DCONSTRCT // PITCH DECKS ](http://dconstrct.com/pitch-decks/?ref=producthunt)
+*   [Pitch Deck Overview](http://www.inc.com/larry-kim/your-startup-s-pitch-only-needs-these-10-slides.html)
+*   [Ubers First Pitch Deck](https://techcrunch.com/gallery/here-is-ubers-first-pitch-deck/?ncid=rss)
+
+#### 
+**2/5: How To's**
+
+
+**Section 1: **
+
+3:20p- 4:35p: Lecture
+
+4:45p - 6:00p: Team time
+
+**Section 2: **
+
+3:20p- 4:35p: Team time
+
+4:45p- 6:00p: Lecture
+
+**Both Sections**
 
 6:10p- 7:25p: Work time
 
-Required Pre-work
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
-* Come to class prepared to pitch as a team
 
-* Add your product narrative to the homework doc (link to doc: [Section 1](https://docs.google.com/spreadsheets/d/1Rpx-iOGqiaNs-PdmCtV6L9Z3mf1n4YZ1wis5xaTHRdk/edit#gid=0);  [Section 2](https://goo.gl/aiNduW)]
 
-* [Fill-out Napkin Business Canvas ](https://hackernoon.com/the-napkin-business-canvas-9b019550ae3#.ru40gdiq5)
+*   Elevator pitch of your company (max 300 characters)
+*   Paragraph pitch of yuor company (100 words)
 
-Required Pre-reading
+#### 
+**2/12: Building Your Company in NYC**
 
-* [Startup Playbook - Sam Altman](http://playbook.samaltman.com/)
 
-* [Paul Graham - Do Things That Don't Scale](http://paulgraham.com/ds.html)
+**Both** **Sections**
 
-* [Paul Graham - Startup Ideas](http://www.paulgraham.com/startupideas.html)
+3:20p- 4:35p: Team time
 
-* [Here's the Advice I Give All of Our First Time Founders](http://firstround.com/review/Heres-the-Advice-I-Give-All-of-Our-First-Time-Founders/)
-
-* [30 Best Pieces of Advice for Entrepreneurs](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2016/)
-
-* [Essential Startup advice](http://blog.ycombinator.com/ycs-essential-startup-advice/)
-
-Homework (Due Sundays)
-
-* 20 Questions (top 20 questions about your company/concerns, etc.) What are the top 20 questions that investors, users, etc. will ask you about your company.
-
-* Weekly status email (emailed to weekly status email listserv found [here](https://confluence.cornell.edu/display/studio/Studio+Links+and+Info).)
-
-* Read the following:
-
-* [Roy Bahat - Introductions and the "Forward Intro Email"](http://also.roybahat.com/post/92544681186/introductions-and-the-forward-intro-email)
-
-* [David Lee - Business Development Introductions](http://daslee.me/business-development-introductions)
-
-* Invest in Lines, Not Dots - [Both Sid.es](http://www.bothsidesofthetable.com/2010/11/15/invest-in-lines-not-dots/)
-
-* [If you do this, your emails might be rude](https://medium.com/@AdamMGrant/if-you-do-this-your-emails-might-be-rude-89bf28656578)
-
-* [How to Divide an Imaginary Pie](http://www.npr.org/sections/money/2014/09/17/349034928/episode-569-how-to-divide-an-imaginary-pie)
-
-* [How to Cold Email an Investor ](http://continuations.com/post/154374385935/how-to-cold-email-an-investor)
-
-[Deck From Jan 30](https://drive.google.com/file/d/1Mo-disol7ILDT3xGr60r6QFEs4KQfmq3/view?usp=sharing)
-
-### **February 6: Be Great At Everything You Do**
-
-**Section 1:**
-
-3:20p- 4:35p: Lecture
-
-4:45p - 6:00p: Sherpa Team Coaching Orientation
-
-6:10p- 7:25p: Work Time
-
-**Section 2:**
-
-3:20p- 4:35p: Work time
-
-4:45p- 6:00p: Lecture
-
-6:10p- 7:25p: Sherpa Team Coaching Orientation
-
-Homework
-* Add your Individual GitHub Handle next to your name in Column E of the artifact sheets. (link to doc: [Section 1](https://docs.google.com/spreadsheets/d/1Rpx-iOGqiaNs-PdmCtV6L9Z3mf1n4YZ1wis5xaTHRdk/edit#gid=0);  [Section 2](https://goo.gl/aiNduW)]
-
-* Meet with another team to discuss your answers, then fill out the answers to the 20 questions
-
-* Weekly status email (Your 20 answers should be included in this email.)
-
-* Team Contract: Please email Khoa at khoama@cornell.edu a copy of your team contract
-
-* Read the following:
-
-* [Pitchdecks - 101](https://docsend.com/view/p8jxsqr)
-
-* [Startup Pitch Decks ](https://attach.io/startup-pitch-decks/)
-
-* [Guy Kawasaki- Pitch Deck](https://medium.com/@Raydar/10-free-stock-photos-to-boost-your-guy-kawasaki-10-slides-pitch-deck-template-83eb55c2fff7)
-
-* [Front Deck](http://www.businessinsider.com/front-raised-10-million-with-these-21-slides-2016-11/#the-deck-starts-with-fronts-company-vision-in-one-simple-sentence-1)
-
-* [Best Pitch Decks ](http://alexanderjarvis.com/2015/05/19/pitch-deck-collection-from-vc-funded-startups/)
-
-* [NextView Ventures](http://nextviewventures.com/blog/free-startup-pitch-decks-template/)
-
-* [DCONSTRCT // PITCH DECKS ](http://dconstrct.com/pitch-decks/?ref=producthunt)
-
-* [Pitch Deck Overview](http://www.inc.com/larry-kim/your-startup-s-pitch-only-needs-these-10-slides.html)
-
-* [Ubers First Pitch Deck](https://techcrunch.com/gallery/here-is-ubers-first-pitch-deck/?ncid=rss)
-
-[Deck From Feb 6](https://drive.google.com/file/d/1SDxvqVfBtik9AnZlxLmIsVLIFlr39Mjo/view?usp=sharing)
-
-[Sherpa Orientation Deck](https://docs.google.com/presentation/d/1HBdrhiFbA4C9EvktaO5_wvHVA-3xxE0YnrpUoWftvYM/edit?usp=sharing)
-
-
-### **February 13: How To's**
-
-**Section 1:**
-
-3:20p- 4:35p: Lecture
-
-4:45p - 6:00p: Scrum Activity
-
-**Section 2:**
-
-3:20p- 4:35p: Scrum Activity
-
-4:45p- 6:00p: Lecture
-
-**Both**
-
-6:10p- 7:25p: Work time
-
-[Scrum Activity: 20 Questions](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
-
-[Deck From Feb 13] (https://drive.google.com/file/d/1KevsFz06nwLGdkRzWGK2IxX-f1FctX5g/view?usp=sharing)
-
-Homework
-
-* Weekly status email
-
-**February Break Feb 17 - Feb 20**
-
-### **February 22-23: Studio Sprint #1**
-
-* 4pm kickoff (2/22)
-
-* 5-6:30pm presentations, party 6:30-7:30pm (2/23)
-
-* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), add team and individual members photo, upload company logo, and raise your flag on your whiteboard, upload Sprint #1 deck
-
-* Every team member must be prepared to give your Sprint presentation in front of the class 
-
-* Post Sprint #1 Presentation, in the artifact sheet
-
-[Sprint #1 Deck] (https://docs.google.com/presentation/d/1jSPqMplSORrLw2_XvvsBfsw2iMCgEVwsOWqWtEyqxGc/edit?usp=sharing)
-
-[sample Buildboard report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)
-
-[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
-
-### **February 27: Building Your Company in NYC**
-
-**Section 1:**
-
-3:20p- 4:35p: Group (Panel)
-
-4:45p - 5:00p: Crit Review
-
-5:00p- 6:00p: Work Time
-
-**Crit A: All Section 1**
-
-6:10p- 7:25p: Crit A
-
-[Section 1 Crit Room](https://docs.google.com/spreadsheets/d/17NsA0Xjel6L9q2UaydZMP3BoluAZ2842ozg-WiqSsNQ/edit?usp=drive_web&ouid=109484145835649701448)
-
-[Crit Deck](https://docs.google.com/presentation/d/1pwFUdeIwFTddtLsWtVCZ4dBvbO_FztEc5JDZNMAuEBk/edit?usp=sharing)
-
-**Section 2:**
-
-3:20p- 4:35p: Work time
-
-4:45p- 6:00p: Group (Panel)
+4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
 
 6:10p- 7:25p: Work time
 
 **Guest Panel**
 
-**Section 1**
-* Liz Wessel, WayUp
-* Susannah Vila - Flip
-* Brian Schecter - Selfmade
-* Kurt Schraeder - Clubhouse
-* Ryan Shea - Blockstack
+**TBD**
 
-**Section 2**
-* Liz Wessel, WayUp
-* Rafael Telahun - Zinc
-* Sarah Adler - Spoon University
-* Zachariah Reitano - Roman
-* Ryan Shea - Blockstack
+ \
+_(Last Year's)_ \
+Liz Wessel, WayUp \
+Susannah Vila - Flip \
+Brian Schecter - Selfmade \
+Kurt Schraeder - Clubhouse \
+Rafael Telahun - Zinc \
+Sarah Adler - Spoon University \
+Zachariah Reitano - Roman \
+Ryan Shea - Blockstack
 
-Homework
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
-* Send a link to your product
 
-* Elevator pitch (max 300 characters) + paragraph pitch (100 words)
 
-* Where did you Startup Studio company idea originate from? (i.e Startup Ideas, student meetups, other connections, add 140 characters max in the artifact sheets)
+*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
 
-* Weekly status email
+    **Your Bi-Weekly email should include:**
 
-* Read and watch the following:
+    *   Team Info: Name & ID Number
+    *   Startup Pitch: Pitch for your product
+    *   Weeks Behind: Outline what has your team accomplished
+    *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
+    *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
-* [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
+**Readngs:**
 
-* [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)
 
-* [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)
 
-* [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
+*   [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
+*   [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)
+*   [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)
+*   [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
+*   [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)
+*   [Misused Mobile UX Patterns](https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.q3ymo248w)
+*   [Biggest Food Delivery Service](https://www.recode.net/2017/10/3/16384050/food-delivery-service-ubereats-grubhub-doordash-city-takeout)
 
-* [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)
+#### 
+**Feb 13-14: Sprint 1**
 
-* [Misused Mobile UX Patterns](https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.q3ymo248w)
+*   3:30pm kickoff (2/13)
+*   3pm presentations, party 5:00-6:30pm (2/14)
+*   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
+*   Every team member must be prepared to give your Sprint presentation in front of the class
+*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-* [Biggest Food Delivery Service](https://www.recode.net/2017/10/3/16384050/food-delivery-service-ubereats-grubhub-doordash-city-takeout)
+**Requirements: **4 mins
 
-### **March 6: Talking to Users**
+Team/ Intro  \
+Product narrative  \
+Why/Why now/ Vision \
+Personas  \
+Validation
 
-**Section 1:**
+Demo (lo-fi or hi-fi)  \
+Next steps \
 
-3:20p- 4:35p: Lecture
 
-4:35p - 7:25p: Work Time
 
-**Section 2:**
+#### 
+**2/19: Talking to Users**
 
-3:20p- 3:35p: Crit Review
-
-3:35p- 4:35p: Work time
-
-4:45p- 6:00p: Lecture
-
-**Crit B: All Section 2**
-
-6:10p- 7:25p: Crit B
-
-[Section 2 Crit Room](https://docs.google.com/spreadsheets/d/1g5LrWgtkvHTf-lhuHRmZ3uiNTdz6ysuqUvQ6m4KQmxM/edit#gid=870843878)
-
-[Crit Deck](https://docs.google.com/presentation/d/1pwFUdeIwFTddtLsWtVCZ4dBvbO_FztEc5JDZNMAuEBk/edit?usp=sharing)
-
-Homework 
-
-* Comapny Research : Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
-
-* Readings
-
-* [Five Ways to Build a 100m Business](http://christophjanz.blogspot.com/2014/10/five-ways-to-build-100-million-business.html)
-
-* [Subtle Mid-Stage Startup Pitfalls](http://foundersatwork.posthaven.com/subtle-mid-stage-pitfalls)
-
-* [16 Startup Metrics](http://a16z.com/2015/08/21/16-metrics/)
-
-* [10 Marketplace KPIs That Matter](https://www.linkedin.com/pulse/10-marketplace-kpis-matter-andrei-brasoveanu)
-
-* [Ten Things I Learned Researching Ten of the World’s Fastest Growing Startups](https://medium.com/@morganb/ten-things-i-learned-researching-ten-of-the-worlds-fastest-growing-startups-a53106e2599a#.i1s7rcond)
-
-### **March 13: VC Pattern Matching**
-
-**Section 1:**
+**Section 1: **
 
 3:20p- 4:35p: Lecture
 
-4:45p - 6:00p: Scrum
+4:45p- 6:00p:  Team Time
 
-**Crit A: All Section 1**
+**Section 2: **
 
-6:10p- 7:25p: Crit A
-
-**Section 2:**
-
-3:20p- 4:35p: Scrum
+3:20p- 4:35p: Team time
 
 4:45p- 6:00p: Lecture
 
-6:10p- 7:25p: Work Time
+**Crit Both Sections**
 
-[Scrum Activity Section 2: VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+6:10p- 7:25p
 
-* Investment exercise with your company discoveries from your homework
+(Room assignments TBD)
 
-Homework 
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
-* Complete the mid-semester peer feedback and class feedback surveys Khoa will send the links)
 
-* Script of demo (what and why)
 
-* Weekly status email
+*   Crit: 5-6 sentences summarizing feedback received & 5-6 sentences on how your team will use the feedback to continue building
+*   Send a link to your product/ demo of the product
+*   Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
 
-Optional Reading:
+**Readings:**
+
+
+
+*   [Five Ways to Build a 100m Business](http://christophjanz.blogspot.com/2014/10/five-ways-to-build-100-million-business.html)
+*   [Subtle Mid-Stage Startup Pitfalls](http://foundersatwork.posthaven.com/subtle-mid-stage-pitfalls)
+*   [16 Startup Metrics](http://a16z.com/2015/08/21/16-metrics/)
+*   [10 Marketplace KPIs That Matter](https://www.linkedin.com/pulse/10-marketplace-kpis-matter-andrei-brasoveanu)
+*   [Ten Things I Learned Researching Ten of the World's Fastest Growing Startups](https://medium.com/@morganb/ten-things-i-learned-researching-ten-of-the-worlds-fastest-growing-startups-a53106e2599a#.i1s7rcond)
+
+**Feb 23-27: Mid-winter Break**
+
+
+#### 
+**3/5: VC Pattern Matching**
+
+**Section 1: **
+
+3:20p- 4:35p: Lecture
+
+4:45p - 6:00p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#) (Room assigments TBD)
+
+**Section 2: **
+
+3:20p- 4:35p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#) (Room assigments TBD)
+
+4:45p- 6:00p: Lecture
+
+**Both Sections**
+
+6:10p- 7:25p: Team Time
+
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+
+
+
+*   Scrum Activity VC Pattern Matching Investing: What is the company your team decide to fund and for how much?
+*   The script of the demo (what and why)
+*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+
+    **Your Bi-Weekly email should include:**
+
+    *   Team Info: Name & ID Number
+    *   Startup Pitch: Pitch for your product
+    *   Weeks Behind: Outline what has your team accomplished
+    *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
+    *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
+**_Optional:_**
 
 [http://reactionwheel.net/2015/10/the-deployment-age.html](http://reactionwheel.net/2015/10/the-deployment-age.html)
 
@@ -312,314 +314,334 @@ Optional Reading:
 
 [http://andrewchen.co/startups-are-cheaper-to-build-more-expensive-to-grow/](http://andrewchen.co/startups-are-cheaper-to-build-more-expensive-to-grow/)
 
-### **March 20: Hot NYC Companies**
 
-**Section 1:**
+#### 
+**3/12: Hot NYC Companies**
 
-3:20p- 4:35p: Group (Panel)
+**Both Sections \
+**3:20p- 4:35p: Tech in (Team assigment TBD)
 
-4:45p- 7:20p: Work Time
+4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
 
-**Section 2:**
-
-3:20p- 4:35p: Work time
-
-4:45p- 6:00p: Group (Panel)
-
-**Crit B: All Section 2**
-
-6:10p- 7:25p: Crit B
+6:10p- 7:25p: Tech in (Team assigment TBD)
 
 **Guest Panel**
 
-* Alexandra Cavoulacos, The Muse
-* Brynn Putnam, The Mirror
-* Payal Kadakia, ClassPass
+**TBD**
 
-* Eli Broverman, Betterment
-* Irving Fain, Bowery Farm
-* Carly Strife, BarkBox
+ \
+_(Last Year's)_
 
-[Scrum Activity Section 1: VC Pattern Matching](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
+Guest Panel
 
-Readings
 
-* [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
 
-* [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
+*   Alexandra Cavoulacos, The Muse
+*   Brynn Putnam, The Mirror
+*   Payal Kadakia, ClassPass
+*   Eli Broverman, Betterment
+*   Irving Fain, Bowery Farm
+*   Carly Strife, BarkBox
 
-* [What I learn From Developing Branding for Airbnb, Dropbox and Thumbtack](http://firstround.com/review/what-i-learned-from-developing-branding-for-airbnb-dropbox-and-thumbtack/)
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
-### **March 22-23: Studio Sprint #2**
 
-* 4pm kickoff (3/22) in Studio 141
 
-* 5-6:30pm presentations, party 6:30-7:30pm (3/23)
+*   3-5 Takeways from your Tech in session. What are the plans to build your product in the next 2 weeks? \
 
-* Update the Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) with product narrative (140 characters max), Company tags (i.e. VR, Health Tech, IoT, ect...) company name/logo, individual photos, and decks. All components **must** be showing. Validate your report.yaml [here](https://codebeautify.org/yaml-validator). View your BuildBoard page [here](http://buildboard-10044.cornelltech.io/).
 
-* Every team member must be prepared to give your Sprint presentation
+**Readings:**
 
-* Post Sprint #2 Presentation to Buildboard and artifact sheet
 
-* Post Sprint #2 Product URL/Demo
 
-[Sprint #2 Deck](https://docs.google.com/presentation/d/1SCeOgKVgwnsObqcEEGdjX5lqmZoU-3OzikZ0_-0Qs00/edit?usp=sharing)
+*   [The Power of Network Effects](https://medium.com/evergreen-business-weekly/the-power-of-network-effects-why-they-make-such-valuable-companies-and-how-to-harness-them-5d3fbc3659f8#.4se7kt1ua)
+*   [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
+*   [What I learn From Developing Branding for Airbnb, Dropbox and Thumbtack](http://firstround.com/review/what-i-learned-from-developing-branding-for-airbnb-dropbox-and-thumbtack/)
 
-### **March 27: Building a Brand**
+#### 
+**Mar 14-15: Sprint 2**
 
-**Section 1:**
+*   3:30pm kickoff (2/14)
+*   3pm presentations, party 5:00-6:30pm (3/15)
+*   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
+*   Every team member must be prepared to give your Sprint presentation in front of the class
+*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
 
-3:20p- 4:35p: Lecture
+**Requirements: **4 mins
 
-4:45p - 6:00p: Work Ttme
+Team/ Intro  \
+Product narrative / wedge \
+Why/Why now/ Vision \
+Personas  \
+Validation
 
-**Section 2:**
+Demo (hi-fi) 
 
-3:20p- 4:35p: Work time
+Tech specs \
+Next steps \
 
-4:45p- 6:00p: Lecture
 
-**Spinout Teams**
 
-6:10p- 7:25p: VC Day
-
-Homework
-
-* Brand homework: answer [these questions](https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing)
-
-### **April 10: Raising Money (Lecture)**
-
-**Section 1:**
-
-3:20p- 4:35p: Lecture
-
-4:45p - 6:00p: Scrum
-
-**Crit A: All Section 1**
-6:10p- 7:25p: Crit A
-
-**Section 2:**
-
-3:20p- 4:35p: Scrum
-
-4:45p- 6:00p: Lecture
-
-6:10p- 7:25p: Work time
-
-Slides [Here](https://drive.google.com/file/d/1fzL4nl0aPcMcjcOCif7FKOQfyNFzkgXI/view?usp=sharing)
-
-[Scrum Activity Section 2: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
-
-* VC Pitches 
-
-Homework
-
-* Weekly status email
-
-* Read the following:
-
-* [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)
-
-* [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
-
-* [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
-
-### **April 17: Raising Money (VCs)**
-
-**Section 1:**
-
-3:20p- 4:35p: Panel
-
-4:45p - 7:25: Work time
-
-**Section 2:**
-
-3:20p- 4:35p: Work time
-
-4:45p- 6:00p: Panel
-
-**Crit B: All Section 2**
-6:10p- 7:25p: Crit B
-
-**Guest Panel**
-
-* Melody Koh - NextView Ventures
-* Lee Linden - Angel
-* Caitlin Strandberg - FirstMark Capital
-* Peter Boyce - Rough Draft Ventures / General Catalyst
-* Nick Chirls - Notation Capital
-
-* Ellie Wheeler - Greycroft
-* Nick Chirls - Notation Capital
-* Hayley Barna - First Round / Birchbox
-* Peter Boyce - Rough Draft Ventures / General Catalyst
-
-[Scrum Activity Section 1: Raising Money](https://docs.google.com/document/d/1IRwHa1J7pplTqpA4-5RYbNP5nxNSla7F5PSBQoEsKNg/edit)
-
-Homework
-
-Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http://bit.ly/2HzpGyR)
-
-* Weekly status email
-
-* Read the following:
-
-* [Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html)
-
-* [Getting a VC Job](http://robgo.org/2017/01/10/getting-a-vc-job/)
-
-* [Definitions on the Economics of VC](http://a16z.com/2016/09/11/vc-economics/)
-
-* [The Beginner's Guide to VC](https://mattermark.com/want-learn-venture-capital/)
-
-### **April 20: Startup awards applications open**
-
-### **April 24: Raising Money (Entrepreneurs)**
-
-**Section 1:**
-
-3:20p- 4:35p: Panel
-
-4:45p - 6:00p: Scrum
-
-**Crit A: All Section 1**
-6:10p- 7:25p: Crit A
-
-**Section 2:**
-
-3:20p- 4:35p: Scrum
-
-4:45p- 6:00p: Panel
-
-6:10p- 7:25p: Work time
-
-**Guest Panel**
-
-* Joanne Wilson - Angel Investor
-* Ben Lerer - Lerer Hippeau
-* Barry Silbert - Crypto
-* Nimi Katragadda - BoxGroup
-
-* Catherine Ulrich - First Mark
-* Joel Monero - Placeholder Ventures
-* Rebecca Kaden - Union Square Ventures
-* Kal Vepuri - Brainchild
-
-**Section 2: Tech-in**
-
-Homework
-
-* VC Pitch (takeaway deck)
-
-* Weekly status email
-
-Submit your team's yearbook info DUE April 24 @9pm: [http://bit.ly/2HzpGyR](http://bit.ly/2HzpGyR)
-
-* Read the following:
-
-* [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
-
-* [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
-
-* [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)
-
-* [Don’t Get Trampled: The Puzzle for "Unicorn" Employees](https://medium.com/positiveslope/dont-get-trampled-the-puzzle-for-unicorn-employees-8f00f33c784f#.bdljnm4u3)
-
-* [This Chart](https://twitter.com/moskov/status/653277637142577152/photo/1)
-
-
-
-### **May 1: No Lecture**
-
-**Section 1:**
-
-3:20p- 4:25p: Tech-in #1 and Work Time
-
-4:30p- 5:30p: Tech-in #2 and Work Time
-
-Tech-in room assignment and deck is posted here: http://bit.ly/2HFzXfn
-
-**Section 2:**
-
-3:20p- 5:30p: Work time
-
-Homework:
-**Final Peer-Feedback DUE by EOD: 15% of your grade**
-
-15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
-[Submit Here](https://cornell.qualtrics.com/jfe/form/SV_6XtuPQn4GnXnv2l)
-
-### **May 2: Startup awards applications close at 11:59pm**
-
-### **May 3-4: Studio Sprint #3**
-
-* 4pm kickoff (5/3)
-
-* 5-6:30pm presentations, happy hour 6:30-7:30pm (5/4)
-
-* Every team member must be prepared to give your Sprint presentation in front of the class
-
-* Finalize Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) update with product narrative (140 characters max), company logo, team images, and individual member photos
-
-* Post Sprint 3 presentation to Buildboard and artifact sheets
-
-* Post Sprint #3 Product URL/Demo
-
-[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
-
-[Sprint #3 Deck](https://docs.google.com/presentation/d/1fJYRqno6Nj42i7IzUearJBcHL_8MlRaXD5LWr4bPrlw/edit#slide=id.p)
-
-### **May 8: Putting it All Together 
-& Go and Be Great**
+#### 
+**3/19: Building a Brand**
 
 **Section 1: **
+
 3:20p- 4:35p: Lecture
-4:45p - 6:00p: Work time
+
+4:45p - 6:00p: Team Time
 
 **Section 2: **
-3:20p- 4:35p: Work time
+
+3:20p- 4:35p: Team time
+
 4:45p- 6:00p: Lecture
 
 **Spinout Teams**
-6:10p- 7:25p: VC Day
 
-* Startup Studio team poster for team presenting and demoing at Open Studio
+6:10p- 7:25p: VC Day (More info to come)
 
-### **May 10: Final Graded presentations**
-
-**[Presentation Assignments](https://docs.google.com/presentation/d/1P2-HEF4_p2PjOb2v5H08Oy2tgW0UnPYZGScf31j6oEk/edit?usp=sharing)**
-
-* Be on time to your sections. Snacks, coffee, and water will be provided for all sessions
-
-**Final Peer-Feedback DUE by EOD: 15% of your grade**
-15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
-[Submit Here](https://cornell.qualtrics.com/jfe/form/SV_6XtuPQn4GnXnv2l)
-
-Homework
-
-* Final Product
-
-* Final Product URL/Demo
-
-* Final Pitch (takeaway and presentation deck)
-
-* Final Buildboard ([sample report.yaml](https://github.com/ct-product-challenge-2017/example-product-team/blob/master/report.yaml)) update with product narrative (140 characters max), company logo, team images, and individual member photos, company tags, all Sprints and final decks are uploaded with viewing permissions
-
-[View your BuildBoard page here ](http://buildboard-10044.cornelltech.io/)
-
-### **May 11: Final Peer-Feedback Survey**
-15% of your grade, please submit your final-peer feedback by Friday, 5/11 @11:59pm
-[Submit Here](https://cornell.qualtrics.com/jfe/form/SV_6XtuPQn4GnXnv2l)
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
 
 
-### **May 14: Startup Awards finalist announced**
 
-### **May 18: Open Studio & Startup Awards**
+*   Brand homework: answer [these questions](https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing)
+*   Complete the mid-semester peer feedback and class feedback surveys Khoa will send the links)
+*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
 
-* Presentations 4:00pm-7:00pm/ Party: 7:00pm- 8:00pm
+    **Your Bi-Weekly email should include:**
+
+    *   Team Info: Name & ID Number
+    *   Startup Pitch: Pitch for your product
+    *   Weeks Behind: Outline what has your team accomplished
+    *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
+    *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
+#### 
+**3/26: Raising Money (Lecture)**
 
 
-## **Grading**
+**Section 1: **
 
-See the policy [here](https://github.com/cornelltech/startup-studio/wiki/Grading)
+3:20p- 4:35p: Lecture
+
+4:45p- 6:00p:  Team Time
+
+**Section 2: **
+
+3:20p- 4:35p: Team time
+
+4:45p- 6:00p: Lecture
+
+**Crit Both Sections**
+
+6:10p- 7:25p
+
+(Room assignments TBD)
+
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+
+
+
+*   Crit: 5-6 sentences summarizing feedback received & 5-6 sentences on how your team will use the feedback to continue building
+
+**Readings:**
+
+
+
+*   [Pitching SV Angel - The Executive Summary](http://daslee.me/pitching-sv-angel)
+*   [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
+*   [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
+
+**Mar 30- April 7: Spring Break**
+
+
+#### 
+**April 11-12: Sprint 3**
+
+
+
+*   3:30pm kickoff (4/11)
+*   3pm presentations, party 5:00-6:30pm (4/12)
+*   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
+*   Every team member must be prepared to give your Sprint presentation in front of the class
+*   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
+
+**Requirements: **4 mins
+
+Team/ Intro  \
+Product narrative / wedge \
+Why/Why now/ Vision \
+Personas  \
+Validation
+
+Demo (hi-fi only) 
+
+Tech wedge \
+Next steps
+
+
+#### 
+**4/16: Raising Money (VCs)**
+
+**Both Sections \
+**3:20p- 4:35p: Scrum [VC Pitching](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#)
+
+4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
+
+6:10p- 7:25p: Tech in [VC Pitching](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#)
+
+**Guest Panel**
+
+**TBD**
+
+ \
+_(Last Year's)_
+
+Guest Panel
+
+
+
+*   Melody Koh - NextView Ventures
+*   Lee Linden - Angel
+*   Caitlin Strandberg - FirstMark Capital
+*   Peter Boyce - Rough Draft Ventures / General Catalyst
+*   Nick Chirls - Notation Capital
+*   Ellie Wheeler - Greycroft
+*   Nick Chirls - Notation Capital
+*   Hayley Barna - First Round / Birchbox
+*   Peter Boyce - Rough Draft Ventures / General Catalyst
+
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+
+
+
+*   Scrum VC Pattern Matching Investing: Write takeaways documenting which company you invested in and a brief reason why for each (what stood out, what is their wedge, and what could be improved).
+*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+
+    **Your Bi-Weekly email should include:**
+
+    *   Team Info: Name & ID Number
+    *   Startup Pitch: Pitch for your product
+    *   Weeks Behind: Outline what has your team accomplished
+    *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
+    *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
+**Readings:**
+
+
+
+*   [Paul Graham - How to Convince Investors](http://paulgraham.com/convince.html)
+*   [Getting a VC Job](http://robgo.org/2017/01/10/getting-a-vc-job/)
+*   [Definitions on the Economics of VC](http://a16z.com/2016/09/11/vc-economics/)
+*   [The Beginner's Guide to VC](https://mattermark.com/want-learn-venture-capital/)
+
+#### 
+**4/23: Raising Money (Entrepreneurs)**
+
+
+**Both Sections \
+**3:20p- 4:35p: Tech in (Team assigment TBD)
+
+4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
+
+6:10p- 7:25p: Tech in (Team assigment TBD)
+
+**Guest Panel**
+
+**TBD**
+
+ \
+_(Last Year's)_
+
+Guest Panel
+
+
+
+*   Joanne Wilson - Angel Investor
+*   Ben Lerer - Lerer Hippeau
+*   Barry Silbert - Crypto
+*   Nimi Katragadda - BoxGroup
+*   Catherine Ulrich - First Mark
+*   Joel Monero - Placeholder Ventures
+*   Rebecca Kaden - Union Square Ventures
+*   Kal Vepuri - Brainchild
+
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+
+
+
+*   3-5 Takeways from your Tech in session. What are the plans to build your final alpha product by 5/2?
+
+**Readings:**
+
+
+
+*   [Mark Suster - What Is the Right Burn Rate at a Startup Company](http://www.bothsidesofthetable.com/2014/09/28/what-is-the-right-burn-rate-at-a-startup-company/)
+*   [Fred Wilson - Burn Baby Burn](http://avc.com/2014/09/burn-baby-burn/)
+*   [Don't Fuck Up the Culture](https://medium.com/@bchesky/dont-fuck-up-the-culture-597cde9ee9d4)
+*   [Don't Get Trampled: The Puzzle for "Unicorn" Employees](https://medium.com/positiveslope/dont-get-trampled-the-puzzle-for-unicorn-employees-8f00f33c784f#.bdljnm4u3)
+*   [This Chart](https://twitter.com/moskov/status/653277637142577152/photo/1)
+
+**_For Spinout teams Startup Awards applications DUE April 19 by 11:59p EST_**
+
+
+#### 
+**4/30: Putting it All Together / Go and Be Great!**
+
+**Section 1: **
+
+3:20p- 4:35p: Lecture
+
+4:45p - 6:00p: Team time
+
+**Section 2: **
+
+3:20p- 4:35p: Team time
+
+4:45p- 6:00p: Lecture
+
+**Both**
+
+6:10p- 7:25p: Work time
+
+**Spinout Teams** \
+6:10p- 7:25p: VC Day 2
+
+**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+
+
+    **Your Bi-Weekly email should include:**
+
+
+
+    *   Team Info: Name & ID Number
+    *   Startup Pitch: Pitch for your product
+    *   Weeks Behind: Outline what has your team accomplished
+    *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
+    *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
+#### 
+**5/2: Graded presentations**
+
+*   **TIME: TBD**
+
+**_DUE BEFORE YOUR PRESENTATION_**
+
+
+
+*   Final Product
+*   Final Deck
+*   Final Buildboard updates with all sprint presentations, product narrative updated, link to repos, and all grammar checked
+*   Startup Studio team poster
+
+#### 
+**May 17: Open Studio**
+
+*   3:30pm-7:00pm
+
+### 
+**Grading**
