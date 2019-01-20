@@ -1,4 +1,4 @@
-#Startup Studio Spring 19: Syllabus
+# Startup Studio Spring 19: Syllabus
 
 
 ## **1/22: Welcome to Startup Studio**
