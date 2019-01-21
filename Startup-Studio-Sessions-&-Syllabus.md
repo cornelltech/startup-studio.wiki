@@ -303,8 +303,8 @@ Guest Panel
 
 
 
-*   3-5 Takeways from your Tech in session. What are the plans to build your product in the next 2 weeks? \
-
+*   3-5 Takeaways from your Tech in session. What are the plans to build your product in the next 2 weeks? \
+*   Submit your team's Tech in deck and repo link.
 
 **Readings:**
 
@@ -512,7 +512,8 @@ Guest Panel
 
 
 
-*   3-5 Takeways from your Tech in session. What are the plans to build your final alpha product by 5/2?
+*   3-5 Takeaways from your Tech in session. What are the plans to build your final alpha product by 5/2?
+*   Submit your team's Tech in deck and repo link.
 
 **Readings:**
 
