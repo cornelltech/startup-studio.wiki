@@ -29,6 +29,7 @@ Cornhole Tournament + Welcome Back!
 *   [Essential Startup advice](http://blog.ycombinator.com/ycs-essential-startup-advice/)
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
 
 
@@ -65,7 +66,9 @@ _All homework is DUE on Sundays by 11:59pm before each class._
 4:45p- 6:00p: Lecture
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -115,7 +118,9 @@ _All homework is DUE on Sundays by 11:59pm before each class._
 6:10p- 7:25p: Work time
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -149,7 +154,9 @@ Zachariah Reitano - Roman \
 Ryan Shea - Blockstack 
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -217,7 +224,9 @@ Next steps
 (Room assignments TBD)
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -257,7 +266,9 @@ _All homework is DUE on Sundays by 11:59pm before each class._
 6:10p- 7:25p: Team Time
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -306,7 +317,9 @@ Guest Panel
 *   Carly Strife, BarkBox
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -360,7 +373,9 @@ Next steps
 6:10p- 7:25p: VC Day (More info to come)
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -399,7 +414,9 @@ _All homework is DUE on Sundays by 11:59pm before each class._
 (Room assignments TBD)
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -465,7 +482,9 @@ Guest Panel
 *   Peter Boyce - Rough Draft Ventures / General Catalyst
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -519,7 +538,9 @@ Guest Panel
 *   Kal Vepuri - Brainchild
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
@@ -561,7 +582,9 @@ _All homework is DUE on Sundays by 11:59pm before each class._
 6:10p- 7:25p: VC Day 2
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+
 _All homework is DUE on Sundays by 11:59pm before each class._
+
 
 
 
