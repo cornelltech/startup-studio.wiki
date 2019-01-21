@@ -30,7 +30,7 @@ Cornhole Tournament + Welcome Back!
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-This homework is DUE on Sunday, Jan 27 by 11:59pm._
+_This homework is DUE on Sunday, Jan 27 by 11:59pm._
 
 
 
