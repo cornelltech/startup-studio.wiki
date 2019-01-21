@@ -28,7 +28,8 @@ Cornhole Tournament + Welcome Back!
 *   [30 Best Pieces of Advice for Entrepreneurs](http://firstround.com/review/the-30-best-pieces-of-advice-for-entrepreneurs-in-2016/)
 *   [Essential Startup advice](http://blog.ycombinator.com/ycs-essential-startup-advice/)
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -63,7 +64,8 @@ Cornhole Tournament + Welcome Back!
 
 4:45p- 6:00p: Lecture
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -112,7 +114,8 @@ Cornhole Tournament + Welcome Back!
 
 6:10p- 7:25p: Work time
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -145,7 +148,8 @@ Sarah Adler - Spoon University \
 Zachariah Reitano - Roman \
 Ryan Shea - Blockstack 
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -212,7 +216,8 @@ Next steps
 
 (Room assignments TBD)
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -251,7 +256,8 @@ Next steps
 
 6:10p- 7:25p: Team Time
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -299,7 +305,8 @@ Guest Panel
 *   Irving Fain, Bowery Farm
 *   Carly Strife, BarkBox
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -352,7 +359,8 @@ Next steps
 
 6:10p- 7:25p: VC Day (More info to come)
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -390,7 +398,8 @@ Next steps
 
 (Room assignments TBD)
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -455,7 +464,8 @@ Guest Panel
 *   Hayley Barna - First Round / Birchbox
 *   Peter Boyce - Rough Draft Ventures / General Catalyst
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -508,7 +518,8 @@ Guest Panel
 *   Rebecca Kaden - Union Square Ventures
 *   Kal Vepuri - Brainchild
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
@@ -549,7 +560,8 @@ Guest Panel
 **Spinout Teams**
 6:10p- 7:25p: VC Day 2
 
-**Homework:** _All homework is DUE on Sundays by 11:59pm before each class._
+**Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+_All homework is DUE on Sundays by 11:59pm before each class._
 
 
 
