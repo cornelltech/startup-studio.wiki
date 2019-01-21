@@ -67,7 +67,7 @@ _This homework is DUE on Sunday, Jan 27 by 11:59pm._
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -119,7 +119,7 @@ _All homework is DUE on the Sunday by 11:59pm before the next class._
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm ._
 
 
 
@@ -155,7 +155,7 @@ Ryan Shea - Blockstack
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -225,7 +225,7 @@ Next steps
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -267,7 +267,7 @@ _All homework is DUE on the Sunday by 11:59pm before the next class._
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -318,7 +318,7 @@ Guest Panel
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm ._
 
 
 
@@ -374,7 +374,7 @@ Next steps
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -415,7 +415,7 @@ _All homework is DUE on the Sunday by 11:59pm before the next class._
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -483,7 +483,7 @@ Guest Panel
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -539,7 +539,7 @@ Guest Panel
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
@@ -583,7 +583,7 @@ _All homework is DUE on the Sunday by 11:59pm before the next class._
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_All homework is DUE on the Sunday by 11:59pm before the next class._
+_All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
