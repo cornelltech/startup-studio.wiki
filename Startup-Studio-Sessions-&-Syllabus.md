@@ -57,11 +57,11 @@ _This homework is DUE on Sunday, Jan 27 by 11:59pm._
 
 3:20p- 4:35p: Lecture
 
-4:45p - 6:00p: Scrum Activity: 20 Questions (Room breakdown TBD)
+4:45p - 6:00p: Scrum Activity: 20 Questions ([Team assignment](https://docs.google.com/spreadsheets/d/1P-v8-SfOohR7fBWQNFXQpiW5SDSr6jMSnXS3asDc1fs/edit#gid=739826812))
 
 **Section 2:**
 
-3:20p- 4:35p: Scrum Activity: 20 Questions (Room breakdown TBD)
+3:20p- 4:35p: Scrum Activity: 20 Questions ([Team assignment](https://docs.google.com/spreadsheets/d/1P-v8-SfOohR7fBWQNFXQpiW5SDSr6jMSnXS3asDc1fs/edit#gid=739826812))
 
 4:45p- 6:00p: Lecture
 
