@@ -34,7 +34,7 @@ _This homework is DUE on Sunday, Jan 27 by 11:59pm._
 
 
 
-*   Update your product narrative in the artifactsheet
+*   Update your product narrative in the artifactsheet within the submission form
 *   20 Questions (top 20 questions about your company/concerns, etc.) What are the top 20 questions that investors, users, etc. will ask you about your company?
 *   [Fill-out Napkin Business Canvas ](https://hackernoon.com/the-napkin-business-canvas-9b019550ae3#.ru40gdiq5)
 
