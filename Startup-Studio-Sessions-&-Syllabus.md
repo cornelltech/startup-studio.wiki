@@ -1,5 +1,6 @@
 # Startup Studio Spring 19: Syllabus
 
+Link to the Startup Studio artifacts sheet is posted here: [https://bit.ly/studio-links](https://bit.ly/studio-links)
 
 ## **1/22: Welcome to Startup Studio**
 
@@ -30,8 +31,8 @@ Cornhole Tournament + Welcome Back!
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
-_This homework is DUE on Sunday, Jan 27 by 11:59pm._ \
-Link to the Startup Studio artifacts sheet is posted here: [https://bit.ly/studio-links](https://bit.ly/studio-links)
+_This homework is DUE on Sunday, Jan 27 by 11:59pm._ 
+
 
 
 *   Update your product narrative in the artifactsheet within the submission form
@@ -68,8 +69,6 @@ Link to the Startup Studio artifacts sheet is posted here: [https://bit.ly/studi
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm._
-Link to the Startup Studio artifacts sheet is posted here: bit.ly/studio-links
-
 
 
 *   Scrum Activity: [20 Questions info here](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#bookmark=id.ox7trjw6zaaq), submit updated 20 questions and answers. 
@@ -120,7 +119,6 @@ Link to the Startup Studio artifacts sheet is posted here: bit.ly/studio-links
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm ._
-Link to the Startup Studio artifacts sheet is posted here: bit.ly/studio-links
 
 
 
