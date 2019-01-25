@@ -72,7 +72,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
-*   Scrum Activity: [20 Questions info here](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#), submit updated 20 questions and answers. 
+*   Scrum Activity: [20 Questions info here](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#bookmark=id.ox7trjw6zaaq), submit updated 20 questions and answers. 
 *   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
 
     **Your Bi-Weekly email should include:**
