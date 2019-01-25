@@ -31,7 +31,7 @@ Cornhole Tournament + Welcome Back!
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _This homework is DUE on Sunday, Jan 27 by 11:59pm._
-
+Link to the Startup Studio artifacts sheet is posted here: bit.ly/studio-links
 
 
 *   Update your product narrative in the artifactsheet within the submission form
@@ -68,7 +68,7 @@ _This homework is DUE on Sunday, Jan 27 by 11:59pm._
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm._
-
+Link to the Startup Studio artifacts sheet is posted here: bit.ly/studio-links
 
 
 
@@ -120,7 +120,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm ._
-
+Link to the Startup Studio artifacts sheet is posted here: bit.ly/studio-links
 
 
 
