@@ -1,5 +1,5 @@
-# **Startup Studio Spring 19: Syllabus**
-# **Lecture Room 141**
+# Startup Studio Spring 19: Syllabus
+### Lecture Room 141
 
 Link to the Startup Studio artifacts sheet is posted here: [https://bit.ly/studio-links](https://bit.ly/studio-links)
 
