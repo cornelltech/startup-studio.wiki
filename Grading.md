@@ -33,7 +33,7 @@ If you disrupt the learning experience of your classmates, you will be removed f
 Any attempts to circumvent this policy will result in an additional three (3) absences (i.e., just be honest!).
 
 **Teaming and Company Pivots** \
-Must be approved, please email Khoa and the Graders to get the process started
+Must be approved, email Khoa and the Graders to get the process started
 
 **Final Presentations:**
 
