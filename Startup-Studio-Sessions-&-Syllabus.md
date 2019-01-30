@@ -67,6 +67,8 @@ _This homework is DUE on Sunday, Jan 27 by 11:59pm._
 
 4:45p- 6:00p: Lecture
 
+[Slides](https://docs.google.com/presentation/d/1VTVH6nVkLBZzfejRJLiJ02hUTVcxi_JC6N0ysfoXwfY/edit?usp=sharing)  
+
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm._
