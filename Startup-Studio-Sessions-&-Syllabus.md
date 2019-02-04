@@ -201,9 +201,9 @@ Why/Why now/ Vision \
 Personas  \
 Validation  \
 Demo (lo-fi or hi-fi)  \
-Next steps 
+Next steps \
 
-
+Room Linup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
 
 ## **2/19: Talking to Users**
 
