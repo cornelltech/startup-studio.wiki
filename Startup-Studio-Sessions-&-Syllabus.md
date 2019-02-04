@@ -185,7 +185,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   [Misused Mobile UX Patterns](https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.q3ymo248w)
 *   [Biggest Food Delivery Service](https://www.recode.net/2017/10/3/16384050/food-delivery-service-ubereats-grubhub-doordash-city-takeout)
 
-## **Feb 13-14: Sprint 1**
+## **Feb 14-15: Sprint 1**
 
 *   3:30pm kickoff (2/13)
 *   3pm presentations, party 5:00-6:30pm (2/14)
