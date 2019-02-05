@@ -76,7 +76,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 *   Scrum Activity: [20 Questions info here](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#bookmark=id.ox7trjw6zaaq), submit updated 20 questions and answers.
 *   Submit each member's GitHub handle
-*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+*   Bi-Weekly status email, include all members of your team, cc both your professors, CC tech-studio-l@list.cornell.edu. 
 
     **Your Bi-Weekly email should include:**
 
@@ -162,7 +162,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
-*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+*   Bi-Weekly status email, include all members of your team, CC tech-studio-l@list.cornell.edu. 
 
     **Your Bi-Weekly email should include:**
 
@@ -274,9 +274,9 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
-*   Scrum Activity VC Pattern Matching Investing: What is the company your team decide to fund and for how much?
+*   Scrum Activity VC Pattern Matching Investing: What is the company your team decides to fund and for how much?
 *   The script of the demo (what and why)
-*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+*   Bi-Weekly status email, include all members of your team, cc both your professors, CC tech-studio-l@list.cornell.edu.
 
     **Your Bi-Weekly email should include:**
 
@@ -383,7 +383,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 *   Brand homework: answer [these questions](https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing)
 *   Complete the mid-semester peer feedback and class feedback surveys Khoa will send the links)
-*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+*   Bi-Weekly status email, include all members of your team, cc both your professors, CC tech-studio-l@list.cornell.edu. 
 
     **Your Bi-Weekly email should include:**
 
@@ -491,7 +491,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 *   Scrum VC Pattern Matching Investing: Write takeaways documenting which company you invested in and a brief reason why for each (what stood out, what is their wedge, and what could be improved).
-*   Bi-Weekly status email, include all members of your team, cc both your professors, class grader and [hellostudio@cornell.edu](mailto:hellostudio@cornell.edu). 
+*   Bi-Weekly status email, include all members of your team, cc both your professors, CC tech-studio-l@list.cornell.edu. 
 
     **Your Bi-Weekly email should include:**
 
@@ -591,7 +591,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 *   Brand homework: answer [these questions] 
-
+*   Bi-Weekly status email, include all members of your team, cc both your professors, CC tech-studio-l@list.cornell.edu. 
     **Your Bi-Weekly email should include:**
 
     *   Team Info: Name & ID Number
@@ -606,7 +606,6 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   **TIME: TBD**
 
 **_DUE BEFORE YOUR PRESENTATION_**
-
 
 
 *   Final Product
