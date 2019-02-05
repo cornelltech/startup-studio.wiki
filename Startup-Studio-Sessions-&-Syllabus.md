@@ -234,6 +234,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 *   Crit: 5-6 sentences summarizing feedback received & 5-6 sentences on how your team will use the feedback to continue building
 *   Send a link to your product/ demo of the product
+*   Think about your company and give it a name that you can build a business around. Update your company name, if needed.
 *   Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
 
 **Readings:**
