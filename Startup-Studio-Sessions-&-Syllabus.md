@@ -120,7 +120,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 6:10p- 7:25p: Work time
 
-[Slides 1](https://drive.google.com/file/d/0B2Rn0c4MqkFzMVpGeTM2TTNEcG52Y3NRVy1zdDRJZnhFYTZJ/view?usp=sharing)
+[Slides 1](https://drive.google.com/file/d/0B2Rn0c4MqkFzMVpGeTM2TTNEcG52Y3NRVy1zdDRJZnhFYTZJ/view?usp=sharing) \
 [Slides 2](https://drive.google.com/file/d/0B2Rn0c4MqkFzRlhQMDNMbWZ6cGpoYU1QRk5PXzhQZ1pRMGVV/view?usp=sharing)
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
