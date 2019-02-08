@@ -342,8 +342,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm ._
 
 ## **Mar 14-15: Sprint 2**
 
-*   3:30pm kickoff (2/14)
-*   3pm presentations, party 5:00-6:00pm (2/15)
+*   3:30pm kickoff (3/14)
+*   3pm presentations, party 5:00-6:00pm (3/15)
 *   Update the Buildboard with product narrative (140 characters max), add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 1 Presentation, update HMW and Product Narrative to Buildboard
