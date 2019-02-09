@@ -144,12 +144,11 @@ _All homework is DUE on the Sunday before the next class by 11:59pm ._
 6:10p- 7:25p: Work time
 
 **Guest Panel**
-
-**Liz Wessel - WayUp
-Dane Atkinson - Odeko
-Kareem Amin - Clay
-Ali Hussain - Latch
-Lauren McDevitt- GoodDog**
+Liz Wessel - WayUp \
+Dane Atkinson - Odeko \
+Kareem Amin - Clay \
+Ali Hussain - Latch \
+Lauren McDevitt- GoodDog
 
  \
 _(Last Year's)_ \
