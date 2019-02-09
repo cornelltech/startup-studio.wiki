@@ -145,7 +145,11 @@ _All homework is DUE on the Sunday before the next class by 11:59pm ._
 
 **Guest Panel**
 
-**TBD**
+**Liz Wessel - WayUp
+Dane Atkinson - Odeko
+Kareem Amin - Clay
+Ali Hussain - Latch
+Lauren McDevitt- GoodDog**
 
  \
 _(Last Year's)_ \
