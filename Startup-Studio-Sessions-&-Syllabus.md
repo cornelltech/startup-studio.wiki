@@ -185,7 +185,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 *   [The 27 Metrics in Pinterests Internal Growth Dashboard](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
 *   [Your App Makes Me Fat](http://seriouspony.com/blog/2013/7/24/your-app-makes-me-fat)
-*   [What Makes Design Seem "Intuitive"](http://www.uie.com/articles/design_intuitive/)
+*   [What Makes Design Seem "Intuitive"](https://articles.uie.com/design_intuitive/)
 *   [10 Mistakes Startups Make When Talking to Users](https://www.survata.com/blog/10-mistakes-startups-make-when-talking-to-users/)
 *   [Creative Mornings with Ben Chesnut](http://vimeo.com/34081566)
 *   [Misused Mobile UX Patterns](https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.q3ymo248w)
