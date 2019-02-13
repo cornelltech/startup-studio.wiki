@@ -229,7 +229,7 @@ Room Lineup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
 
 6:10p- 7:25p
 
-(Room assignments TBD)
+**Room assignments[here](https://docs.google.com/spreadsheets/d/1wOXVBllQRGPM-DGG7bXEUEWfMtrnK1FVW7bKJKaL22Q/edit#gid=0)**
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
