@@ -230,6 +230,7 @@ Room Lineup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
 6:10p- 7:25p
 
 **Room assignments here** [http://bit.ly/19StartupStudioCrit](http://bit.ly/19StartupStudioCrit)
+
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm._
