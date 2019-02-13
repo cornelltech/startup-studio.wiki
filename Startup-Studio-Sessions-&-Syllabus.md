@@ -148,18 +148,8 @@ Liz Wessel - WayUp \
 Dane Atkinson - Odeko \
 Kareem Amin - Clay \
 Ali Hussain - Latch \
-Lauren McDevitt- GoodDog
+Lauren McDevitt- GoodDog \
 
- \
-_(Last Year's)_ \
-Liz Wessel, WayUp \
-Susannah Vila - Flip \
-Brian Schecter - Selfmade \
-Kurt Schraeder - Clubhouse \
-Rafael Telahun - Zinc \
-Sarah Adler - Spoon University \
-Zachariah Reitano - Roman \
-Ryan Shea - Blockstack 
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
@@ -211,6 +201,8 @@ Next steps \
 
 Room Lineup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
+
 ## **2/19: Talking to Users**
 
 **Section 1:**
@@ -242,6 +234,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   Send a link to your product/ demo of the product
 *   Think about your company and give it a name that you can build a business around. Update your company name, if needed.
 *   Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
+
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 **Readings:**
 
@@ -294,6 +288,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
     *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
+
 **_Optional:_**
 
 [http://reactionwheel.net/2015/10/the-deployment-age.html](http://reactionwheel.net/2015/10/the-deployment-age.html)
@@ -343,6 +339,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm ._
 *   [Build Better Feedback Loops to Reinforce Good Habits](http://lifehacker.com/build-better-feedback-loops-to-reinforce-good-habits-1745316498)
 *   [What I learn From Developing Branding for Airbnb, Dropbox and Thumbtack](http://firstround.com/review/what-i-learned-from-developing-branding-for-airbnb-dropbox-and-thumbtack/)
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
+
 ## **Mar 14-15: Sprint 2**
 
 *   3:30pm kickoff (3/14)
@@ -362,6 +360,7 @@ Demo (hi-fi) \
 Tech specs \
 Next steps 
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 ## **3/19: Building a Brand**
 
@@ -401,6 +400,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
     *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
+
 ## **3/26: Raising Money (Lecture)**
 
 
@@ -439,6 +440,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   [Paul Graham - How to Raise Money](http://paulgraham.com/fr.html)
 *   [Investors: Angels & Venture Capitalists](http://themacro.com/articles/2016/01/how-to-raise-a-seed-round/#part8)
 
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
+
 ## **Mar 30- April 7: Spring Break**
 
 
@@ -451,6 +454,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   Update the Buildboard with product narrative (140 characters max), HMW, company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 3 Presentation, update HMW and Product Narrative to Buildboard
+
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 **Requirements:** 4 mins
 
@@ -508,6 +513,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
     *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
     *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
+**Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 **Readings:**
 
