@@ -199,7 +199,7 @@ Validation  \
 Demo (lo-fi or hi-fi)  \
 Next steps \
 
-Room Lineup: [http://bit.ly/2t5Wg56](http://bit.ly/2t5Wg56)
+Kickoff Deck [here](https://docs.google.com/presentation/d/1l5vSEwYn3g1bHEWARSgxEJBDJILa0ZolgvrwWXM8LBw)
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
