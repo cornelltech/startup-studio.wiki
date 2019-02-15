@@ -201,6 +201,8 @@ Next steps \
 
 Kickoff Deck [here](https://docs.google.com/presentation/d/1l5vSEwYn3g1bHEWARSgxEJBDJILa0ZolgvrwWXM8LBw)
 
+**MEng Students submit your technical 1-pager [here]**(https://goo.gl/forms/mq0khd5nHDlxavAb2)
+
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 ## **2/19: Talking to Users**
@@ -234,6 +236,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   Send a link to your product/ demo of the product
 *   Think about your company and give it a name that you can build a business around. Update your company name, if needed.
 *   Find a single company that has not publicly raised venture funding that you would like to fund and explain why. (Some places to find companies are but not limited to: Angel List, Product Hunt, Kickstarter, Circleup.)
+
+**MEng Students submit your technical 1-pager [here]**(https://goo.gl/forms/mq0khd5nHDlxavAb2)
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
