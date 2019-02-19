@@ -231,7 +231,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 
-
+*   Complete the Sprint 1 Buildboard deliverables listed above (check your inbox/spam for an invite to access your team's repo)
 *   Crit: 5-6 sentences summarizing feedback received & 5-6 sentences on how your team will use the feedback to continue building
 *   Send a link to your product/ demo of the product
 *   Think about your company and give it a name that you can build a business around. Update your company name, if needed.
