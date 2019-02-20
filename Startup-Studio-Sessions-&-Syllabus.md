@@ -260,11 +260,11 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 3:20p- 4:35p: Lecture
 
-4:45p - 6:00p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#) ([Team assignments and rooms](https://docs.google.com/spreadsheets/d/1P-v8-SfOohR7fBWQNFXQpiW5SDSr6jMSnXS3asDc1fs/edit#gid=739826812))
+4:45p - 6:00p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#bookmark=id.byl0bpqyhdmq) ([Team assignments and rooms](https://docs.google.com/spreadsheets/d/1P-v8-SfOohR7fBWQNFXQpiW5SDSr6jMSnXS3asDc1fs/edit#gid=739826812))
 
 **Section 2:**
 
-3:20p- 4:35p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#) ([Team assignments and rooms](https://docs.google.com/spreadsheets/d/1P-v8-SfOohR7fBWQNFXQpiW5SDSr6jMSnXS3asDc1fs/edit#gid=739826812))
+3:20p- 4:35p: Scrum [VC Pattern Matching Investment](https://docs.google.com/document/d/1FkQb6NhPgZ7Z1eHSox2S9KjaWuYYJacuJxN8hsj5qY8/edit#bookmark=id.byl0bpqyhdmq) ([Team assignments and rooms](https://docs.google.com/spreadsheets/d/1P-v8-SfOohR7fBWQNFXQpiW5SDSr6jMSnXS3asDc1fs/edit#gid=739826812))
 
 4:45p- 6:00p: Lecture
 
