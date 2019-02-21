@@ -306,11 +306,11 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 ## **3/12: Hot NYC Companies**
 
 **Both Sections**
-3:20p- 4:35p: Tech in (Team assigment TBD)
+3:20p- 4:35p: Tech in (Team assigment and requirments [here](https://docs.google.com/presentation/d/1txv1QWr6Hd_jvo7km6392IOwOAtWfcPjiH-ct99a30Q))
 
 4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
 
-6:10p- 7:25p: Tech in (Team assigment TBD)
+6:10p- 7:25p: Tech in (Team assigment and requirments [here](https://docs.google.com/presentation/d/1txv1QWr6Hd_jvo7km6392IOwOAtWfcPjiH-ct99a30Q))
 
 **Guest Panel**
 
