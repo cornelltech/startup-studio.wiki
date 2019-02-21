@@ -232,6 +232,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 *   Complete the Sprint 1 Buildboard deliverables listed above (check your inbox/spam for an invite to access your team's repo)
+*   Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
 *   Crit: 5-6 sentences summarizing feedback received & 5-6 sentences on how your team will use the feedback to continue building
 *   Send a link to your product/ demo of the product
 *   Think about your company and give it a name that you can build a business around. Update your company name, if needed.
@@ -352,6 +353,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm ._
 *   Update the Buildboard with product narrative (140 characters max), HMW, company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 2 Presentation, update HMW and Product Narrative to Buildboard
+*   Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
 
 **Requirements:** 4 mins
 
@@ -458,6 +460,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   Update the Buildboard with product narrative (140 characters max), HMW, company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 3 Presentation, update HMW and Product Narrative to Buildboard
+*   Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
@@ -630,6 +633,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   Final Deck
 *   Final Buildboard updates with all sprint presentations, product narrative updated, link to repos, and all grammar checked
 *   Startup Studio team poster
+*   Check your repo [here]**(http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
 
 ## **May 17: Open Studio**
 
