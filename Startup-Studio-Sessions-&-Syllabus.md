@@ -353,7 +353,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm ._
 *   Update the Buildboard with product narrative (140 characters max), HMW, company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
 *   Upload Sprint 2 Presentation, update HMW and Product Narrative to Buildboard
-*   Check your repo [here] (http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
+*   Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
 
 **Requirements:** 4 mins
 
