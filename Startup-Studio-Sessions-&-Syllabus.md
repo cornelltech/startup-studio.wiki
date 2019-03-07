@@ -273,6 +273,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 6:10p- 7:25p: Team Time
 
+Slides: [here](https://drive.google.com/file/d/1x4VtkkHyHFnYn_oPUVg3io40CdKIqZ4v/view?usp=sharing)
+
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm._
