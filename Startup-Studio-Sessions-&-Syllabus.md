@@ -283,7 +283,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 *   Scrum Activity VC Pattern Matching Investing: What is the company your team decides to fund and for how much?
-*   The script of the demo (what and why)
+*   The script of your product/ company the demo (what and why)
 *   Bi-Weekly status email, include all members of your team, cc both your professors, CC tech-studio-l@list.cornell.edu.
 
     **Your Bi-Weekly email should include:**
