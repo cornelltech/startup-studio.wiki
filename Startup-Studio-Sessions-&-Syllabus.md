@@ -315,16 +315,11 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 **Guest Panel**
 
-**TBD**
-
-_(Last Year's)_
-Guest Panel
-*   Alexandra Cavoulacos, The Muse
-*   Brynn Putnam, The Mirror
-*   Payal Kadakia, ClassPass
-*   Eli Broverman, Betterment
-*   Irving Fain, Bowery Farm
-*   Carly Strife, BarkBox
+*   Patrick Chun, Juxtapose.com
+*   Shirley Chen, Narrativ.com
+*   Carolyn Childers, Joinchief.com
+*   Zack Weiner, Itsovertime.com
+*   Joe Percoco, Titanvest.com
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
