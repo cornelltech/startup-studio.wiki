@@ -362,6 +362,8 @@ Demo (hi-fi) \
 Tech specs \
 Next steps 
 
+**Kickoff Slides** [here](https://docs.google.com/presentation/d/1cEO4OoR7Nh-iLHnpHi_kv2HJaQgOSjXMkANRAh1s7oQ/edit?usp=sharing)
+
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
 ## **3/19: Building a Brand**
