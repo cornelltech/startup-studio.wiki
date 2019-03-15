@@ -359,7 +359,7 @@ Why/Why now/ Vision \
 Personas  \
 Validation \
 Demo (hi-fi) \
-Tech specs \
+Strategy \
 Next steps 
 
 **Kickoff Slides** [here](https://docs.google.com/presentation/d/1cEO4OoR7Nh-iLHnpHi_kv2HJaQgOSjXMkANRAh1s7oQ/edit?usp=sharing)
