@@ -380,9 +380,9 @@ Next steps
 
 4:45p- 6:00p: Lecture
 
-**Spinout Teams**
+**Spinout Teams Only**
 
-6:10p- 7:25p: VC Day (More info to come)
+6:10p- 7:25p: VC Day ([lineup](https://docs.google.com/presentation/d/1A2qEWLAUTf-qDRtSaMaIB8fBQUUMwTrwUkdCkPYleeQ/edit?usp=sharing))
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
