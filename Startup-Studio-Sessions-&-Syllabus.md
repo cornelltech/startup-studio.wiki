@@ -428,7 +428,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 6:10p- 7:25p
 
-Room assignment are here: https://docs.google.com/spreadsheets/d/1wOXVBllQRGPM-DGG7bXEUEWfMtrnK1FVW7bKJKaL22Q/edit#gid=0
+**Room assignments here** [http://bit.ly/19StartupStudioCrit](http://bit.ly/19StartupStudioCrit)
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
