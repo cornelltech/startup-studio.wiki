@@ -348,7 +348,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm ._
 *   3pm presentations, party 5:00-6:00pm (3/15)
 *   Update the Buildboard with product narrative (140 characters max), HMW, company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
-*   Upload Sprint 2 Presentation, update HMW and Product Narrative to Buildboard
+*   Upload Sprint 2 Presentation, update HMW and Product Narrative to Buildboard and artifact sheet
 *   Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
 
 **Requirements:** 4 mins
@@ -361,6 +361,8 @@ Validation \
 Demo (hi-fi) \
 Strategy \
 Next steps 
+
+Homework: Submit assignments here: http://bit.ly/startup19hw
 
 **Kickoff Slides** [here](https://docs.google.com/presentation/d/1cEO4OoR7Nh-iLHnpHi_kv2HJaQgOSjXMkANRAh1s7oQ/edit?usp=sharing)
 
@@ -392,7 +394,6 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 
 *   Brand homework: answer [these questions](https://docs.google.com/document/d/1YmEtR39PSU0e4UGlfzC9DgpFToTX3bOFpe6G3pFKbuE/edit?usp=sharing)
-*   Complete the mid-semester peer feedback and class feedback surveys Khoa will send the links)
 *   Bi-Weekly status email, include all members of your team, cc both your professors, CC tech-studio-l@list.cornell.edu. 
 
     **Your Bi-Weekly email should include:**
@@ -403,6 +404,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
     *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
     *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum 
+
+*   Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 3/29 @11:59p.
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
 
@@ -457,7 +460,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   3pm presentations, party 5:00-6:30pm (4/12)
 *   Update the Buildboard with product narrative (140 characters max), HMW, company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
-*   Upload Sprint 3 Presentation, update HMW and Product Narrative to Buildboard
+*   Upload Sprint 3 Presentation, update HMW and Product Narrative to Buildboard and artifact sheet
 *   Check your repo [here](http://buildboard-10044.cornelltech.io/bigco-studio-2019/)
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
@@ -473,6 +476,7 @@ Demo (hi-fi only) \
 Tech wedge \
 Next steps
 
+Homework: Submit assignments here: http://bit.ly/startup19hw
 
 ## **4/16: Raising Money (VCs)**
 
@@ -618,7 +622,9 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
     *   Weeks Behind: Outline what has your team accomplished
     *   Key Takeaways: What are some key takeaways your team has learned in the past weeks
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
-    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum  
+    *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum
+
+*   Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 5/07 @11:59p.  
 
 ## **5/2: Graded presentations**
 
