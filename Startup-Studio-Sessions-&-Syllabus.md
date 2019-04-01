@@ -386,6 +386,8 @@ Homework: Submit assignments here: http://bit.ly/startup19hw
 
 6:10p- 7:25p: VC Day ([lineup](https://docs.google.com/presentation/d/1A2qEWLAUTf-qDRtSaMaIB8fBQUUMwTrwUkdCkPYleeQ/edit?usp=sharing))
 
+Deck [here](https://drive.google.com/file/d/1RY0GawfviCZhylP2Mr5JLmCilhYAbxfC/view?usp=sharing)
+
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 _All homework is DUE on the Sunday before the next class by 11:59pm._
@@ -431,6 +433,8 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 6:10p- 7:25p
 
 **Room assignments here** [http://bit.ly/19StartupStudioCrit](http://bit.ly/19StartupStudioCrit)
+
+Deck [here](https://drive.google.com/file/d/19i3EAcgZVr2mutKHQZZsxwnMx3NKhzqk/view?usp=sharing)
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
