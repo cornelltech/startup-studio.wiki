@@ -634,7 +634,13 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 ## **5/2: Graded presentations**
 
-*   **TIME: TBD**
+*   **Group 1: 3:20p- 4:20p
+15 mins break/buffer time
+Group 2: 4:35p- 5:35p
+15 mins break/buffer time
+Group 3: 5:50p- 6:50p
+
+Lineup TBDD**
 
 **_DUE BEFORE YOUR PRESENTATION_**
 
