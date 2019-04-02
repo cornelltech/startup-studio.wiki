@@ -640,7 +640,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 15 mins break/buffer time \
 **Group 3: 5:50p- 6:50p** \
 
-Lineup TBD**
+**Lineup TBD**
 
 **_DUE BEFORE YOUR PRESENTATION_**
 
