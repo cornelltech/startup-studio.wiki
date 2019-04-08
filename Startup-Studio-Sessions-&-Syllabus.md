@@ -466,7 +466,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   3pm presentations, party 5:00-6:30pm (4/12)
 *   Update the Buildboard with product narrative (140 characters max), HMW, company logo, add a team and individual members photo
 *   Every team member must be prepared to give your Sprint presentation in front of the class
-*   Upload Sprint 3 Presentation, update HMW and Product Narrative to Buildboard and artifact sheet
+*   Upload Sprint 3 Presentation, update HMW and Product Narrative to Buildboard **and** artifact sheet as homework
 *   Check your repo [here](http://buildboard-10044.cornelltech.io/startup-studio-2019/)
 
 **Nominate your fellow colleagues for the Don't Be a Jerk Award >** http://bit.ly/CT-DBaJ
