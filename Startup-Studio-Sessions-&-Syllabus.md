@@ -493,7 +493,11 @@ Homework: Submit assignments here: http://bit.ly/startup19hw
 
 4:45p- 6:00p: Lecture (Panel) in Bloomberg Auditorium 
 
-6:10p- 7:25p: Crit
+Crit Both Sections
+
+6:10p- 7:25p
+
+Room assignments here http://bit.ly/19StartupStudioCrit
 
 **Guest Panel**
 
