@@ -649,6 +649,6 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 ## **May 17: Open Studio & Startup Awards**
 
-*   3:30pm-7:00pm
+*   3:00pm-7:00pm
 
 ## **[Grading Policy](https://github.com/cornelltech/startup-studio/wiki/Grading)**
