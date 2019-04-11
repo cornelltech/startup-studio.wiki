@@ -484,6 +484,8 @@ Next steps
 
 Homework: Submit assignments here: http://bit.ly/startup19hw
 
+Deck [here](https://docs.google.com/presentation/d/1G1yDFdwKl59JUO_T7_HSpnqSXRyish6bIqjWKNFhJzs/edit?usp=sharing)
+
 ## **4/16: Raising Money (VCs)**
 
 **Both Sections**
