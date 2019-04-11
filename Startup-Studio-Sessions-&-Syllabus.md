@@ -502,9 +502,13 @@ Room assignments here http://bit.ly/19StartupStudioCrit
 **Guest Panel**
 
 **Caitlin Strandberg: Lerer Hippeau
+
 Nicholas Chirls, Notation Capital
+
 Peter Boyce, General Catalyst
+
 Vipin Chamakkala, Work Bench
+
 Katie Reiner, Torch Capital**
 
 
