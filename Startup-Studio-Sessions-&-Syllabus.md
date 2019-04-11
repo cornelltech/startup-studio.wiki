@@ -501,28 +501,16 @@ Room assignments here http://bit.ly/19StartupStudioCrit
 
 **Guest Panel**
 
-**Caitlin Strandberg: Lerer Hippeau
+**Caitlin Strandberg**, Lerer Hippeau
 
-Nicholas Chirls, Notation Capital
+**Nicholas Chirls**, Notation Capital
 
-Peter Boyce, General Catalyst
+**Peter Boyce**, General Catalyst
 
-Vipin Chamakkala, Work Bench
+**Vipin Chamakkala**, Work Bench
 
-Katie Reiner, Torch Capital**
+**Katie Reiner**, Torch Capital
 
-
-_(Last Year's)_
-Guest Panel
-*   Melody Koh - NextView Ventures
-*   Lee Linden - Angel
-*   Caitlin Strandberg - FirstMark Capital
-*   Peter Boyce - Rough Draft Ventures / General Catalyst
-*   Nick Chirls - Notation Capital
-*   Ellie Wheeler - Greycroft
-*   Nick Chirls - Notation Capital
-*   Hayley Barna - First Round / Birchbox
-*   Peter Boyce - Rough Draft Ventures / General Catalyst
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
