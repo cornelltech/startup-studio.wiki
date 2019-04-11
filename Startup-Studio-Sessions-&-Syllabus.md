@@ -554,21 +554,15 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 **Guest Panel**
 
-**TBD**
+**Nimi Katragadda**, Boxgroup
 
-_(Last Year's)_
-Guest Panel
+**Matt Hartman**, Betaworks
 
+**Steve Schlafman**, Primary
 
+**Nashilu Mouen Makoua**, First Round Capital
 
-*   Joanne Wilson - Angel Investor
-*   Ben Lerer - Lerer Hippeau
-*   Barry Silbert - Crypto
-*   Nimi Katragadda - BoxGroup
-*   Catherine Ulrich - First Mark
-*   Joel Monero - Placeholder Ventures
-*   Rebecca Kaden - Union Square Ventures
-*   Kal Vepuri - Brainchild
+**Allison Goldberg**, Advancit Cap
 
 **Homework:** Submit assignments here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
