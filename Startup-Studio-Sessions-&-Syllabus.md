@@ -641,7 +641,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 **_DUE BEFORE YOUR PRESENTATION_**
 
 
-*   Final Product
+*   Final Alpha Product
 *   Final Deck
 *   Final Buildboard updates with all sprint presentations, product narrative updated (140 characters max), updated HMW, link to repos, and all grammar checked
 *   Startup Studio team poster
