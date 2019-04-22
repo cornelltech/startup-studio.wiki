@@ -647,7 +647,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   Startup Studio team poster [Directions posted here](http://bit.ly/2GzQD6y)
 *   Check your repo [here]http://buildboard-10044.cornelltech.io/startup-studio-2019/)
 
-**Homework:** Submit final deliverables here: [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
+**Submit final deliverables here:** [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
 
 
 ## **May 17: Open Studio & Startup Awards**
