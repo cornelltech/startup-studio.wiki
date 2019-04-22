@@ -644,7 +644,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 *   Final Alpha Product
 *   Final Deck
 *   Final Buildboard updates with all sprint presentations, product narrative updated (140 characters max), updated HMW, link to repos, and all grammar checked
-*   Startup Studio team poster [Directions posted here](http://bit.ly/2GzQD6y)
+*   Startup Studio team poster [Directions posted here](http://bit.ly/2Uwg7Wv)
 *   Check your repo [here]http://buildboard-10044.cornelltech.io/startup-studio-2019/)
 
 **Submit final deliverables here:** [http://bit.ly/startup19hw](http://bit.ly/startup19hw)
