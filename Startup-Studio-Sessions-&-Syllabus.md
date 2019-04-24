@@ -628,7 +628,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
 
 *   Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 5/06 @11:59p. 
 
-**SUBMIT HERE: **[http://bit.ly/2UChtPp](http://bit.ly/2UChtPp)
+**SUBMIT HERE:** [http://bit.ly/2UChtPp](http://bit.ly/2UChtPp)
 
 ## **5/2: Graded presentations**
 
