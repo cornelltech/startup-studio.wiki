@@ -626,7 +626,7 @@ _All homework is DUE on the Sunday before the next class by 11:59pm._
     *   Weeks Ahead: What does your team want to accomplish in the next 2 weeks
     *   Risks/Roadblocks: What are some Risks/roadblocks your team has that is slowing down your forward momentum
 
-*   Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 5/07 @11:59p. 
+*   Complete the mid-semester peer feedback survey (Khoa will send the link). The mid-semester and final-semester peer feedbacks are worth 15% of your personal grade. Be thoughtful and insightful about your feedback. DUE by 5/06 @11:59p. 
 
 **SUBMIT HERE: **[http://bit.ly/2UChtPp](http://bit.ly/2UChtPp)
 
